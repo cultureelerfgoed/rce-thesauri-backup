@@ -43743,7 +43743,7 @@ In de Rijn-Maasdelta liggen oeverwallen gemiddeld 1 à 2 meter hoger in het land
       "Weathering of an object or building is the damage caused by exposure to the weather, causing the surface to erode and decay."@en;
     dcterms:created "2016-09-30T10:08:17.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:21:13.045Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:49:09.742Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-15A68982A5902E277C12FF48D817ED48;
@@ -43759,10 +43759,8 @@ In de Rijn-Maasdelta liggen oeverwallen gemiddeld 1 à 2 meter hoger in het land
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c41d3b25-4a9a-4a96-b273-79e2312c61a2>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/335e0ad9-4675-4fb4-b512-53201c577fd0>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/0a84d8d6-cffb-495d-8b72-bd7139ba4909>
     a skos:Concept;
@@ -46834,10 +46832,10 @@ In de Rijn-Maasdelta liggen oeverwallen gemiddeld 1 à 2 meter hoger in het land
       "Water (H2O; aqua of aq.; zelden diwaterstofoxide of oxidaan) is de chemische verbinding van twee waterstofatomen en een zuurstofatoom. Water komt in de natuur voor in de drie verschillende hoofdfasen: als vloeistof, als vaste stof en als gas. Bij kamertemperatuur is water een vloeistof zonder specifieke kleur en geur. Al het leven op aarde bestaat grotendeels uit en is afhankelijk van water. Water bedekt 71% van het aardoppervlak."@nl;
     dcterms:created "2026-10-20T16:16:52.169Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2026-10-22T07:59:54.586Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T12:20:01.866Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch <http://nl.dbpedia.org/resource/Water>;
-    skos:altLabel "ceriden"@nl, "water (vloeistof)"@nl, "Waterdruppel"@nl, "H2O"@nl, "water"@nl;
+    skos:altLabel "ceriden"@nl, "Waterdruppel"@nl, "H2O"@nl, "water"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/40766ec4-4368-4614-a988-c11925841758>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/e31be5bf-6d7a-41c7-8c96-64583def8556>,
       <https://data.cultureelerfgoed.nl/term/id/cht/06f31fb7-168e-4184-9033-2f3364ccec25>,
@@ -74420,7 +74418,7 @@ https://hdl.handle.net/20.500.11840/termmaster10068601U"""@nl;
       "Folies is de algemene aanduiding voor een lange reeks dunne kunststof materialen die op vensterglas kunnen worden aangebracht. Doorgaans worden ze geplakt. Het doel van folies aanbrengen kan heel divers zijn zoals inkijken tegen gaan, maar ook voor versiering en reclame worden ze veel ingezet. Voor dergelijke doelen zijn ook gekleurde folies in de handel. Bepaalde kwaliteitsfolies kunnen voor zonwering, tegen verkleuring van interieuronderdelen en meubilair, veiligheid en inbraakpreventie worden toegepast. (Historische zonwering / B.H.J.N. Kooij, RCE Brochure, Amersfoort, 2012)"@nl;
     dcterms:created "2016-09-30T12:48:36.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T13:43:42.249Z"^^xsd:dateTime, "2026-10-20T13:43:42.414Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T13:43:42.414Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-C73EF6C1232B9D127E58D21471D1911C;
     skos:exactMatch <http://vocab.getty.edu/aat/300014637>;
@@ -99766,7 +99764,7 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
       "A suspension is a liquid in which finely divided solid particles are suspended."@en;
     dcterms:created "2016-10-03T08:37:25.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T15:12:32.105Z"^^xsd:dateTime, "2026-10-20T15:12:32.196Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T15:12:32.196Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/36421488-d6f3-4959-bfac-3ad80d328dbe>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
@@ -114755,7 +114753,7 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
       "Wood grinding is a pulp made by grinding wood head on against a grinding stone. Wood grinding is the pulp from which wood grinding paper is made."@en;
     dcterms:created "2016-10-03T06:18:01.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T13:09:26.734Z"^^xsd:dateTime, "2026-10-20T13:09:27.189Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T13:09:27.189Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-FE41F39A041F6E9ACC1C9942DA1C65C2;
     skos:altLabel "mechanical wood pulp"@en;
@@ -142104,7 +142102,7 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
       "Primer is a mixture of a white filler and a water-soluble binder applied to a support as a preparation for a painting. In Renaissance Italy, gesso was made from plaster with glue or casein. In northern Europe, it was made with chalk for centuries. Priming can now consist of chalk, zinc oxide or other inert white fillers (AAT-Ned)."@en;
     dcterms:created "2016-09-30T13:50:26.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T15:54:13.441Z"^^xsd:dateTime, "2026-10-20T15:54:13.583Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T15:54:13.583Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch <http://vocab.getty.edu/aat/300015297>;
     skos:altLabel "preparation (grounding)"@en, "grondering"@nl, "ground"@en;
@@ -182535,7 +182533,7 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     skos:scopeNote "Torens waarin een versterkte poort is aangebracht. DEB. (AAT-Ned)"@nl;
     dcterms:created "2016-10-10T10:53:54.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:25:14.342Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:49:28.308Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:altLabel "poorttoren"@nl;
@@ -182545,10 +182543,8 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/5703af3e-d487-4c0a-b67f-e26263609123>
     a skos:Concept, <https://data.cultureelerfgoed.nl/id/rnce#Source>, <https://data.cultureelerfgoed.nl/vocab/id/rce#Source>;
@@ -186844,13 +186840,14 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     a skos:Concept;
     dcterms:created "2018-05-28T09:17:04.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
+    dcterms:modified "2026-11-28T11:49:46.114Z"^^xsd:dateTime;
     skos:altLabel "melkkom"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/4e3b0fc8-6260-4e93-86fe-9768a6df8b8e>;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "melkkommen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/80bce233-9106-4139-96c6-92a99060f778>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://data.cultureelerfgoed.nl/vocab/id/rce#hasConceptStatus> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/5963433a-8e13-4618-97ac-7ccd35544978>
     a skos:Concept;
@@ -192753,7 +192750,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
       "Saponins are steroidal glycosides, i.e. molecules composed of steroids and sugars, extracted from plants. They are used as surfactants and emulsifiers in washing, particularly of textiles."@en;
     dcterms:created "2016-10-03T08:21:24.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-22T08:08:24.868Z"^^xsd:dateTime, "2026-10-22T08:08:25.020Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-22T08:08:25.020Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:altLabel "saponaria"@nl, "saponin"@en;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/fb9effd6-c78f-4558-8ad7-3a51d499ec5e>;
@@ -192986,7 +192983,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     skos:scopeNote "Kasteeltorens zijn torens die deel uitmaken van een kasteel, vaak gebruikt voor verdediging, uitkijk, of als verblijfplaats voor de heer van het kasteel."@nl;
     dcterms:created "2016-10-10T10:53:36.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2025-04-22T15:26:05.466Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:50:09.621Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/rn/2/d833db86-5681-4789-b722-9a439027efa7>;
@@ -192998,10 +192995,8 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "kasteeltorens"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/5cd4a413-c9ec-4a80-8b0c-4208d6f8d168>
     a skos:Concept;
@@ -210685,7 +210680,7 @@ tijden gunstig genoeg voor de vorming van een toendravegetatie en van veen. De j
       "Van de Ochroma sp. div. uit Centraal en Tropisch Zuid-Amerika, de Antillen en Ned. Oost-Indië.De lichtste houtsoort; ook wel kurkhout genoemd. Roodbruinig wit van kleur. Bouwmaterialen : encyclopaedische gids voor theorie en practijk / P.W. Scharroo / 3e herz. en verm dr.)"@nl;
     dcterms:created "2016-09-30T13:50:55.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-22T11:37:10.905Z"^^xsd:dateTime, "2026-10-22T11:37:11.066Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-22T11:37:11.066Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10065692>;
     skos:altLabel "balsa"@nl;
@@ -240482,7 +240477,7 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
       "Mortar: a mixture of different types of substances. The different types of substances ( filler, binder, additives), after mixing with (i.c.) water, form a mortar that is suitable as a plastic (building) material for specific purposes and after curing becomes a cohesive mixture of solids. mortar: the product that results after hardening of a mortar. (Specification terms for B treatment, handling and processing of natural stone)"@en;
     dcterms:created "2016-10-03T07:09:16.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T12:56:47.380Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T12:20:30.437Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-E028949FD7D6512BCFEF701BBECC273D,
       _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-E3F0693D02856FFDEDBF9A11A4685B88, _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-3998C53A059E886FBF61FE40BC22F49E;
@@ -240517,8 +240512,7 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
       <https://data.cultureelerfgoed.nl/term/id/cht/46da60e3-1f7b-4b35-b370-b584c6284592>,
       <https://data.cultureelerfgoed.nl/term/id/cht/c7f94714-b1d0-4c8d-aea9-987875fc61b1>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f111af31-fa8b-43fc-8db8-c8479ca29795>;
-    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/8112e543-14fe-48c0-82d7-bb481eb1609b>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/ac4b8837-cf36-49d7-b453-113a87f36bfd>;
+    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/8112e543-14fe-48c0-82d7-bb481eb1609b>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "mortel"@nl, "Mörtel"@de, "mortier (matériau)"@fr, "mortar"@en;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>,
@@ -245676,7 +245670,7 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
       "Een proces is een serie logische, samenhangende activiteiten die leiden tot een van te voren bepaald doel."@nl;
     dcterms:created "2017-06-20T11:11:14.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2024-08-20T09:24:55.650Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:50:46.185Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-F04BB206D9AD4C247C6F12A4FA6C1F1F;
@@ -245690,10 +245684,8 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/c41d3b25-4a9a-4a96-b273-79e2312c61a2>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c41d3b25-4a9a-4a96-b273-79e2312c61a2>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/78071713-115d-4f79-aba0-044e48547d98>
     a skos:Concept;
@@ -254043,7 +254035,7 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
     skos:scopeNote "Een wachttoren (arkel) is een kleine wachttoren, uitgekraagd op de hoek van een walmuur, de saillant van een bastion of versterkt huis."@nl;
     dcterms:created "2016-10-10T10:53:48.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:19:46.182Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:51:01.266Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-0A4A467330ADCF8EA2C92A31D77DDCDC;
@@ -254055,12 +254047,10 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "spietorens"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#specification> "Later ook uitsluitend als versiering toegepast. Ook wel genaamd arkel, peperbus of sentinel."@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#image> <https://images.memorix.nl/rce/thumb/440x440/5a4ca358-45f4-68bc-faad-df3d04344f8c.jpg>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/7c58f3f6-bfbc-4109-b5f8-5fc5b84916b1>
     a skos:Concept;
@@ -256120,7 +256110,7 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
     skos:scopeNote "Smalle en ondiepe uitgraving of sleuf in het land, waarlangs overtollig hemelwater wordt afgevoerd naar de sloten. (Thesaurus landschap)"@nl;
     dcterms:created "2016-10-24T07:08:09.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2025-02-11T15:23:10.137Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:51:32.336Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-38965FA324270B0CC0F72CC9485153FA;
@@ -256145,8 +256135,7 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c6f585ff-11ee-4421-ba8a-64b582c1cea9>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#specification> "Greppels vindt men gewoonlijk op een onderlinge afstand van tien tot dertig meter. Zij worden meer en meer vervangen door drainagebuizen. In droge bosgebieden zijn wel greppels gegraven als aanduiding van eigendomsgrenzen. In natte bosgebieden komen we rabatten tegen, een afwisseling van greppels en lage walletjes, met daarop de bomen. Naar schatting ligt er in ons land enkele duizenden hectaren rabattenbos. (Thesaurus landschap)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#image> <https://images.memorix.nl/rce/thumb/440x440/2c66c285-4f9d-19ee-753d-1542ad32eead.jpg>;
     <https://data.cultureelerfgoed.nl/id/rnce#locationSpecificationCht> "Overal in Nederland komt men greppels tegen, waar het land ontwatering behoeft. In het zuiden heten ze ook grup. Op Goeree Overflakkee heten ze grippe. Op Wieringen komen greppels voor die sjanen worden genoemd. (Thesaurus landschap)"@nl .
@@ -279084,7 +279073,7 @@ hoeveelheid data, snelheid en diversiteit."""@nl;
       "A plasticizer is a liquid added to a material to make it less brittle and/or to improve its processing properties."@en;
     dcterms:created "2016-10-03T09:01:13.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T14:40:47.847Z"^^xsd:dateTime, "2026-10-20T14:40:49.641Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T14:40:49.641Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-22D80ED51AC49AA39D418AD1059AD51E;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/bc3bcd42-fb5e-424f-8dec-e20637dc520f>;
@@ -291685,15 +291674,16 @@ Vanwege de aanwezige permafrost kon dit water niet wegzakken, moest het afstrome
     skos:scopeNote "Ondiepe schalen in verschillende grootten, met een vlakke bodem, die één horizontaal handvat op gelijke hoogte met de rand hebben. Soms vervaardigd in paren of sets. (AAT)"@nl;
     dcterms:created "2018-05-28T09:17:04.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
+    dcterms:modified "2026-11-28T11:52:39.979Z"^^xsd:dateTime;
     skos:exactMatch <http://vocab.getty.edu/aat/300042964>;
     skos:altLabel "papkom"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/4e3b0fc8-6260-4e93-86fe-9768a6df8b8e>;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "papkommen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/80bce233-9106-4139-96c6-92a99060f778>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://data.cultureelerfgoed.nl/vocab/id/rce#hasConceptStatus> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/9021c26a-077d-44dd-8b66-74e2c4ef3a75>
     a skos:Concept;
@@ -346753,8 +346743,9 @@ In Nederland zijn deze afzettingen veelal gevormd tijdens en vlak na de ijsbedek
     skos:scopeNote "Plastificeerder: stof die de vervormbaarheid en verwerkbaarheid van de specie verbetert."@nl;
     dcterms:created "2021-09-24T11:27:07.252Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    dcterms:modified "2026-11-28T12:20:30.440Z"^^xsd:dateTime;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/25417007-935b-4cc3-9e9c-3eb52ef97e9b>;
-    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/76079c9c-8e0d-4487-a35c-c1793bbaf0d7>;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "plastificeerder"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -375096,7 +375087,7 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
       "Een risico is de kans dat een bekend gevaar een bepaalde schade in bepaalde omstandigheden zal veroorzaken, binnen een aangegeven tijdvak."@nl;
     dcterms:created "2016-09-30T08:26:48.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:20:09.069Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:52:21.106Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-22C6B7579D09D284698E51EABDDC7064;
@@ -375109,10 +375100,8 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/c41d3b25-4a9a-4a96-b273-79e2312c61a2>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c41d3b25-4a9a-4a96-b273-79e2312c61a2>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/bc585dfe-386c-484c-8d7a-820c6fe5361f>
     a skos:Concept;
@@ -427161,7 +427150,7 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
     skos:scopeNote "Hoektorens zijn ronde of veelhoekige torens die ter verdediging worden aangebracht op de hoeken van een kasteel, stadspoort of stadsmuur. Sinds de latere Middeleeuwen komen ze ook voor als traptoren. Vaak uitgekraagd. (Haslinghuis)"@nl;
     dcterms:created "2016-10-10T10:53:42.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2025-04-22T14:59:53.051Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-28T11:51:58.429Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/rn/2/b8fb7d71-5736-49b5-ba57-1a96dc74b132>;
@@ -427172,10 +427161,8 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>,
       <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09>,
-      <https://digitaalerfgoed-test.poolparty.biz/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
+    <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/d5749d39-d75b-466d-9258-e4fdb745c77c>
     a skos:Concept;
@@ -441000,7 +440987,7 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
       "Magnesium carbonate, MgCO<sub>3</sub>, is a powder used in degreasing and cleaning fur and feathers on animal skins. There is a light and a heavy variant, which is absorbent and used in degreasing and cleaning."@en;
     dcterms:created "2016-10-03T07:02:45.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-20T15:21:30.304Z"^^xsd:dateTime, "2026-10-20T15:21:30.405Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T15:21:30.405Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/7dda4a08-2248-49fc-b5de-b36aba989ff8>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
@@ -443756,7 +443743,7 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
     skos:scopeNote "Nagenoeg geheel uit koolstof samengesteld gesteente, verontreinigd o.a. met ijzeroxyde. Zwart met metaalglans.(Bouwmaterialen : encyclopaedische gids voor theorie en practijk / P.W. Scharroo, 3e herz. en verm. dr.)"@nl;
     dcterms:created "2016-12-09T09:32:46.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-10-20T12:54:33.997Z"^^xsd:dateTime, "2026-10-20T12:54:35.654Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-20T12:54:35.654Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch dbpedia:Graphite, <https://data.cultureelerfgoed.nl/term/id/rn/2/0998e98a-049d-4b66-8877-e66c2c714379>;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/541cf6bb-3273-4fa4-bcc8-8f579f552c03>;
@@ -479458,7 +479445,7 @@ Het werd bepaald als het gemiddelde waterpeil van het IJ in de periode september
       "Ruwe waren, bouwmaterialen. (Haslinghuis)"@nl;
     dcterms:created "2016-09-30T12:45:29.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-22T16:14:21.094Z"^^xsd:dateTime, "2026-10-22T16:14:21.534Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-22T16:14:21.534Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-8374587AB6D3BD5B069D5EB794B93F82;
     <http://schema.semantic-web.at/sparql/1.0/list/orderedBy> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-A9CEB4E49173D3C66068BD93A5AD1B9C;
@@ -503133,7 +503120,7 @@ Het zand heeft een vrij constante korrelgrootte, gemiddeld 150-210 µm (0,15-0,2
     skos:scopeNote "Impasto is verf met een (hoog) reliëf, ontstaan door het schilderen in lagen of penseelstreken van verschillende dikte."@nl;
     dcterms:created "2016-10-03T08:46:11.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-10-22T10:26:54.320Z"^^xsd:dateTime, "2026-10-22T10:26:54.783Z"^^xsd:dateTime;
+    dcterms:modified "2026-10-22T10:26:54.783Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:altLabel "loaded brush"@en;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/4b88257a-99a9-48f3-8bf3-a25765587b3e>;
