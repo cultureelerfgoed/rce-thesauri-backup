@@ -189180,7 +189180,7 @@ hout aan een oud stuk hout."""@nl;
   skos:prefLabel "water (vloeistof)"@nl;
   skos:scopeNote "Een vloeistof die bestaat uit moleculen van waterstof en zuurstof in een verhouding van 2 tot 1. In pure vorm is het kleur-, smaak- en reukloos. Het kan in gasvormige, vloeibare en vaste staat voorkomen. Op kamertemperatuur is het een vloeistof. Het is de vloeistof waaruit zeeën, meren en rivieren bestaan en die valt in de vorm van regen. Water is een van de meest overvloedige en essentiële verbindingen. Zonder water kan geen leven bestaan en het komt voor in vrijwel elk proces dat zich in de planten- en dierenwereld voltrekt. Een van de belangrijkste eigenschappen is de mogelijkheid om andere stoffen op te lossen. De veelzijdigheid van water als oplosmiddel is van essentieel belang voor levende organismen. De term 'water' wordt meestal gebruikt om te verwijzen naar de vloeibare vorm van deze verbinding. Gebruik 'ijs' en 'waterdamp' voor respectievelijk de vaste vorm en de gasvorm. (bouwmaterie)"@nl,
     "Water (H2O; aqua of aq.; zelden diwaterstofoxide of oxidaan) is de chemische verbinding van twee waterstofatomen en een zuurstofatoom. Water komt in de natuur voor in de drie verschillende hoofdfasen: als vloeistof, als vaste stof en als gas. Bij kamertemperatuur is water een vloeistof zonder specifieke kleur en geur. Al het leven op aarde bestaat grotendeels uit en is afhankelijk van water. Water bedekt 71% van het aardoppervlak."@nl;
-  skos:altLabel "ceriden"@nl, "water (vloeistof)"@nl, "Waterdruppel"@nl, "H2O"@nl, "water"@nl;
+  skos:altLabel "ceriden"@nl, "Waterdruppel"@nl, "H2O"@nl, "water"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/40766ec4-4368-4614-a988-c11925841758>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/e31be5bf-6d7a-41c7-8c96-64583def8556>,
     <https://data.cultureelerfgoed.nl/term/id/cht/06f31fb7-168e-4184-9033-2f3364ccec25>,
@@ -205268,10 +205268,10 @@ hout aan een oud stuk hout."""@nl;
   skos:scopeNote "Een postrijtuig is een rijtuig, speciaal ingericht voor het transporteren van poststukken. Vaak kon de post ook tijdens de rit worden gesorteerd."@nl;
   skos:altLabel "postbagagewagen"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/feb50453-4925-49d0-a20e-39d63bed2a0f>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f2fe67e8-0633-4be5-b245-fe284d3be9b8>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f2fe67e8-0633-4be5-b245-fe284d3be9b8>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/f4bbc0df-6a22-4464-b104-e142fe7c2100>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f4bbc0df-6a22-4464-b104-e142fe7c2100>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/d0903bd8-dd0d-444e-977f-a3028a0a5795>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d0903bd8-dd0d-444e-977f-a3028a0a5795>,
     <https://data.cultureelerfgoed.nl/term/id/cht/76473c59-e166-4f52-bf93-d18c08631d0d>;
   skos:altLabel "postrijtuig"@nl, "postwagen"@nl .
 
