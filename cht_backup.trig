@@ -42337,22 +42337,6 @@ UV-C of het verre ultraviolet gebied: van 100 tot 280 nm."""@nl;
   <https://data.cultureelerfgoed.nl/term/id/cht/099c901c-ad88-4c13-b798-553b761ba2da>
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
-  <https://data.cultureelerfgoed.nl/term/id/cht/099ffb58-ac7b-4e2e-8b84-a1f4593488c4>
-    a skos:Concept;
-    skos:scopeNote "Siermetselwerk is gevelmetselwerk waarin patronen zijn gemaakt met vaak anders gekleurde bakstenen. (Haslinghuis)"@nl;
-    dcterms:created "2016-10-17T07:17:13.000Z"^^xsd:dateTime;
-    dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2026-11-23T15:06:04.817Z"^^xsd:dateTime;
-    <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
-    skos:altLabel "sierverband"@nl;
-    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/945e379c-8dd5-4731-8e75-5f3c2b99e104>;
-    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/3fbb2850-6544-4794-837a-397acc25aad1>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    skos:prefLabel "siermetselwerk"@nl;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
-    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3> .
-  
   <https://data.cultureelerfgoed.nl/term/id/cht/09a02d9d-f7c1-42d8-9cbc-fe97efa5ac83>
     a skos:Concept;
     skos:scopeNote "Schrijfmateriaal voor het dagelijks schriftverkeer (brieven, rekeningen, schoolwerk e.d.) in de Klassieke Oudheid en de Middeleeuwen. Wastafels waren meestal van hout, soms van ivoor. Het plankje was verdiept: de groef binnen de randen werd gevuld met was. (ABR)"@nl;
@@ -72167,7 +72151,6 @@ https://hdl.handle.net/20.500.11840/termmaster10068601U"""@nl;
     skos:prefLabel "Rapport van het project Graffiti en Street Art, nieuwe vormen van Cultureel Erfgoed"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/7ca1a6b4-85ce-4244-a097-0ad177b5575c>;
     <https://data.cultureelerfgoed.nl/id/rnce#isSourceOf> <https://data.cultureelerfgoed.nl/term/id/cht/eb2a0671-29fa-46e3-b78c-8fac78acd032>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/6a4d52d3-6765-4bdb-acdd-645a209434b1>,
       <https://data.cultureelerfgoed.nl/term/id/cht/e5deb0ac-8b97-4a01-8367-65f9a35d6550>,
       <https://data.cultureelerfgoed.nl/term/id/cht/27910cf7-9aa5-426c-90a6-748de6517b15>,
       <https://data.cultureelerfgoed.nl/term/id/cht/b3544cac-b4fe-4abb-a3d4-8416e0707dc8>,
@@ -122150,7 +122133,6 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:altLabel "blokverband (siermetselwerk)"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d9206cdd-5dbc-493a-9b4c-ba40bcff3bb9>;
-    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/bfd5c192-f890-4bbf-b8aa-e2dc7410fa27>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "blokverbanden (siermetselwerk)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
@@ -140730,7 +140712,7 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
     dcterms:modified "2024-08-20T09:19:13.541Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
-    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/099ffb58-ac7b-4e2e-8b84-a1f4593488c4>;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d9206cdd-5dbc-493a-9b4c-ba40bcff3bb9>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "metselmozaïek"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
@@ -217385,19 +217367,6 @@ tijden gunstig genoeg voor de vorming van een toendravegetatie en van veen. De j
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
-  <https://data.cultureelerfgoed.nl/term/id/cht/6a4d52d3-6765-4bdb-acdd-645a209434b1>
-    a skos:Concept;
-    skos:scopeNote "Een grootschalig kunstwerk geschilderd of direct op een muur of oppervlak aangebracht, vaak met een bepaalde beeltenis, boodschap of abstract ontwerp."@nl;
-    dcterms:created "2026-04-16T14:17:54.630Z"^^xsd:dateTime;
-    dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2026-04-16T14:36:09.785Z"^^xsd:dateTime;
-    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/eb2a0671-29fa-46e3-b78c-8fac78acd032>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    skos:prefLabel "mural"@nl;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/1aeba882-3e83-462e-9008-f1d4fa12d7d1>;
-    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
-  
   <https://data.cultureelerfgoed.nl/term/id/cht/6a526141-4f02-4eae-9e34-a89237565bc0>
     a skos:Concept;
     skos:scopeNote "Baksteen, gebakken in de omgeving van Rupelmonde aan de Schelde tegenover de monding van de Rupel, ten zuidwesten van Antwerpen. (Haslinghuis)"@nl;
@@ -272883,10 +272852,11 @@ In het bouwbedrijf werd leem gebruikt voor het bestrijken van wanden, schoorstee
   
   <https://data.cultureelerfgoed.nl/term/id/cht/8575c008-566f-4862-af02-9f1025bd16d9>
     a skos:Concept;
-    skos:scopeNote "Een muurschildering buiten of binnen (of op een plafond). In straatkunst verwijst het naar een grote, uitgebreide muurschildering die aanzienlijke vaardigheid vereist om te schilderen. In tegenstelling tot Graffiti respecteren muurschilderingen normaal gesproken de architectuur van de muur, het gebouw en soms zelfs de omgeving. Vaak zijn ze legaal."@nl;
+    skos:scopeNote "Een grootschalig kunstwerk geschilderd of direct op een muur of oppervlak aangebracht, vaak met een bepaalde beeltenis, boodschap of abstract ontwerp."@nl,
+      "Een muurschildering buiten of binnen (of op een plafond). In straatkunst verwijst het naar een grote, uitgebreide muurschildering die aanzienlijke vaardigheid vereist om te schilderen. In tegenstelling tot Graffiti respecteren muurschilderingen normaal gesproken de architectuur van de muur, het gebouw en soms zelfs de omgeving. Vaak zijn ze legaal."@nl;
     dcterms:created "2026-04-16T14:17:54.861Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2026-04-16T14:36:13.258Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-30T09:05:33.145Z"^^xsd:dateTime;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/eb2a0671-29fa-46e3-b78c-8fac78acd032>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "mural"@nl;
@@ -299458,7 +299428,6 @@ Vanwege de aanwezige permafrost kon dit water niet wegzakken, moest het afstrome
       <https://data.cultureelerfgoed.nl/term/id/cht/5423d9ae-c6fd-4f28-9c38-24e4c03236d4>,
       <https://data.cultureelerfgoed.nl/term/id/cht/8bfb06fa-5b15-49e0-bd3c-5242304c4d1b>,
       <https://data.cultureelerfgoed.nl/term/id/cht/160a8d53-d151-43e0-9180-bfe460703b2d>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/099ffb58-ac7b-4e2e-8b84-a1f4593488c4>,
       <https://data.cultureelerfgoed.nl/term/id/cht/8a11d4c1-b506-4eea-b1c4-f56cbbe96d0a>,
       <https://data.cultureelerfgoed.nl/term/id/cht/eb240d66-a996-4e16-9e3c-8619afb00281>,
       <https://data.cultureelerfgoed.nl/term/id/cht/4d8b86b3-6a43-48a6-b700-1ad882732b41>,
@@ -304313,7 +304282,6 @@ Meestal bestaat de deurklopper uit een beweegbare gietijzeren of koperen ring of
       <https://data.cultureelerfgoed.nl/term/id/cht/a30194d9-7497-415b-b034-5e329ff8cff0>,
       <https://data.cultureelerfgoed.nl/term/id/cht/cda8cefe-530b-444b-a471-005f2ee39798>,
       <https://data.cultureelerfgoed.nl/term/id/cht/8814beda-49a6-4240-becb-44bc59f91e21>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/099ffb58-ac7b-4e2e-8b84-a1f4593488c4>,
       <https://data.cultureelerfgoed.nl/term/id/cht/956af9eb-8510-4e2f-802c-4a9a6185d8ce>,
       <https://data.cultureelerfgoed.nl/term/id/cht/49d76a12-d24a-47be-b59b-56293c0e8846>,
       <https://data.cultureelerfgoed.nl/term/id/cht/8a11d4c1-b506-4eea-b1c4-f56cbbe96d0a>,
@@ -381690,7 +381658,7 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
     skos:scopeNote "Metselverbanden zijn steenverbanden, de wijze waarop stenen, m.n. bakstenen, aan de buitenzijde van een muur zijn gerangschikt, om een goede hechtheid van het metselwerk te garanderen en de muur een goed aanzien te geven. Essentieel is dat in opvolgende lagen stootvoegen niet boven elkaar staan. (Haslinghuis)"@nl;
     dcterms:created "2016-10-17T07:55:54.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:20:54.583Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-30T08:43:40.963Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-114E4D018B0E1D7DB5EDBB2F7C62808C;
     <http://schema.semantic-web.at/sparql/1.0/list/orderedBy> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-0BD110310789AF0656ED6A7F9BC2E6A1;
@@ -433867,20 +433835,24 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
   
   <https://data.cultureelerfgoed.nl/term/id/cht/d9206cdd-5dbc-493a-9b4c-ba40bcff3bb9>
     a skos:Concept;
-    skos:scopeNote "Gevelmetselwerk waarin patronen zijn gemaakt met vaak anders gekleurde bakstenen. (Haslinghuis)"@nl;
+    skos:scopeNote "Gevelmetselwerk waarin patronen zijn gemaakt met vaak anders gekleurde bakstenen. (Haslinghuis)"@nl,
+      "Siermetselwerk is gevelmetselwerk waarin patronen zijn gemaakt met vaak anders gekleurde bakstenen. (Haslinghuis)"@nl;
     dcterms:created "2016-10-17T07:17:13.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:21:18.397Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-30T09:00:40.028Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-D9DED809DC8C008C6F51940C19EC507C;
+    skos:altLabel "sierverband"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/945e379c-8dd5-4731-8e75-5f3c2b99e104>;
-    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/34dbc15c-6620-4b8e-9e08-d632b56f497b>;
-    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/099ffb58-ac7b-4e2e-8b84-a1f4593488c4>;
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/34dbc15c-6620-4b8e-9e08-d632b56f497b>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/3fbb2850-6544-4794-837a-397acc25aad1>;
+    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/fbffd19d-229a-4c29-a68a-3cfbd5b402a0>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "siermetselwerk"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+    <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/d921752c-44ea-49e2-8791-f13b19cb6398>
     a skos:Concept;
@@ -464445,8 +464417,7 @@ van de vermenigvuldiging van bestralingssterkte (E in W.m-2) met bestralingsduur
     skos:exactMatch <http://nl.dbpedia.org/resource/Street_art>;
     skos:altLabel "straatkunst"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/623e7274-a6cb-4133-b9b4-83f0db8d4f01>;
-    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/6a4d52d3-6765-4bdb-acdd-645a209434b1>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/e5deb0ac-8b97-4a01-8367-65f9a35d6550>,
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/e5deb0ac-8b97-4a01-8367-65f9a35d6550>,
       <https://data.cultureelerfgoed.nl/term/id/cht/27910cf7-9aa5-426c-90a6-748de6517b15>,
       <https://data.cultureelerfgoed.nl/term/id/cht/b3544cac-b4fe-4abb-a3d4-8416e0707dc8>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ca99820f-fec8-46b1-a1ca-19a7d0efbc13>,
@@ -498375,7 +498346,7 @@ De woning is voorzien van een kookgelegenheid en sanitaire voorzieningen waarop 
     skos:scopeNote "Blokverband is een metselwerk, sierverband van beurtelings in blokken aangebrachte groepen koppen en strekken, soms als klamplaag. Dit verband is o.a. ter versiering van boogvelden en vloeren toegepast. Eigenlijk kan men niet van verband spreken, omdat er geen onwrikbaar geheel van bakstenen ontstaat. (Haslinghuis)"@nl;
     dcterms:created "2016-10-17T07:55:54.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:20:53.454Z"^^xsd:dateTime;
+    dcterms:modified "2026-11-30T09:00:40.024Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-09DFE44BB6CCC0132565F55626EEE9E2;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/528582f4-16e1-4b39-bfd0-6bdd4eb7fb33>;
@@ -498383,6 +498354,7 @@ De woning is voorzien van een kookgelegenheid en sanitaire voorzieningen waarop 
       <https://data.cultureelerfgoed.nl/term/id/cht/358b7c0b-3420-4115-959f-2da68b163253>,
       <https://data.cultureelerfgoed.nl/term/id/cht/e042f4b0-ac0c-4e67-9be2-a199bc26bb3b>,
       <https://data.cultureelerfgoed.nl/term/id/cht/e7848540-104c-4876-907e-0a22f4b726bd>;
+    skos:related <https://data.cultureelerfgoed.nl/term/id/cht/d9206cdd-5dbc-493a-9b4c-ba40bcff3bb9>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "blokverband"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
