@@ -4969,8 +4969,7 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
 <https://data.cultureelerfgoed.nl/term/id/cht/3feec938-85fe-4c73-b87b-929b0ba1fc1d>
   a skos:Concept;
   skos:prefLabel "oksalen"@nl;
-  skos:scopeNote "Het oksaa is een balkon aan de westzijde of achterzijde van het schip van een kerk. (Wikipedia)"@nl,
-    "Oksalen zijn hoge afsluitingen tussen priesterkoor en lekenruimte in een kathedraal, parochie- of kloosterkerk, waarop een kansel en een tribune. Van deze plaats werden gezangen en gebeden gereciteerd. De term ontstond uit doxaal. Daarvoor zijn twee mogelijke verklaringen. Men leidt de term af van doxologie, de lofzang die daar werd aangeheven; of er is samenhang met doxaule, ook voorkomend als dorsale, het achterstuk of rugstuk van de gesloten koorwand dat achter de rug van de celebrerende priester stond. Het oksaal werd gemaakt in de periode tussen circa 1200 en 1600 n. Chr. en was een voortzetting van de vroegchristelijke cancelli met ambonen. Het diende om het voor de koordienst bestemde gedeelte (het koor, vaak met inbegrip van de kruising en zelfs een deel van het schip) af te scheiden van de lekenkerk. Het oksaal verenigde in zijn volle ontwikkeling in zich de liturgische functies van cancelli, ambonen, triomfbalk en zangtribune: een verhoogd liggende, langs smalle trappen bereikbare galerij met borstwering. In het midden ervan werd soms een enigszins uitspringend pulpitum of lectorium en (in de late middeleeuwen) een klein orgelpositief gedragen door bogen of gewelven, of indien van hout door een overhuivende koof. Hieronder bevonden zich een of twee parochie- of volksaltaren (altare pro populo), met ernaast ingangen naar het koor. Op het midden van de borstwering stond een kruis, tenzij de oude triomfbalk behouden bleef. Sinds de zeventiende eeuw zijn oksalen verwijderd omdat zij het gezicht op het koor belemmerden en uit liturgische overwegingen. (Haslinghuis)"@nl;
+  skos:scopeNote "Hoge afsluitingen tussen het priesterkoor en de lekenruimte van een kerk, voorzien van een verhoogde tribune vanwaar gezangen, gebeden en lezingen werden voorgedragen."@nl;
   skos:altLabel "oksaal"@nl, "oxaal"@nl, "oxalen"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b2331d07-8cfc-4ddb-ab21-ed760e7cbc9f>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
@@ -6477,10 +6476,10 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     <https://data.cultureelerfgoed.nl/term/id/cht/215d28b4-2407-403c-91e4-53af46e94083>,
     <https://data.cultureelerfgoed.nl/term/id/cht/475d07fb-1d35-44be-ae59-9dd23b082395>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e3f50df4-4a8b-4ee0-a461-409aea7f01a8>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/9e25a572-e802-4fd3-923b-78db81dee56b>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/9e25a572-e802-4fd3-923b-78db81dee56b>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/0a1e4c6e-473d-4905-ba3c-63c2baf3cdc7>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/0a1e4c6e-473d-4905-ba3c-63c2baf3cdc7>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4ae656b6-cbdc-413d-8987-2c43dca4b8b4>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/4ae656b6-cbdc-413d-8987-2c43dca4b8b4>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3042018c-ef31-4cb8-96f2-f0450035eca8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/2547df38-8fb2-4503-b01b-d5721081071e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/de807506-c12b-45ba-9d6b-f9401614b76e>,
@@ -8572,10 +8571,10 @@ Het zand heeft een vrij constante korrelgrootte, gemiddeld 150-210 µm (0,15-0,2
   skos:altLabel "bedehuisje"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/1f045186-ba15-4937-a311-de50437f32d4>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/deaa4eee-fd28-46cf-ac68-f9f05dab466d>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/9cd9bb85-de6e-41a2-9f52-9b1e97d9acc4>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/9cd9bb85-de6e-41a2-9f52-9b1e97d9acc4>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/771616fc-739a-438c-a087-0acf107a354c>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/771616fc-739a-438c-a087-0acf107a354c>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/42788228-711b-4416-8357-02d6532126b2>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/42788228-711b-4416-8357-02d6532126b2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5baa03dc-105a-4ef0-aa65-5a361dafb422>,
     <https://data.cultureelerfgoed.nl/term/id/cht/69b97847-e913-49ac-8e34-4d0c814ae965>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f2f6f20d-73de-465c-818d-b25f2bf58892>,
@@ -10783,10 +10782,10 @@ Een psychiatrische inrichting is een instelling voor de opvang en behandeling va
     <https://data.cultureelerfgoed.nl/term/id/cht/81af0acd-b26e-4d13-aa1a-7cb040f51514>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5fb5de5c-09a3-439f-9aeb-3cb0ec48d851>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a2e428d1-9249-435f-bfe2-42860220f86f>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/6a5a6796-fb6e-438b-8a44-6df18dbf9df2>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/6a5a6796-fb6e-438b-8a44-6df18dbf9df2>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/baaf3445-d7ae-4718-af83-cee5c1441e35>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/baaf3445-d7ae-4718-af83-cee5c1441e35>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/beb3e13e-6752-4000-8746-841789069ba5>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/beb3e13e-6752-4000-8746-841789069ba5>,
     <https://data.cultureelerfgoed.nl/term/id/cht/875554c8-f295-4bff-b0f2-3a2c07026973>,
     <https://data.cultureelerfgoed.nl/term/id/cht/821a4a73-7f6a-4ceb-9d0e-1dfe92b7c7fa>,
     <https://data.cultureelerfgoed.nl/term/id/cht/afe0afe6-ca1e-4e30-8052-ce6a2cf2430f>,
@@ -15479,11 +15478,11 @@ De norm voor bliksembeveiliging van monumenten is LPL-III."""@nl;
   skos:scopeNote "Ronddraaiende as, voorzien van nokken om het kleppenmechanisme te bedienen. De as wordt met tandwielen, een ketting of een getande riem vanaf de krukas aangedreven en draait met de halve snelheid van de krukas. Heeft ook vaak een aandrijvend tandwiel voor de stroomverdeler en een excentriek voor de benzinepomp."@nl;
   skos:altLabel "nokkenas"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/6e0d9edf-70d6-4bc4-a744-94c656f0b596>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/17883340-4ce6-44c0-ae8d-84be614df516>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/761c52d5-1653-4d7d-bdb1-e4e0726aff57>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/17883340-4ce6-44c0-ae8d-84be614df516>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/761c52d5-1653-4d7d-bdb1-e4e0726aff57>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7971ca7e-03c6-4981-bd14-cf8a28924284>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/5c8db936-ede6-48fb-8a28-78c77c1ad4ef>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/5c8db936-ede6-48fb-8a28-78c77c1ad4ef> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/178cb109-81f2-4190-a773-5390deeb8776>
   a skos:Concept;
@@ -16995,7 +16994,7 @@ De norm voor bliksembeveiliging van monumenten is LPL-III."""@nl;
   a skos:Concept;
   skos:prefLabel "ansichtkaarten"@nl;
   skos:scopeNote "Briefkaarten met een picturale afbeelding aan een kant. (AAT-Ned)"@nl;
-  skos:altLabel "prentbriefkaart"@nl, "prentbriefkaarten"@nl, "prentkaarten"@nl;
+  skos:altLabel "prentbriefkaart"@nl, "prentbriefkaarten"@nl, "prentkaarten"@nl, "ansichtkaart"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d193727c-aca3-421e-930f-a57b439eda3b>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
@@ -21936,9 +21935,9 @@ De norm voor bliksembeveiliging van monumenten is LPL-III."""@nl;
 
 <https://data.cultureelerfgoed.nl/term/id/cht/1e0adea5-71fa-4197-ad73-90b706d2357c>
   a skos:Concept;
-  skos:prefLabel "bidprentjes"@nl;
+  skos:prefLabel "bidprenten"@nl;
   skos:scopeNote "Oorspronkelijk een kleine devotieprent met op de achterzijde een met de hand geschreven naam van een overledene en een gebed ter nagedachtenis. Gedrukte exemplaren vanaf ca. 1730. In de 19e eeuw kwam een bredere vespreiding op gang waarbij het gebed werd uitgebreid met persoonlijke gegevens van de gestorvene. In de 20e eeuw algemeen gebruikt in rooms-katholieke en ook in oud-katholieke kring. Sinds de laatste decennia van de 20e eeuw ook wel voorzien van een foto van de overledene of een meditatieve natuurfoto. (Religieus Erfgoedthesaurus)"@nl;
-  skos:altLabel "bidprentje"@nl;
+  skos:altLabel "bidprentje"@nl, "bidprentjes"@nl, "bidprent"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/ca4ec020-c0c1-48a2-baae-08eb0538c804>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
@@ -30488,10 +30487,10 @@ De norm voor bliksembeveiliging van monumenten is LPL-III."""@nl;
   skos:scopeNote "Kleine penning met draagoog, voorzien van een voorstelling van God, Christus, Maria, een heilige, een paus, een religieus of devotioneel object of van een specifieke religieuze gebeurtenis. (Religieus Erfgoedthesaurus)"@nl;
   skos:altLabel "devotiemedaille"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/73c9e221-4d06-4ed9-b5bc-b84e0f7e7bc3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/24912174-6d85-4465-8bc2-bce21617ad14>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4c001f9e-c594-46bb-be2f-dde87946a176>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/24912174-6d85-4465-8bc2-bce21617ad14>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/a86e493d-322e-4fc9-a1a5-e4a75380e843> .
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/4c001f9e-c594-46bb-be2f-dde87946a176>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/a86e493d-322e-4fc9-a1a5-e4a75380e843> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/7101f41e-a540-49ef-ad6a-0004c18b35da>
   a skos:Concept;
@@ -38170,10 +38169,9 @@ Eenvoudige gegoten ronde kachels waarop men koken kan."""@nl;
   a skos:Concept;
   skos:prefLabel "visstropers"@nl;
   skos:scopeNote "Visstropers zijn personen die zonder de benodigde vergunningen en meestal met verboden vistuig, op grote schaal vis vangen. Visstropers kunnen ook personen zijn die vis uit andersmans vistuig halen of in andermans viswater vissen. (www.debinnenvaart.nl)"@nl;
-  skos:altLabel "schuimvisser"@nl;
+  skos:altLabel "schuimvisser"@nl, "schuimvissers"@nl, "visstroper"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/db4a7619-d236-4b14-8e79-b4a6e890f677>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "schuimvissers"@nl, "visstroper"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/18e38309-d679-490a-80e3-42d86d3e7ccd>
   a skos:Concept;
@@ -53401,7 +53399,8 @@ Het werd bepaald als het gemiddelde waterpeil van het IJ in de periode september
 <https://data.cultureelerfgoed.nl/term/id/cht/175df9f9-519b-434d-a32b-6fa65de14f76>
   a skos:Concept;
   skos:prefLabel "kunsthars"@nl;
-  skos:scopeNote "Een kunsthars is een synthetische stof die dezelfde kenmerken heeft als een natuurlijke hars: het is gietbaar, zacht maar goed hechtend. (Wikipedia)"@nl;
+  skos:scopeNote "Een kunsthars is een synthetische stof die dezelfde kenmerken heeft als een natuurlijke hars: het is gietbaar, zacht maar goed hechtend. (Wikipedia)"@nl,
+    "Een synthetische hars heeft eigenschappen die vergelijkbaar zijn met hars, maar de meeste kunstharsen hebben een veel hoger molecuulgewicht. Voorbeelden zijn acrylhars en epoxyhars."@nl;
   skos:altLabel "synthetische hars"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/014237aa-5381-4dbe-8818-8d15931b3a34>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/5edce4c0-d35f-4d1b-80b1-23352c1c94eb>,
@@ -53413,8 +53412,7 @@ Het werd bepaald als het gemiddelde waterpeil van het IJ in de periode september
     <https://data.cultureelerfgoed.nl/term/id/cht/b555a1e0-e9df-49b8-b4f9-a3df7df59e10>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e081efcc-e83f-4d2d-9c57-1fc630f2da92>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ec9c6969-e9c9-46fd-aeff-2b5250f01d37>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:scopeNote "Een synthetische hars heeft eigenschappen die vergelijkbaar zijn met hars, maar de meeste kunstharsen hebben een veel hoger molecuulgewicht. Voorbeelden zijn acrylhars en epoxyhars."@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/a378ef20-82b4-4fa1-8412-bbca84738129>
   a skos:Concept;
@@ -54405,9 +54403,9 @@ ander cultureel erfgoed als bedoeld in artikel 1.1 van de Erfgoedwet***\""""@nl;
   skos:scopeNote "De verwering van een voorwerp of een gebouw is de schade die wordt veroorzaakt door blootstelling aan het weer, waardoor het oppervlak erodeert en vergaat."@nl;
   skos:altLabel "verweerd"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/12a734f6-1232-4858-850a-a26abbf77918>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/5ab9f655-199f-408d-91a4-1236059fc945>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4df7b719-2168-4333-b870-465c0c5fe989>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/5ab9f655-199f-408d-91a4-1236059fc945>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/4df7b719-2168-4333-b870-465c0c5fe989> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/56febb9b-b817-43e4-a8e2-45f589b08981>
   a skos:Concept;
@@ -55446,10 +55444,10 @@ Wordt aangegeven voor de objectklassen Wegdeel, Spoorbaandeel, Waterdeel en Terr
   skos:scopeNote "Vissersvaartuig gebouwd en ingericht voor de visserij met het trawlnet en meestal met een lengte groter dan 27 m (volgens de meetbrief). (AAT-Ned)"@nl;
   skos:altLabel "trawler"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/3f1ace50-e981-4b2e-9b9b-4bfa2cf0b576>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f488e747-6959-4b8d-991d-15f6c6cb34cf>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/80a148d7-0267-47a9-9cde-0ef4710b6596>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f488e747-6959-4b8d-991d-15f6c6cb34cf>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/80a148d7-0267-47a9-9cde-0ef4710b6596>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7aef988e-ccc2-432c-aef5-fdd8cfe65a41>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
   skos:altLabel "treilers"@nl, "treiler"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/cc6c8811-449c-4f46-bce0-0d8757c92ebd>
@@ -56449,12 +56447,12 @@ Wordt aangegeven voor de objectklassen Wegdeel, Spoorbaandeel, Waterdeel en Terr
 <https://data.cultureelerfgoed.nl/term/id/cht/328593be-881b-49f9-a401-abf18d6a7151>
   a skos:Concept;
   skos:prefLabel "midzwaardjachten"@nl;
-  skos:scopeNote "Het midzwaardjacht is een rank gebouwd scherp model zeiljacht met een beweegbare kiel in het midden van het schip. (Wikipedia)"@nl,
-    "Zeiljachten met een middenzwaard (centerboard). (MARDOC)"@nl;
+  skos:scopeNote "Het midzwaardjacht is een rank gebouwd scherp model zeiljacht met een beweegbare kiel in het midden van het schip. (Wikipedia)"@nl;
   skos:altLabel "centerboardjachten"@nl, "centerboard"@nl, "centerboarden"@nl, "centerboardjacht"@nl,
     "middenzwaardjacht"@nl, "middenzwaardjachten"@nl, "midzwaardjacht"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/44003694-5228-42b4-8aff-b20947e930db>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:scopeNote "Zeiljachten met een middenzwaard (centerboard). (MARDOC)"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/4987a02f-a690-4ce5-8505-c42db4f31e69>
   a skos:Concept;
@@ -57454,9 +57452,10 @@ IJzeren of stalen binnenschepen die de naam en enige kenmerken van de zeeclipper
   a skos:Concept;
   skos:prefLabel "polypropyleen"@nl;
   skos:scopeNote "Een taaie, lichte, stijve kunststof die wordt vervaardigd door de polymerisering van zeer zuiver propyleengas met een metaalorganische katalysator bij een relatief lage druk en temperatuur. (AAT-Ned)"@nl;
-  skos:altLabel "PP"@nl, "polypropeen"@nl;
+  skos:altLabel "PP"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a061ecd4-92f0-47fc-b937-066e78e8d8e0>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "polypropeen"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/52575d3e-fa82-4873-8631-457b4bc6abac>
   a skos:Concept;
@@ -58489,11 +58488,11 @@ IJzeren of stalen binnenschepen die de naam en enige kenmerken van de zeeclipper
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/c277e22a-e53d-4a3f-a21b-34e5fc1e153c>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6be2aff8-2e5d-47f0-be63-85bad91171df>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3f1ace50-e981-4b2e-9b9b-4bfa2cf0b576>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/fa19e3c0-1333-430f-9493-bb801ffd1bd9>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/bfbd8aec-1c5a-4353-93b3-d721fac9881d>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/9ec9ef94-1baa-403d-9336-2a2d5afecb7a>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/fa19e3c0-1333-430f-9493-bb801ffd1bd9>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/e1d85d34-2322-40ec-8e46-b4887042b131>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/bfbd8aec-1c5a-4353-93b3-d721fac9881d>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/9ec9ef94-1baa-403d-9336-2a2d5afecb7a>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/e1d85d34-2322-40ec-8e46-b4887042b131>,
     <https://data.cultureelerfgoed.nl/term/id/cht/22142cc1-bf54-45ad-a0a7-bab3d65d0258>,
     <https://data.cultureelerfgoed.nl/term/id/cht/2d4ff600-cc68-45ac-857e-9086e270d0fa>,
     <https://data.cultureelerfgoed.nl/term/id/cht/2fceeffb-5058-42a2-8472-c4c9198bcaf2>,
@@ -59579,9 +59578,9 @@ IJzeren of stalen binnenschepen die de naam en enige kenmerken van de zeeclipper
   skos:prefLabel "vroeg glaciaal"@nl;
   skos:scopeNote "Vroeg glaciaal de vroege fase van de Weichsel-ijstijd, gekenmerkt door het begin van ijsvorming en de uitbreiding van ijskappen in Noord-Europa."@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b3aada99-ec3a-46b6-bad8-c65ddd3049a3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ebbf3ec4-64d4-4da8-9209-9f40df1128f6>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/9380733e-e359-42bb-b201-a7a1c773dee8> .
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ebbf3ec4-64d4-4da8-9209-9f40df1128f6>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/9380733e-e359-42bb-b201-a7a1c773dee8>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/7fe766e4-afdb-490c-b503-e97a3431aba1>
   a skos:Concept;
@@ -60748,11 +60747,11 @@ IJzeren of stalen binnenschepen die de naam en enige kenmerken van de zeeclipper
     <https://data.cultureelerfgoed.nl/term/id/cht/7bac8443-e20b-457c-bce6-0d873c571fa6>,
     <https://data.cultureelerfgoed.nl/term/id/cht/dd9f3184-0760-4316-a412-34fc11d2f083>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e78b5957-82d3-44dd-b0b0-34be4ff3cf35>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/1485ec75-6001-4109-a057-1ca8756ac57b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/7b795769-2673-4389-9fae-6c6944ece10a>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/cb01cb23-d714-4f95-9e9a-d51556f9b2ac>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/1485ec75-6001-4109-a057-1ca8756ac57b>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/98804ef6-1565-4291-bdfe-9f56e3beb60a>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/7b795769-2673-4389-9fae-6c6944ece10a>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/cb01cb23-d714-4f95-9e9a-d51556f9b2ac>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/98804ef6-1565-4291-bdfe-9f56e3beb60a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/03eab052-1ce6-42c7-a65d-e76bd7763b55>,
     <https://data.cultureelerfgoed.nl/term/id/cht/13428b32-b913-4be4-813f-3f853f316d97>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6c4fd000-4a82-4901-afb2-fa1db3b4d754>,
@@ -61945,11 +61944,11 @@ IJzeren of stalen binnenschepen die de naam en enige kenmerken van de zeeclipper
     <https://data.cultureelerfgoed.nl/term/id/cht/d0c51eed-622c-45d9-8c79-e263443e6e88>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d702f40f-6eca-40eb-9b0f-fc277a6e8cc7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8d6b0f20-84aa-409b-afa0-8022c94a0b8b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/434143d9-2e52-42d8-911a-94f88730530a>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/914203d1-c997-4f68-8acf-e43c340b70bf>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/11f46436-9abc-4c39-b250-85dd44fdd0b2>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/434143d9-2e52-42d8-911a-94f88730530a>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/7d135d66-dd1f-4402-b5e6-d2f25cd43fe9>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/914203d1-c997-4f68-8acf-e43c340b70bf>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/11f46436-9abc-4c39-b250-85dd44fdd0b2>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/7d135d66-dd1f-4402-b5e6-d2f25cd43fe9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/82b58de7-6579-4379-8b3c-8e1af1732847>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7a64d823-6f43-44ff-ac05-7f16b8733038>,
     <https://data.cultureelerfgoed.nl/term/id/cht/040eee44-cdf5-408c-8516-57ce4db2af68>,
@@ -63187,11 +63186,11 @@ De luitafel is een specifiek wiel of schijf die op de koningsspil (de verticale 
     <https://data.cultureelerfgoed.nl/term/id/cht/65523a74-4869-46b7-b4c5-5f9b08560e72>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7d8dd8ae-afe6-4d0d-94c7-96888307aea9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/22e31032-96ff-430b-a8c1-f25ca5ee8faf>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/0e3a026d-e227-4295-a1a6-0a7af073801b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/02a893ad-4fbe-4138-8b2d-2fce01e4de83>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/53197d95-28db-4e07-9e7d-4424c25fc9a1>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/0e3a026d-e227-4295-a1a6-0a7af073801b>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/552062dd-abe7-4e11-bb84-e8a5ac5a0314>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/02a893ad-4fbe-4138-8b2d-2fce01e4de83>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/53197d95-28db-4e07-9e7d-4424c25fc9a1>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/552062dd-abe7-4e11-bb84-e8a5ac5a0314>,
     <https://data.cultureelerfgoed.nl/term/id/cht/2641ba9b-106f-4536-87a1-ec5946a0d8ba>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ab6e5911-5f6c-4647-940d-76b81b408cf3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/0ae056c4-45a3-43db-9a3f-20f1fc036c2b>,
@@ -68162,7 +68161,8 @@ De luitafel is een specifiek wiel of schijf die op de koningsspil (de verticale 
     <https://data.cultureelerfgoed.nl/term/id/cht/e973ffa9-cb2d-4e28-b430-8d290ac053c8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/1ef5a5ca-e17f-4d6c-80e1-a54ce4ae0f88>,
     <https://data.cultureelerfgoed.nl/term/id/cht/b9764d67-e7ff-4f50-9a14-9ce853859ede>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/eaa91356-0e1e-41e2-af40-f9f4ad8f6952>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/eaa91356-0e1e-41e2-af40-f9f4ad8f6952>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/21042b78-08d2-4ff4-9b7d-70a58818f641>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/efaf18e4-3558-459e-bd5e-8e5c11b0e32f>
@@ -68224,9 +68224,10 @@ De luitafel is een specifiek wiel of schijf die op de koningsspil (de verticale 
   a skos:Concept;
   skos:prefLabel "polyethyleenterephthalaat"@nl;
   skos:scopeNote "Polyethyleenterephthalaat (PET) is een thermoplastisch polymeer, vooral bekend om zijn gebruik in verpakkingsmaterialen zoals plastic flessen, vanwege zijn duurzaamheid en recycleerbaarheid."@nl;
-  skos:altLabel "PET"@nl, "polyetheentereftalaat"@nl;
+  skos:altLabel "PET"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a061ecd4-92f0-47fc-b937-066e78e8d8e0>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "polyetheentereftalaat"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/e92c2624-8f1c-4b7e-9937-c49b9ae32af6>
   a skos:Concept;
@@ -70664,12 +70665,12 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     <https://data.cultureelerfgoed.nl/term/id/cht/a1ea6db1-bcd8-473f-894a-176b4ade9624>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a3663391-ff52-4447-b6f8-c757176f080d>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a399b499-737f-424f-86cd-783106f09274>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/a64d1067-8682-4524-acf8-af6c0a61e884>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/831d3b7e-3824-405f-a962-4e079263710a>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/f9c2c3cb-d40d-4420-bbc5-c550f7791887>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/2656705c-fde8-4a11-89f9-1a196c3be22a>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/a64d1067-8682-4524-acf8-af6c0a61e884>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/36f5e5ab-2892-4a9f-9876-6ce595bdc501>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/831d3b7e-3824-405f-a962-4e079263710a>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/f9c2c3cb-d40d-4420-bbc5-c550f7791887>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/2656705c-fde8-4a11-89f9-1a196c3be22a>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/36f5e5ab-2892-4a9f-9876-6ce595bdc501>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7b266a32-cbca-48a5-80df-a738a0f7ddca>,
     <https://data.cultureelerfgoed.nl/term/id/cht/039de477-4cf6-4de1-b82e-bff019c55b63>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a5923c96-630c-4f08-bd15-41fcd401f00f>,
@@ -81512,10 +81513,10 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
   skos:scopeNote "Draagskeletten zijn constructieve systemen van ijzer of beton die de reservoirs dragen. Het draagskelet kan zijn ingevuld met baksteen of beton. Een open draagskelet komt niet veel voor in Nederland. (Toekomst voor watertorens, p. 54)"@nl;
   skos:altLabel "draagskelet"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/4e481c81-319a-44da-86bf-106f145d22c1>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d9b006fd-01e2-4cba-9678-9f5609985273>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/02129beb-7b80-432d-b74e-8aa09e425240>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/c3185866-175f-4dd1-9121-cb379dd4b9c7> .
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d9b006fd-01e2-4cba-9678-9f5609985273>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/02129beb-7b80-432d-b74e-8aa09e425240>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/c3185866-175f-4dd1-9121-cb379dd4b9c7>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/cc6670fd-4382-4fff-9930-4d45aba51bd0>
   a skos:Concept;
@@ -82705,11 +82706,11 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
 <https://data.cultureelerfgoed.nl/term/id/cht/7bb1c34d-ef50-4307-8277-51828ccb3509>
   a skos:Concept;
   skos:prefLabel "cellulose triacetaat"@nl;
-  skos:scopeNote "Een volledig veresterde cellulose-acetaat met drie acetylgroepen per glucose-eenheid. Gebruikt voor triacetaatfilms, die mechanische sterk waren maar te kostbaar voor grootschalige productie. (Project Fotografie)"@nl,
-    "Triacetaat is de verkort naam voor (primaire) cellulose triacetaat, een halfsynthetisch materiaal gemaakt van geregenereerde cellulose. De polymerisatiegraad is ongeveer 225 en is groter dan die van acetaat. Triacetaat wordt sinds 1950 in de vorm van vezels gemaakt."@nl;
+  skos:scopeNote "Een volledig veresterde cellulose-acetaat met drie acetylgroepen per glucose-eenheid. Gebruikt voor triacetaatfilms, die mechanische sterk waren maar te kostbaar voor grootschalige productie. (Project Fotografie)"@nl;
   skos:altLabel "triacetaat"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/602751e9-a9fd-4ab5-97cf-57b42ba3a1a8>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:scopeNote "Triacetaat is de verkort naam voor (primaire) cellulose triacetaat, een halfsynthetisch materiaal gemaakt van geregenereerde cellulose. De polymerisatiegraad is ongeveer 225 en is groter dan die van acetaat. Triacetaat wordt sinds 1950 in de vorm van vezels gemaakt."@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/53b6d2b5-2023-4390-bdc4-a884a9c85b20>
   a skos:Concept;
@@ -85085,11 +85086,11 @@ UV-C of het verre ultraviolet gebied: van 100 tot 280 nm."""@nl;
   skos:altLabel "nat collodiumprocedé"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/617a934f-a368-4945-83c8-228911c4b258>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/5c3f6e72-42c2-4b62-b7d0-6c503a8f957d>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/6a311c19-886b-4132-8219-69ea52bb5fc6>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/c7ada169-b59a-4dc9-b44b-b9ec65f2edd5>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/6a311c19-886b-4132-8219-69ea52bb5fc6>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/c7ada169-b59a-4dc9-b44b-b9ec65f2edd5>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f3b715a7-5c45-40c6-946a-5543a4e97be1>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/bb9f4629-17ad-4831-b9c3-63ddd1d9974b>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/bb9f4629-17ad-4831-b9c3-63ddd1d9974b> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/f75e4efa-e605-4be3-b72c-52936aeae12e>
   a skos:Concept;
@@ -93527,12 +93528,12 @@ Smeltwaterdalen komen veel in reliëfrijke gebieden, zoals op de stuwwallen en i
     <https://data.cultureelerfgoed.nl/term/id/cht/7b9d3f0a-4b89-4193-857f-5c3f98148b1a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7de5b44a-e3f3-418a-a11a-b9b12e3d4179>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7f24fd9b-2d47-4466-a2bc-52e5d1b58e54>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/7f9cd408-db1d-4a61-a2be-387eb090f29a>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/81fb97a4-dde1-43e9-a89c-dfb2833162fe>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/825fbd60-7674-4d5c-8938-7a3743bbeebd>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/8836a4c7-f027-4cf2-9d11-eb35cc5b29ae>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/7f9cd408-db1d-4a61-a2be-387eb090f29a>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/88412afb-2ef2-4a24-9e57-8bdb6e465747>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/81fb97a4-dde1-43e9-a89c-dfb2833162fe>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/825fbd60-7674-4d5c-8938-7a3743bbeebd>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/8836a4c7-f027-4cf2-9d11-eb35cc5b29ae>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/88412afb-2ef2-4a24-9e57-8bdb6e465747>,
     <https://data.cultureelerfgoed.nl/term/id/cht/817e6fc8-7691-4303-a5f5-c6b331a0a65c>,
     <https://data.cultureelerfgoed.nl/term/id/cht/88a816d6-1623-41dd-9369-8045401cdd43>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9ff984c6-9f15-447f-b4be-925e187b221b>,
@@ -94626,12 +94627,12 @@ Smeltwaterdalen komen veel in reliëfrijke gebieden, zoals op de stuwwallen en i
     <https://data.cultureelerfgoed.nl/term/id/cht/2e0c3764-a404-4af1-885c-a4486a21aa98>,
     <https://data.cultureelerfgoed.nl/term/id/cht/69ab9164-1aa3-43f5-b932-755b477a5f7b>,
     <https://data.cultureelerfgoed.nl/term/id/cht/95b325fc-695e-42fd-a217-08211e255ddb>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/bfa8b3ad-b350-4aed-a52d-9238bbd3118c>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/eaffc4bc-b7f3-4b59-bd9a-6f06e7fb63da>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/235641a8-301c-4dc2-8c96-2459d5ab81f9>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/266e8d69-5bdc-4475-9ac7-0348c0724737>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/bfa8b3ad-b350-4aed-a52d-9238bbd3118c>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/3623f818-c26a-42ba-a90e-7b4dcc193bd8>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/eaffc4bc-b7f3-4b59-bd9a-6f06e7fb63da>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/235641a8-301c-4dc2-8c96-2459d5ab81f9>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/266e8d69-5bdc-4475-9ac7-0348c0724737>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/3623f818-c26a-42ba-a90e-7b4dcc193bd8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/379e4377-3213-4760-96f4-c4eb9ed6151d>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a1e41a6c-8876-4e2e-aa31-390db3785edb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e1367707-aabd-4c18-936f-ef45e1bc8e5f>,
@@ -96656,7 +96657,7 @@ Smeltwaterdalen komen veel in reliëfrijke gebieden, zoals op de stuwwallen en i
   a skos:Concept;
   skos:prefLabel "dozen"@nl;
   skos:scopeNote "Een doos is een afsluitbaar object waar iets in wordt opgeborgen of verpakt. Een doos bestaat meestal uit gevouwen karton, eventueel met lijm of plakband dichtgezet. In deze vorm heeft het vaak de vorm van een balk. Met een doos wordt meestal een grote kartonnen doos bedoeld, met geen andere functie dan verpakking of opslag. Voorbeelden zijn een verhuisdoos en een schoenendoos. Een ander soort doos is een tekendoos en is meestal van hout."@nl;
-  skos:altLabel "doos"@nl;
+  skos:altLabel "doos"@nl, "doosje"@nl, "doosjes"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/fcddcb65-f7f7-4d77-99f3-585775d90f52>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7e0bdbf0-2506-4616-9e3d-67222a4fb086>,
@@ -96913,14 +96914,14 @@ Smeltwaterdalen komen veel in reliëfrijke gebieden, zoals op de stuwwallen en i
     <https://data.cultureelerfgoed.nl/term/id/cht/dabcfc6c-60eb-483d-b6f1-94f672530471>,
     <https://data.cultureelerfgoed.nl/term/id/cht/321d0e0a-44c0-4a33-9965-583c6efa00ed>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3fb11ea1-faee-4e1f-ad49-a65133bdb52c>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/9bf6d56f-dd57-4a98-b186-e2abbeda7637>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/101fa280-9508-4f40-ae92-4411ca1d13c3>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/9bf6d56f-dd57-4a98-b186-e2abbeda7637>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/101fa280-9508-4f40-ae92-4411ca1d13c3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a731e202-d08f-417d-8283-c8871fddd026>,
     <https://data.cultureelerfgoed.nl/term/id/cht/13a5cea2-38d2-4141-acbf-6f1ddd84337c>,
     <https://data.cultureelerfgoed.nl/term/id/cht/cef9de71-b81c-478d-8a15-edd2dba99b84>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/6a2080bd-1f06-40d3-a409-e7e865bc69a6>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/71da7e43-1803-4a08-ae8b-19f9661163d9>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/6a2080bd-1f06-40d3-a409-e7e865bc69a6>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/71da7e43-1803-4a08-ae8b-19f9661163d9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5de3c8e5-f13f-4972-b06f-3834d036c790>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9f3f49ea-4067-4c1f-9642-4a0978c15f54>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c79156df-587a-4a5f-bc5d-1bd5c50f3ba8>,
@@ -98086,14 +98087,14 @@ Smeltwaterdalen komen veel in reliëfrijke gebieden, zoals op de stuwwallen en i
     <https://data.cultureelerfgoed.nl/term/id/cht/b1c41b9d-5936-4130-b79d-0ff6ce6c28b5>,
     <https://data.cultureelerfgoed.nl/term/id/cht/b9ddf410-277e-4236-846f-59816b642885>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d88738cd-9899-4b32-a6a2-3b8074609f79>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/f2a2676b-e2fa-4523-a3f2-002fa06923d5>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/ff897877-ee62-47a5-90c1-de4c314ed4e0>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/f2a2676b-e2fa-4523-a3f2-002fa06923d5>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ff897877-ee62-47a5-90c1-de4c314ed4e0>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e16ca0bb-9abf-4768-9548-e0cb23869f6a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/db8e38dc-4bb4-418a-a400-10416cb80623>,
     <https://data.cultureelerfgoed.nl/term/id/cht/36599271-fed2-4055-878b-3bc3b02d0cb7>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/595a79a0-6d04-49cf-a550-69f0694f43a6>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/93d2bac4-6627-4452-91ef-84c3f597d4d0>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/595a79a0-6d04-49cf-a550-69f0694f43a6>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/93d2bac4-6627-4452-91ef-84c3f597d4d0>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ae9bf4fa-ce29-4599-bb65-53a6dd5efa8b>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ce10e89e-6ee3-4f0d-95f4-c02d5e3031c4>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a439f8b3-ff62-4c0b-b190-0bef7a12e4d7>,
@@ -99449,7 +99450,8 @@ Vlucht bij solo-motorfietsen is de sprong, de stand van de vooras ten opzichte v
     <https://data.cultureelerfgoed.nl/term/id/cht/58d463c9-7be7-4846-8de0-3b7816f94cd4>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9aeafae2-f8fd-4456-8b52-2538eb13fea0>,
     <https://data.cultureelerfgoed.nl/term/id/cht/4b3c2daa-6fbe-4632-84ca-34e6686dfc08>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4ba64cdd-ec00-4fb9-936b-1afe5f8f23c1>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/4ba64cdd-ec00-4fb9-936b-1afe5f8f23c1>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/bf67f00c-810c-4cfe-ab57-d11e75bbc87d>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/33076e39-dc68-4e99-9c65-3d45830c1e2e>
@@ -100434,10 +100436,10 @@ Vlucht bij solo-motorfietsen is de sprong, de stand van de vooras ten opzichte v
   a skos:Concept;
   skos:prefLabel "sprengen"@nl;
   skos:scopeNote "Een spreng is een door de mens beïnvloede beekloop en oorsprong. (Thesaurus landschap)"@nl;
-  skos:altLabel "sprang"@nl, "sprangen"@nl, "spreng"@nl, "sprengbeek"@nl, "sprengbeken"@nl,
-    "sprengenbeek"@nl, "sprengenbeken"@nl;
+  skos:altLabel "sprang"@nl, "sprangen"@nl, "spreng"@nl, "sprengbeek"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a2971af0-cde7-4888-b828-33443f702e7d>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "sprengbeken"@nl, "sprengenbeek"@nl, "sprengenbeken"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/0f9e86fd-3887-4423-9f81-beee3ed8d4c1>
   a skos:Concept;
@@ -101601,9 +101603,10 @@ Vlucht bij solo-motorfietsen is de sprong, de stand van de vooras ten opzichte v
   a skos:Concept;
   skos:prefLabel "hofsteden"@nl;
   skos:scopeNote "Een hofstede is een huis met omliggende tuinen en boerenbedrijf."@nl;
-  skos:altLabel "hofstad"@nl, "hofstede"@nl;
+  skos:altLabel "hofstad"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/577c35f2-3621-49dc-9db4-25331b8dbe0c>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "hofstede"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/7e835c3c-7c5e-4d10-95d1-88d1449f2689>
   a skos:Concept;
@@ -107728,16 +107731,16 @@ Vlucht bij solo-motorfietsen is de sprong, de stand van de vooras ten opzichte v
   a skos:Concept;
   skos:prefLabel "klossen (vulstuk)"@nl;
   skos:scopeNote "Houten vulstuk meestal van geringe afmeting."@nl;
-  skos:altLabel "klos (vulstuk)"@nl, "vulklos"@nl, "vulklossen"@nl, "vulplaat"@nl;
+  skos:altLabel "klos (vulstuk)"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/77f91bd1-4367-448a-903c-da826fa40e88>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/b61847c0-42e3-4c67-b37b-6db1cb55ce88>,
     <https://data.cultureelerfgoed.nl/term/id/cht/001ffbdb-589b-4243-84cb-fab6815c4bac>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/95cbb8ee-8ece-4c52-a6c7-29d8a6859e66>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/a60a1274-cf6e-467f-8df4-9a9135b46be7>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/95cbb8ee-8ece-4c52-a6c7-29d8a6859e66>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/a60a1274-cf6e-467f-8df4-9a9135b46be7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/bc6c96ab-5e48-469f-b7d9-554e8af797d1>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c4170b41-71ee-4df3-8b50-af494e2d0674>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "vulplaten"@nl .
+  skos:altLabel "vulklos"@nl, "vulklossen"@nl, "vulplaat"@nl, "vulplaten"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/dab89a30-bec2-459e-a1c9-be972dc8dd1a>
   a skos:Concept;
@@ -110162,15 +110165,15 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
     <https://data.cultureelerfgoed.nl/term/id/cht/d10f00ee-8d19-4b30-b933-0acd643fd6dd>,
     <https://data.cultureelerfgoed.nl/term/id/cht/fb41b47e-6f8f-4873-9e8e-fe49e85ef561>,
     <https://data.cultureelerfgoed.nl/term/id/cht/dc607711-5b26-4e23-89a5-c3f9f24558c3>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/2256cbef-fbf2-42da-8d0b-36b71f854de9>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/88d949bc-3ccd-4540-99f5-3d170a131411>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/2256cbef-fbf2-42da-8d0b-36b71f854de9>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/88d949bc-3ccd-4540-99f5-3d170a131411>,
     <https://data.cultureelerfgoed.nl/term/id/cht/1236e63d-27ab-45df-8946-74cddd7497b3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/eac949dc-4b2e-4cb6-a431-4dc751306beb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ce07c374-be84-419d-8361-9667e56e31d2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/fefa9765-601f-4d37-9f66-440794cab91b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/0acd4396-03f7-4353-b90d-f5097a04a7ec>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/a8fcd9ed-e0b1-440a-8564-4bffe9819dcd>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/0acd4396-03f7-4353-b90d-f5097a04a7ec>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/a8fcd9ed-e0b1-440a-8564-4bffe9819dcd>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f987b37c-16f1-46b8-84f7-30d1c1a95864>,
     <https://data.cultureelerfgoed.nl/term/id/cht/b6d72914-f536-4688-afd3-05e6f2073ac9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/1111c18e-711f-4827-9b2b-0220a303ff1f>,
@@ -113815,10 +113818,9 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
   a skos:Concept;
   skos:prefLabel "supermarkten"@nl;
   skos:scopeNote "Supermarkten zijn winkels voor levensmiddelen en aanvullend assortimen. Behalve levensmiddelen verkopen supermarkten ook verse groente, brood en vlees. Soms behoren kleding en medicijnen ook tot het assortiment. Supermarkten zijn vaak onderdeel van een keten. In Nederland verscheen de eerste echte supermarkt met zelfbediening in Amsterdam, de ‘Suco’ (Supermarkt Combinatie) in 1953. Door de snelle verspreiding van de koelkast in Nederlandse huishoudens werd de (zelfbedienings)supermarkt een succes. (Clé Lesger, Het winkellandschap van Amsterdam, 2013)"@nl;
-  skos:altLabel "grootgrutter"@nl;
+  skos:altLabel "grootgrutter"@nl, "grootgrutters"@nl, "supermarkt"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/10f47eb6-f1a9-465f-b8ab-8381925f039b>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "grootgrutters"@nl, "supermarkt"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/762da04e-8fb6-4f63-9c7d-6f026b502f3a>
   a skos:Concept;
@@ -116266,9 +116268,8 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
     <https://data.cultureelerfgoed.nl/term/id/cht/35b9cd0e-e944-403e-86d0-4d02d18580b2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3e019f35-e940-4fdb-8345-bce354e167fb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f9332efd-3520-4d9a-a4b9-4d3002e41950>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/90dd62f3-22e0-4253-bab7-62af73123b08>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/7fdb5257-5be9-4f3f-9bd2-1fe52eb0a9b8>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/90dd62f3-22e0-4253-bab7-62af73123b08>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/7fdb5257-5be9-4f3f-9bd2-1fe52eb0a9b8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/1462eb2b-5799-412e-a319-1848b3934315>,
     <https://data.cultureelerfgoed.nl/term/id/cht/1e80063c-e8a5-48f7-bc55-e27971ce2177>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9f12e5b2-f85c-4837-a8ff-44d5b169e7ef>,
@@ -116282,7 +116283,8 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
     <https://data.cultureelerfgoed.nl/term/id/cht/ecea30be-8088-42ee-baf7-d53b02d2b389>,
     <https://data.cultureelerfgoed.nl/term/id/cht/14150756-1155-4e59-a84b-4e2f274beea8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/02bde124-9231-4665-9c0a-08c10a9741fa>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/fc831af1-1441-4472-a6a6-b4b68b9e0d91> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/fc831af1-1441-4472-a6a6-b4b68b9e0d91>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/dadfbac9-6b02-47fd-93ed-9b74b1fce1cf>
   a skos:Concept;
@@ -117453,12 +117455,12 @@ niet meer gebonden en het aangetaste materiaal is tot de oorspronkelijke zandkor
 <https://data.cultureelerfgoed.nl/term/id/cht/20cec854-d4b9-4686-bbed-63de2e9d460c>
   a skos:Concept;
   skos:prefLabel "volmolens"@nl;
-  skos:scopeNote "Molen die ingericht is om wollen stoffen te bewerken tot laken, ook wel stinkmolen genoemd daar er nogal kwalijke geurrijke ingredienten worden gebruikt. (Molenwoordenboek G.J. Pouw)"@nl;
+  skos:scopeNote "Molen die ingericht is om wollen stoffen te bewerken tot laken, ook wel stinkmolen genoemd daar er nogal kwalijke geurrijke ingredienten worden gebruikt. (Molenwoordenboek G.J. Pouw)"@nl,
+    "Molen, waarin wollen stoffen gevold werden. De stampers van de molen persten in ranzige boter gedrenkte stoffen hard samen zodat de wollen vezels voller werden tot stevige lakens. Een watermolen in de Geul bij Epen (L.) deed tot 1872 als zodanig dienst. (Haslinghuis)"@nl;
   skos:altLabel "stinkmolen"@nl, "stinkmolens"@nl, "vollersmolen"@nl, "vollersmolens"@nl,
     "volmolen"@nl, "walkmolen"@nl, "walkmolens"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/bef38eca-22f5-4326-b975-b6acecf7c22f>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:scopeNote "Molen, waarin wollen stoffen gevold werden. De stampers van de molen persten in ranzige boter gedrenkte stoffen hard samen zodat de wollen vezels voller werden tot stevige lakens. Een watermolen in de Geul bij Epen (L.) deed tot 1872 als zodanig dienst. (Haslinghuis)"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/ef5c3958-5daa-44d5-b532-755e9c65ae4c>
   a skos:Concept;
@@ -121170,10 +121172,9 @@ Een bekend voorbeeld in Nederland is de Peelrandbreuk."""@nl;
   a skos:Concept;
   skos:prefLabel "portico's"@nl;
   skos:scopeNote "Zuilenhof, door zuilen gedragen voorhal. portiek. (Haslinghuis)"@nl;
-  skos:altLabel "portico"@nl;
+  skos:altLabel "portico"@nl, "porticus"@nl, "porticussen"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b2331d07-8cfc-4ddb-ab21-ed760e7cbc9f>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "porticus"@nl, "porticussen"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/237349be-2d04-41c0-9011-880161dcda1d>
   a skos:Concept;
@@ -122406,15 +122407,15 @@ Een bekend voorbeeld in Nederland is de Peelrandbreuk."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/2deafe27-16a9-40d4-86e3-30bb042f08cd>,
     <https://data.cultureelerfgoed.nl/term/id/cht/39eefcef-168c-418d-9540-784889d3de1e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3ab0a366-48b0-4e54-8339-5d5e8ce0b73f>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/3cb9ca0f-17d8-417f-a84f-b4b9aae48d94>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/40190ece-a046-427c-8773-ca08bbff374c>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/3cb9ca0f-17d8-417f-a84f-b4b9aae48d94>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/40190ece-a046-427c-8773-ca08bbff374c>,
     <https://data.cultureelerfgoed.nl/term/id/cht/58e2e1d1-784b-45dc-b53f-480e98ef5628>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6e2afa5f-175d-49a1-aa74-dc568eb00ef9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6ef17fe4-7ddc-4481-bc7c-b4cfb07eff5f>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6f52c718-4e59-4461-b8f1-87de3dcc08d0>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/6fc0e36b-d91a-4f30-b403-29a42c81e885>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/73c27bf9-1a96-4bd5-91c2-92ac360903c8>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/6fc0e36b-d91a-4f30-b403-29a42c81e885>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/73c27bf9-1a96-4bd5-91c2-92ac360903c8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/74b61997-1ee6-40c5-959c-fb01226506f8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8ec52957-ab0c-47b6-88cf-2e1247d4d3b3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9fe654d4-fbaf-4f80-9efb-ac2168695424>,
@@ -123583,12 +123584,11 @@ In Nederland zijn deze afzettingen veelal gevormd tijdens en vlak na de ijsbedek
   a skos:Concept;
   skos:prefLabel "gebinten"@nl;
   skos:scopeNote "Gebinten zijn een samenstel van twee of meer verticaal geplaatste stijlen, één of twee gebintbalken en hoekverstijvingen."@nl;
-  skos:altLabel "gebint"@nl;
+  skos:altLabel "gebint"@nl, "gebond"@nl, "gebonden"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/4e481c81-319a-44da-86bf-106f145d22c1>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/19aeaf60-71e6-4a44-84ce-d6dbcce537bb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/90106bd8-e48b-4d63-85b2-f1baa2cc9710>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "gebond"@nl, "gebonden"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/833f63f1-cdbc-4c32-8e3d-41194d4aea6b>
   a skos:Concept;
@@ -124779,10 +124779,9 @@ In veel diepe droogmakerijen in West-Nederland ligt deze afzetting aan de opperv
   a skos:Concept;
   skos:prefLabel "buskruitfabrieken"@nl;
   skos:scopeNote "Wordt gebruikt voor fabrieken waar buskruit wordt gemaakt. (AAT-Ned)"@nl;
-  skos:altLabel "buskruitfabriek"@nl;
+  skos:altLabel "buskruitfabriek"@nl, "kruitfabriek"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a752382f-2254-4aba-b325-7d966c4c40f8>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "kruitfabriek"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/5919f9c2-c113-4fcd-8634-95968f786255>
   a skos:Concept;
@@ -126010,15 +126009,15 @@ van de vermenigvuldiging van bestralingssterkte (E in W.m-2) met bestralingsduur
     <https://data.cultureelerfgoed.nl/term/id/cht/7880756a-b5cd-4a36-b877-23f3931168fb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/0d51b463-0ba6-483e-9a62-5785d4de48d2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c5ed9738-d15b-4453-b959-7b986bc7affc>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/a050c0d0-b2d9-466d-bc38-dccf1e035c97>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/d4b7f4b0-26cc-446e-b050-0b6f5bd71901>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/a050c0d0-b2d9-466d-bc38-dccf1e035c97>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d4b7f4b0-26cc-446e-b050-0b6f5bd71901>,
     <https://data.cultureelerfgoed.nl/term/id/cht/63842e28-c7a8-486a-9e10-30c41c861f9a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ede2dacf-934e-4c9d-9190-6494f0f08025>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8c78ff1c-a86e-45a2-a6cb-b59b39b4ab17>,
     <https://data.cultureelerfgoed.nl/term/id/cht/4f56cc05-a3c8-44ed-8ffb-c8f349c011f6>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/91e9fe98-e672-4ea5-a1f2-68fda36119a3>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/dd41da25-401a-4968-a407-2897d66a9510>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/91e9fe98-e672-4ea5-a1f2-68fda36119a3>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/dd41da25-401a-4968-a407-2897d66a9510>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d3a3e2c1-2793-46a1-a2d3-e3acdfaf8cfc>,
     <https://data.cultureelerfgoed.nl/term/id/cht/bc03cc99-39dd-4741-b85f-01ecbc80e8af>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8d39705f-134b-42d6-8097-1076f7f10e19>,
@@ -130916,11 +130915,11 @@ Ooivaaggronden zijn daarnaast ook leemgronden, met roest en grijze vlekken begin
   a skos:Concept;
   skos:prefLabel "eekmolens"@nl;
   skos:scopeNote "Dit type molen, de eekmolen, is ingericht tot het malen van eikenschors t.b.v. de leerlooierijen. (Molenwoordenboek G.J. Pouw)"@nl;
-  skos:altLabel "barkmolen"@nl, "barkmolens"@nl, "eekmolen"@nl, "runmolen"@nl, "runmolens"@nl,
-    "schorsmolen"@nl;
+  skos:altLabel "barkmolen"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/6654db8a-3424-4bf3-bfd8-0490ce52b8ae>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "schorsmolens"@nl;
+  skos:altLabel "barkmolens"@nl, "eekmolen"@nl, "runmolen"@nl, "runmolens"@nl, "schorsmolen"@nl,
+    "schorsmolens"@nl;
   skos:scopeNote "Molens die worden gebruikt om schors te vermalen. (AAT-Ned)"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/2f0b5a17-9898-417d-8dcb-48f2b4b2c9b8>
@@ -132148,10 +132147,10 @@ Ooivaaggronden zijn daarnaast ook leemgronden, met roest en grijze vlekken begin
   a skos:Concept;
   skos:prefLabel "luchtkisten"@nl;
   skos:scopeNote "Luchtdicht afgesloten ruimte, die tot doel heeft een vaartuig, dat vol water staat, drijvende te houden. (De Binnenvaart)"@nl;
-  skos:altLabel "luchtkamer"@nl, "luchtkamers"@nl, "luchtkist"@nl, "luichtkast"@nl,
-    "luichtkasten"@nl;
+  skos:altLabel "luchtkamer"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a93191f2-7f3b-4efa-87f6-50ce3aa70adc>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "luchtkamers"@nl, "luchtkist"@nl, "luichtkast"@nl, "luichtkasten"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/960db084-a70c-4bd7-b7a5-55fd1fa0f32d>
   a skos:Concept;
@@ -135722,7 +135721,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   a skos:Concept;
   skos:prefLabel "scheepsonderdelen"@nl;
   skos:scopeNote "Onderdelen van een watervaartuig. (Rijksdienst voor het Cultureel Erfgoed)"@nl;
-  skos:altLabel "scheepsonderdeel"@nl, "watervaartuigonderdeel"@nl;
+  skos:altLabel "scheepsonderdeel"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/ffab7ecd-8caa-4191-a63f-ac8ed9258b19>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d490f8b1-aacb-4af6-bffa-8c03d4ed95c8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/71a9e33a-6960-4ff6-8944-83ee20c56b1c>,
@@ -135784,14 +135783,14 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     <https://data.cultureelerfgoed.nl/term/id/cht/c8315e09-b252-41c9-be03-73136f16dc6d>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ccb7318a-634c-4867-bb92-2821e1a088ec>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d86bf179-208c-42fd-ab51-5118d7eb4a22>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/dbea229c-b8a1-42c1-b430-859913b913c3>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/e3e2e632-da3f-4b66-bf37-6cb4a4acb6d8>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/dbea229c-b8a1-42c1-b430-859913b913c3>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/e3e2e632-da3f-4b66-bf37-6cb4a4acb6d8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e98e9ad9-2c1f-4ac6-81bc-1818fd40ac2e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ed47d460-e567-4f52-b7e1-8bd8075457a5>,
     <https://data.cultureelerfgoed.nl/term/id/cht/26e7abcc-acb4-49a3-87c0-cef0b3526140>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e0e5752d-0e74-4759-b8ff-3db556b9a2da>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "watervaartuigonderdelen"@nl .
+  skos:altLabel "watervaartuigonderdeel"@nl, "watervaartuigonderdelen"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/fc4b419b-90b9-4eac-a23d-4c17664af622>
   a skos:Concept;
@@ -142182,10 +142181,9 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   a skos:Concept;
   skos:prefLabel "tuien"@nl;
   skos:scopeNote "Tuien zijn kabels die worden gebruikt om stabiliteit te geven aan hoge smalle elementen zoals zendmasten of aan de pylonen op bruggen. Deze bruggen worden dan tuibruggen genoemd. (Rijksdienst voor het Cultureel Erfgoed)"@nl;
-  skos:altLabel "tui"@nl, "tuidraad"@nl;
+  skos:altLabel "tui"@nl, "tuidraad"@nl, "tuidraden"@nl, "tuikabel"@nl, "tuikabels"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/85074203-7473-4702-87c7-b622d6f867fa>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "tuidraden"@nl, "tuikabel"@nl, "tuikabels"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/8d957d43-068e-4601-a060-50b32e40053e>
   a skos:Concept;
@@ -144760,15 +144758,15 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     <https://data.cultureelerfgoed.nl/term/id/cht/d9ba06dd-54de-4d35-90d2-c75c4c66db4e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e072221b-9ba3-4f4c-86d1-51a887ab1e03>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e346fe1f-224a-4088-84ce-b27d8bf86d5c>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/e3971452-38ad-4076-8cc2-db4fdba49f72>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/ec0e7fd4-5631-4467-8f1f-327cb8f1b708>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/e3971452-38ad-4076-8cc2-db4fdba49f72>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ec0e7fd4-5631-4467-8f1f-327cb8f1b708>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f009a9d0-f105-4c79-8b4e-96414a464d95>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f155bb24-750c-4575-be61-4c101e3ca44f>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f3e546e1-e50c-4f0e-9586-0c2ee7abfdf7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f6556dca-86f3-4201-9514-26d0f401f704>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/f86bc258-6154-44a0-8643-5fdd1254fd3c>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f890ffab-ea09-41bb-945b-ababbf61b142>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/f86bc258-6154-44a0-8643-5fdd1254fd3c>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/f890ffab-ea09-41bb-945b-ababbf61b142>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f8b54476-bc33-441e-864d-4247a7bb3bab>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f9d21362-080a-4475-a99d-64fbc6f712d7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f4905a80-2285-47b9-af9d-75ce605e4d6f>,
@@ -145794,6 +145792,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   a skos:Concept;
   skos:prefLabel "aquarellen"@nl;
   skos:scopeNote "Schildering gemaakt met in water gesuspendeerd pigment dat met een penseel is aangebracht op een gewoonlijk papieren drager."@nl;
+  skos:altLabel "aquarel"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/eb6c285d-ac57-49cf-a14e-8b4fe22099c7>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/424160b4-ec76-4c10-b23e-111fd4ee5e70>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
@@ -145957,10 +145956,10 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/0d618188-21e5-4835-8747-ce547ebda585>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5e2b25fc-22ef-42f5-8242-06c90b47967b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/03e55b37-4460-431a-af1d-5d6f0b9e8bdc>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/41b4f6cb-ea7e-4d89-8459-0ec32d069ecb>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/bc04aa6f-212b-48ec-b0af-974ad2b96b84> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/03e55b37-4460-431a-af1d-5d6f0b9e8bdc>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/41b4f6cb-ea7e-4d89-8459-0ec32d069ecb>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/bc04aa6f-212b-48ec-b0af-974ad2b96b84>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/398456a7-6b8c-4a8e-b4ce-34fc6a737f94>
   a skos:Concept;
@@ -156099,6 +156098,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   a skos:Concept;
   skos:prefLabel "Miniatuur (model)"@nl;
   skos:scopeNote "Een miniatuur is een op schaal gemaakt model."@nl;
+  skos:altLabel "miniatuurmodel"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/623e7274-a6cb-4133-b9b4-83f0db8d4f01>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
@@ -156191,9 +156191,9 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     <https://data.cultureelerfgoed.nl/term/id/cht/8921228a-cb09-4da4-9d80-1d2b2c68417d>,
     <https://data.cultureelerfgoed.nl/term/id/cht/4f1f6a98-d639-40f7-9fac-d8b886663e4a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f3a376df-6074-461a-b020-0bf8f5c9e9e1>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/3c55e381-5190-4393-888d-e2e683d769bb>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/eb2a0671-29fa-46e3-b78c-8fac78acd032>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/3c55e381-5190-4393-888d-e2e683d769bb>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/eb2a0671-29fa-46e3-b78c-8fac78acd032> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/92cbc8ef-2ff7-44ff-9199-4308aa5edbc7>
   a skos:Concept;
@@ -156201,9 +156201,8 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   skos:scopeNote "Wapenuitrusting staat in het algemeen voor gebruik voor van kostuums die zijn ontworpen om te dragen ter bescherming van het lichaam tijdens een gevecht. (bron: Encyclo.nl)"@nl;
   skos:altLabel "wapenrusting"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9912210b-59ce-4b7c-a907-cf85f0749514>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/1ddfaa44-903a-450b-aade-2a688842d50b>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ea93b7c6-a6ef-463a-8556-7b37e0fa7200>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/1ddfaa44-903a-450b-aade-2a688842d50b>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/ea93b7c6-a6ef-463a-8556-7b37e0fa7200>,
     <https://data.cultureelerfgoed.nl/term/id/cht/f638b9da-1715-4826-abaa-e09b9179c6b1>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c7e30d6f-193e-4e46-9359-e346c4305bd9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/cfa994ca-40d5-41ba-b994-61157df89ac8>,
@@ -156212,7 +156211,8 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     <https://data.cultureelerfgoed.nl/term/id/cht/92030af0-e837-47a6-b5da-cfec1b88e311>,
     <https://data.cultureelerfgoed.nl/term/id/cht/2fcabc66-7c52-4bf0-8b95-b4272fa31a33>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ea6cc2c5-afbb-4b50-82e7-0f807522087c>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/85150785-4a3c-49f5-8afc-b57f1e1972c1> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/85150785-4a3c-49f5-8afc-b57f1e1972c1>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/65bf74b6-032b-4dd9-9d03-4eb3ba7f9637>
   a skos:Concept;
@@ -158397,6 +158397,7 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
   skos:prefLabel "zilverwerk"@nl;
   skos:scopeNote "Objecten of delen van objecten, vervaardigd uit zilver, vooral fijn, decoratief werk. (AAT)"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b95381ba-539b-4a33-9f78-26797d99f064>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/08abf797-8511-4ebe-8897-37e610e76c44>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/b970ca09-4e73-490b-a713-37e80eef1aa7>
@@ -166261,9 +166262,10 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
   a skos:Concept;
   skos:prefLabel "smalschepen"@nl;
   skos:scopeNote "Nederlands binnenvaartuig uit de 17e eeuw dat door zijn afmetingen nog over een dijk dam of overtoom kon worden gehaald of een sluis van bepaalde afmetingen kon doorvaren. Het draagvermogen was circa 36 ton. (MARDOC)"@nl;
-  skos:altLabel "damloper"@nl, "damlopers"@nl, "smalschip"@nl, "damschuit"@nl, "damschuiten"@nl;
+  skos:altLabel "damloper"@nl, "damlopers"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/c277e22a-e53d-4a3f-a21b-34e5fc1e153c>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "smalschip"@nl, "damschuit"@nl, "damschuiten"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/7e9941c3-1d6d-402c-b9b3-4bcea6f6521b>
   a skos:Concept;
@@ -168621,11 +168623,11 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
   a skos:Concept;
   skos:prefLabel "achtknoop"@nl;
   skos:scopeNote """Vlaamse knoop, steek die in een end wordt gelegd om te beletten dat dit uit een blok of een oog zou slippen, b.v. aan een schoot. Hij wordt gemaakt door een oog te vormen, de tamp achter het end te draaien en daarna door het oog te steken. Men kan de tamp ook enkele malen rond het end slaan nadat
-eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
+eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl,
+    "Knopen die in een end worden gelegd om te voorkomen dat deze uit een blok of oog zouden slippen. (MARDOC)"@nl;
   skos:altLabel "Vlaamse steek"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d1654e7e-81f4-4bc6-ae16-49d74aeeab31>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:scopeNote "Knopen die in een end worden gelegd om te voorkomen dat deze uit een blok of oog zouden slippen. (MARDOC)"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/b9d8e29c-e553-45a1-981d-1444346d73c9>
   a skos:Concept;
@@ -169742,9 +169744,9 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
   skos:scopeNote "Sanitaire artikelen of installaties, de voorwerpen die gebruikt worden voor het samenstellen en inrichten van toiletten, badkamers e.d."@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b962382-0596-49cb-bbcf-db1ea3f471cf>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/7aeef4df-898f-4af2-923f-0ea49ed5e84e>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/965ba110-59cc-4f59-9c80-5730d52b7fe1>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/84040569-8d2e-49e4-b157-f1165b903f12> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/965ba110-59cc-4f59-9c80-5730d52b7fe1>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/84040569-8d2e-49e4-b157-f1165b903f12>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/00215090-aa91-4847-85e3-99335f3b68cf>
   a skos:Concept;
@@ -170969,10 +170971,9 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
   a skos:Concept;
   skos:prefLabel "ganzenleverpaté"@nl;
   skos:scopeNote "Pastei gemaakt van ganzenlever. (MARDOC)"@nl;
-  skos:altLabel "paté de foie gras"@nl;
+  skos:altLabel "paté de foie gras"@nl, "foie gras"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/231e97d9-93a7-470c-9213-80e2ff05de5f>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "foie gras"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/c2188932-aab9-4090-b1d2-3f3a4ea421bf>
   a skos:Concept;
@@ -174216,6 +174217,7 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
   skos:scopeNote "Postartikelen zijn alle artikelen, die nodig zijn om een postbestelling mogelijk te maken."@nl;
   skos:altLabel "postartikel"@nl, "postmateriaal"@nl, "postmaterialen"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/95098be3-5c28-4eea-9847-75f0e6eb3cff>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ba28b611-ca9e-4e8a-9b50-42935408c35b>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/f26246f6-20c5-4e93-a350-113947afb5c9>
@@ -175970,9 +175972,10 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
   a skos:Concept;
   skos:prefLabel "twaalfvoetsjollen"@nl;
   skos:scopeNote "Overnaads gebouwde tweemansmiddenzwaardboot, in 1914 ontworpen door de Engelsman George Cockshott; de romp is geheel open; de tuigage bestaat uit een cattuig met een loggerzeil met zeer steile gaffel en boom."@nl;
-  skos:altLabel "12-voetsjol"@nl, "12-voetsjollen"@nl, "twaalfvoetsjol"@nl;
+  skos:altLabel "12-voetsjol"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/44003694-5228-42b4-8aff-b20947e930db>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:altLabel "12-voetsjollen"@nl, "twaalfvoetsjol"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/5906e7ca-9691-4c24-9b3a-c9e4254d56d6>
   a skos:Concept;
@@ -177161,8 +177164,9 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/2ecc39ff-4a1d-4fd7-955c-d9890867c016>,
     <https://data.cultureelerfgoed.nl/term/id/cht/074ca7c2-30f2-4674-b8c5-51571f50edc8>,
     <https://data.cultureelerfgoed.nl/term/id/cht/12682390-2589-4672-b592-f4bda6b715cb>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4c9f7398-f035-419c-8c1f-97233c9b3501>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/ad1675ae-30eb-4f86-bfe2-9c93cea1deac>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/4c9f7398-f035-419c-8c1f-97233c9b3501>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ad1675ae-30eb-4f86-bfe2-9c93cea1deac>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ae26904b-31c5-4fde-a916-5806c6ab1b3b>,
     <https://data.cultureelerfgoed.nl/term/id/cht/af0356b0-856d-4fcc-b734-25cfa7217cff>,
     <https://data.cultureelerfgoed.nl/term/id/cht/bcfab76b-ea37-46ab-8687-2f65e49f61e5>,
@@ -177171,9 +177175,8 @@ eerst een oog gevormd wordt. (Zeilvaart Lexicon)"""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/f6ec1149-8387-4b68-a00e-73eff4a39247>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8f869f6c-a86c-4156-b60b-8df1f825d39d>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d76d1e86-d109-4f03-b83e-c2e945a27aaa>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/9f2ffbdb-8df2-4ddf-a007-650a50383739>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/b54ff02b-d0ed-4151-91c9-05957a9e9add>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/9f2ffbdb-8df2-4ddf-a007-650a50383739>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/b54ff02b-d0ed-4151-91c9-05957a9e9add>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9518f2d2-b7a2-4b37-bf81-d55ee3a330a1>,
     <https://data.cultureelerfgoed.nl/term/id/cht/96bcb06f-d574-40a1-9da2-599df4ca0609>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e1322ee8-e2e5-4fb2-9fb3-1a071eac8900>,
@@ -180908,12 +180911,12 @@ hout aan een oud stuk hout."""@nl;
   skos:scopeNote "Een raketmotor of reactiemotor is een motor die functioneert door het met kracht uitwerpen van materie (anders gezegd: het met een zekere snelheid uitstoten ervan) in een richting, waardoor de motor dezelfde kracht ondervindt in de tegenovergestelde richting, en daardoor in die tegenovergestelde richting versnelt (derde wet van Newton: actie = – reactie). Het kan gaan om een kortdurend proces dat beschouwd wordt als één gebeurtenis, of om een continu proces gedurende een bepaalde tijd."@nl;
   skos:altLabel "raketmotor"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/01643834-cbcd-471a-ab95-2264c550d8c7>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/30ccc48c-c51b-4e39-8bd3-1b60029212aa>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/66262f13-4f70-4413-b08f-6b47c69de5f6>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/30ccc48c-c51b-4e39-8bd3-1b60029212aa>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/66262f13-4f70-4413-b08f-6b47c69de5f6>,
     <https://data.cultureelerfgoed.nl/term/id/cht/695f0e97-f447-45f4-aba5-628a631fb25b>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d0e0e536-63df-4106-8242-2e911d163d2e>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/e4db5502-c6d5-4be8-9a1e-838548504b21> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/e4db5502-c6d5-4be8-9a1e-838548504b21>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/a42478da-fcce-42a4-b3fd-4c2462d2d1f1>
   a skos:Concept;
@@ -187119,8 +187122,9 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/1b6a86fc-eda9-40fd-80d6-cd73f8106d76>,
     <https://data.cultureelerfgoed.nl/term/id/cht/21d31f00-2a9a-491a-959a-318fec9bea0c>,
     <https://data.cultureelerfgoed.nl/term/id/cht/25d8a262-75b0-4d63-bf63-2bfe0f7ce729>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/306c98c3-5719-46c2-8e74-e386be7c329e>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/37e866f9-7083-4d61-bd26-fd251f61a631>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/306c98c3-5719-46c2-8e74-e386be7c329e>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/37e866f9-7083-4d61-bd26-fd251f61a631>,
     <https://data.cultureelerfgoed.nl/term/id/cht/3a7759ec-7350-4dbe-b3fc-0cd01c740a0a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6bb1c445-2d45-4da3-a497-3a606f2437c2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/753df04a-cdf0-4d3f-bfd2-9d3c0aa97a78>,
@@ -187129,9 +187133,8 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/85238786-bae0-4858-a330-5f44ccc53db7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/99b96519-cf90-45ca-936a-4d2e98979ab0>,
     <https://data.cultureelerfgoed.nl/term/id/cht/b15ebfe5-47b7-4c90-a210-5e9c7f0163a9>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/c5b1c1fb-8a40-402e-b79a-e257a4613b0c>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/cd7c3f66-4186-455e-8848-ce526954ce67>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/c5b1c1fb-8a40-402e-b79a-e257a4613b0c>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/cd7c3f66-4186-455e-8848-ce526954ce67>,
     <https://data.cultureelerfgoed.nl/term/id/cht/da8c3594-4f1e-4d0f-be16-62b86f04a991>,
     <https://data.cultureelerfgoed.nl/term/id/cht/dd8b1567-cbf7-49c9-b05d-b2b16c4054d3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/e8c0f711-0623-4eac-b65c-aa4630fd8c09>,
@@ -190874,18 +190877,17 @@ hout aan een oud stuk hout."""@nl;
   a skos:Concept;
   skos:prefLabel "masten"@nl;
   skos:scopeNote "Lange opstaande paal op schepen, bestemd om de zeilen en het want te dragen."@nl;
-  skos:altLabel "mast"@nl;
+  skos:altLabel "mast"@nl, "scheepsmast"@nl, "scheepsmasten"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/1557bed5-9337-4f79-b016-aded10a5c852>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/2f20e117-1272-4007-989a-3b5a568fb92e>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/67360db6-53c5-41cf-9d83-ea35baeb7171>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/9970219e-a126-43cb-8286-4dc6197a2aba>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/67360db6-53c5-41cf-9d83-ea35baeb7171>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/9970219e-a126-43cb-8286-4dc6197a2aba>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ff853ea2-7c8c-471d-93b7-bdc6378cdf09>,
     <https://data.cultureelerfgoed.nl/term/id/cht/52c2ae12-8eb6-4f45-a371-4e6713ee45c9>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5a678bc0-6185-4b06-83fe-d88c808ff8ba>,
     <https://data.cultureelerfgoed.nl/term/id/cht/5ad70e78-dc47-4d48-966b-8aa4c276e6e0>,
     <https://data.cultureelerfgoed.nl/term/id/cht/a73636db-2c26-469e-a385-0e923df10929>;
-  skos:altLabel "scheepsmast"@nl, "scheepsmasten"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/4bfa3a58-373e-41a5-ae72-bbfae0c12309>
   a skos:Concept;
@@ -192132,9 +192134,8 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/4466ba44-888e-45db-8b9d-06e33c6f2e92>,
     <https://data.cultureelerfgoed.nl/term/id/cht/401dd189-9745-4a51-ac2b-44f131134ee5>,
     <https://data.cultureelerfgoed.nl/term/id/cht/ff84f5fa-6731-4e02-8aff-2525fd8fcebe>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/0185eb0c-bfb8-42e5-ad24-5da296adba59>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/0f3f865e-2f05-410b-a1b7-74b8a41ac9b3>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/0185eb0c-bfb8-42e5-ad24-5da296adba59>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/0f3f865e-2f05-410b-a1b7-74b8a41ac9b3>,
     <https://data.cultureelerfgoed.nl/term/id/cht/100d34dc-ed0b-4e91-aa19-91dabd52c8c7>,
     <https://data.cultureelerfgoed.nl/term/id/cht/339c49d4-f06f-49ab-b2e3-4db38e5d127e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/4bed5861-932a-42e3-b343-68502317dc6f>,
@@ -192142,7 +192143,8 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/7e8a5498-7cfa-47df-9a65-74d6f48bc8ef>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8ccc224d-4631-4721-b1bb-4649396e1e29>,
     <https://data.cultureelerfgoed.nl/term/id/cht/96cec15e-dc9c-406e-a34a-9f1dd2bc5810>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/b5363b8a-5ee4-4e66-a232-3f66228422ff> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/b5363b8a-5ee4-4e66-a232-3f66228422ff>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/bd378d0e-f751-4451-b01a-78cc9bfb433a>
   a skos:Concept;
@@ -192953,7 +192955,8 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/ca651438-94c1-44fd-85c3-79db95d8937e>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c7a4744b-8266-467e-8b90-342eadbeb275>,
     <https://data.cultureelerfgoed.nl/term/id/cht/7d4c13ae-755c-4ed8-b713-84eb56102a89>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/1227bed0-7aea-4ebc-b03c-e080ece75eac>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/1227bed0-7aea-4ebc-b03c-e080ece75eac>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/8dc5b2c8-116f-4447-a0f0-bc2ad428e196>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/12281e9d-4ab2-48ab-9616-423a238e0a6d>
@@ -195485,6 +195488,7 @@ hout aan een oud stuk hout."""@nl;
   skos:scopeNote "Illustraties, pagina's, artikelen of kolommen tekst die uit boeken, kranten, dagbladen of andere gedrukte bronnen afkomstig zijn. (AAT-Ned)"@nl;
   skos:altLabel "knipsel"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/91712616-6dec-4871-8fdc-c317850c20d1>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/06016597-7c45-4c2f-9e44-366517ba362c>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/26f10df0-8829-4330-8994-7911fa40dc6c>
@@ -201349,9 +201353,9 @@ hout aan een oud stuk hout."""@nl;
   skos:prefLabel "lansonderdelen"@nl;
   skos:scopeNote "Lansonderdelen zijn alle delen van waar uit een lans is opgebouwd. Een lans (Lat. Lancia) is een stoot- of steekwapen. Een lans bestaat uit een lange schacht, van bijvoorbeeld essen of bamboe, of staal. Aan het einde is een platte metalen kling bevestigd met een ronde of bladvormige doorsnede. Een lans heeft een totale lengte van 3,5 tot 4,5 meter. Het greepeinde was soms voorzien van een handbeschermer en verzwaard met kegelvormige verdikkingen, zodat het zwaartepunt bij de hand lag."@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/bfa5acbd-ed55-4787-a217-db06688d2331>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/70107690-3db6-4dce-88c3-648c44c219fa>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/952be7e9-a855-4e8b-a91b-d6694a8fc556>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/70107690-3db6-4dce-88c3-648c44c219fa>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/952be7e9-a855-4e8b-a91b-d6694a8fc556> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/db32587d-9a31-47e5-b460-862e22e76da3>
   a skos:Concept;
@@ -204920,6 +204924,7 @@ hout aan een oud stuk hout."""@nl;
   a skos:Concept;
   skos:prefLabel "gouaches"@nl;
   skos:scopeNote "Schildering met dekkende waterverf op perkament of papier."@nl;
+  skos:altLabel "gouache"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d71d8783-3f40-4400-993a-c5c6fe9a4caf>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
@@ -213122,12 +213127,13 @@ hout aan een oud stuk hout."""@nl;
   a skos:Concept;
   skos:prefLabel "ambtenaren"@nl;
   skos:scopeNote "Verwijst in algemene zin naar personeel dat in dienst is bij een overheid, op alle jurisdictieniveaus. (AAT)"@nl;
-  skos:altLabel "ambtenaar"@nl, "gemeentepersoneel"@nl;
+  skos:altLabel "ambtenaar"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/db4a7619-d236-4b14-8e79-b4a6e890f677>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/cc28a6a0-5634-47f2-94ed-fe95cd52ba3f>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/b0077226-dc14-454d-906f-126ece318548>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/d2ce2dff-d7dd-440c-b5f1-25f61052c44c>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/b0077226-dc14-454d-906f-126ece318548>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/d2ce2dff-d7dd-440c-b5f1-25f61052c44c>;
+  skos:altLabel "gemeentepersoneel"@nl .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/ef2e9812-69f2-4e2a-ac37-7952f0832189>
   a skos:Concept;
@@ -218283,6 +218289,59 @@ Their function is to prevent outward displacement of supporting elements (e.g. r
   skos:prefLabel "Naoorlogs academisme"@nl;
   skos:scopeNote "Naoorlogs academisme verwijst doorgaans naar de voortzetting of opleving van traditionele, klassieke bouw- en kunstprincipes in de periode vlak na de Tweede Wereldoorlog (ca. 1945–1960), als tegenhanger van het naoorlogs modernisme."@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/faa473dc-0eeb-481f-bd36-51c43e77c609>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/ba28b611-ca9e-4e8a-9b50-42935408c35b>
+  a skos:Concept;
+  skos:prefLabel "enveloppen (post)"@nl;
+  skos:scopeNote "Verwijst naar de papieren omslag, meestal rechthoekig van vorm, waarin een brief, kaart of ander document wordt verpakt ter verzending per post."@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/452857b0-ac11-4c7b-b48e-85bd8931a777>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/bf67f00c-810c-4cfe-ab57-d11e75bbc87d>
+  a skos:Concept;
+  skos:prefLabel "oranjepenning"@nl;
+  skos:scopeNote "Zilveren of bronzen penning verbonden aan de Huisorde van Oranje-Nassau, uitgereikt aan personen die uitzonderlijke verdiensten hebben bewezen aan het Koninklijk Huis of de maatschappij."@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/949e4827-f900-45e5-8828-94e38419a466>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/b508b4cb-87c4-4ea0-9028-cfdfebd38401>
+  a skos:Concept;
+  skos:prefLabel "bordspellen"@nl;
+  skos:scopeNote "Een spel dat wordt gespeeld op of rond een speciaal daarvoor ontworpen bord, waarbij spelers volgens regels materiaal zoals pionnen, kaarten, dobbelstenen of tegels gebruiken. Onder een bordspel verstaan we zowel traditionele spellen (bijvoorbeeld schaak, dammen, ganzenbord) als moderne tabletop-spellen (bijvoorbeeld strategiespellen en cooperative spellen)."@nl;
+  skos:altLabel "bordspel"@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/84fa70e2-1466-46c4-8945-0dd0332e3a3a>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/08abf797-8511-4ebe-8897-37e610e76c44>
+  a skos:Concept;
+  skos:prefLabel "miniatuurzilver"@nl;
+  skos:scopeNote "Miniatuur objecten en figuren vervaardigd uit zilver."@nl;
+  skos:altLabel "etagèrezilver"@nl, "miniatuur zilver"@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/f0bbf5a5-6a55-4371-bdc0-c4eb73b240f9>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/8dc5b2c8-116f-4447-a0f0-bc2ad428e196>
+  a skos:Concept;
+  skos:prefLabel "kinderserviezen"@nl;
+  skos:scopeNote "Serviesgoed is de verzamelnaam voor alle eetgerei (uitgezonderd het couvert) dat van porselein, aardewerk of een ander materiaal is gemaakt, zoals borden en bekers. Kinderservies bestaan uit fysiek kleinere versies van dit soort sets."@nl;
+  skos:altLabel "kinderservies"@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/2ab34639-aaf6-40b5-ad8e-07d2da0a0b1b>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/21042b78-08d2-4ff4-9b7d-70a58818f641>
+  a skos:Concept;
+  skos:prefLabel "uitnodigingen"@nl;
+  skos:scopeNote "Een brief of kaart om iemand uit te nodigen voor een (bijzondere)gelegenheid."@nl;
+  skos:altLabel "uitnodiging"@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/91712616-6dec-4871-8fdc-c317850c20d1>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/06016597-7c45-4c2f-9e44-366517ba362c>
+  a skos:Concept;
+  skos:prefLabel "krantenknipsels"@nl;
+  skos:scopeNote "Illustraties, pagina's, artikelen of kolommen tekst die uit kranten afkomstig zijn."@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/26d8645b-f034-45ab-9bb4-43cb1de59f69>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>
