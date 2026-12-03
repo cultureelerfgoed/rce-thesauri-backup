@@ -56287,9 +56287,9 @@ Leeuwarden en van cassaties in Groningse zaken (Universiteit Leiden. 2016)"""@nl
   
   <https://data.niod.nl/WO2_Thesaurus/21859> a <http://schema.org/Thing>, skos:Concept,
       <http://schema.org/Event>;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/helfricha>;
-    dcterms:modified "2025-10-09T11:49:09.500Z"^^xsd:dateTime;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#location> <https://data.niod.nl/WO2_Thesaurus/locations/13342>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/VosJ>;
+    dcterms:modified "2026-12-02T09:35:52.125Z"^^xsd:dateTime, "2026-12-02T09:36:00.090Z"^^xsd:dateTime;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#location> <https://data.niod.nl/WO2_Thesaurus/locations/15958>;
     <http://schema.org/startDate> "1944-07-21"^^xsd:date;
     dcterms:source "https://wikimiddenbrabant.nl/Vliegtuigcrash_Vijfhuizen,_21_juli_1944"@nl;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/helfricha>;
@@ -58398,8 +58398,8 @@ https://wo2.collectienederland.nl/"""@nl;
   
   <https://data.niod.nl/WO2_Thesaurus/22056> a <http://schema.org/Thing>, skos:Concept,
       <http://schema.org/Event>;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-07-28T14:39:48.304Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/VosJ>;
+    dcterms:modified "2026-12-02T10:04:04.954Z"^^xsd:dateTime;
     <http://www.w3.org/2003/01/geo/wgs84_pos#location> <https://data.niod.nl/WO2_Thesaurus/locations/22053>;
     <http://schema.org/startDate> "1944-03-31"^^xsd:date;
     dcterms:source "https://www.aga-museum.nl/de-aanslag-op-electrozuur-1944/"@nl, "http://www.janbonekamp.nl/verhalen/de-aanslag-op-de-fabriek-electro/"@nl;
@@ -58408,7 +58408,7 @@ https://wo2.collectienederland.nl/"""@nl;
     dcterms:created "2026-07-14T14:03:24.556Z"^^xsd:dateTime;
     skos:prefLabel "Aanslag Electrofabriek Amsterdam-Noord"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
-    skos:scopeNote "De Aanslag op de Electrofabriek in Amsterdam-Noord vond plaats op 31 maart 1944. De Electro Zuur- en Waterstoffabriek fabriek produceerde chemische stoffen voor de metaalproductie. Door de fabriek te saboteren hoopte de Raad van Verzet (RVV) dat de Duitse oorlogsindustrie vertraging zou oplopen. De aanslag werd uitgevoerd door verzetsdeelnemers Gerrit van der Veen, Gerben Wagenaar, Jan Brasser, Jan Bonekamp, Ferry van der Ham, Joop Asjes, Mijndert van der Horst, Joop Jongh en Johan Limpers."@nl;
+    skos:scopeNote "De Aanslag op de Electrofabriek in Amsterdam-Noord vond plaats op 31 maart 1944. De Electro Zuur- en Waterstoffabriek produceerde chemische stoffen voor de metaalproductie. Door de fabriek te saboteren hoopte de Raad van Verzet (RVV) dat de Duitse oorlogsindustrie vertraging zou oplopen. De aanslag werd uitgevoerd door verzetsdeelnemers Gerrit van der Veen, Gerben Wagenaar, Jan Brasser, Jan Bonekamp, Ferry van der Ham, Joop Asjes, Mijndert van der Horst, Joop Jongh en Johan Limpers."@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Event> .
   
   <https://data.niod.nl/WO2_Thesaurus/22058> a <http://schema.org/Thing>, skos:Concept,
@@ -194420,8 +194420,8 @@ Bron: Wikipedia"""@nl .
   <https://data.niod.nl/WO2_Thesaurus/locations/13342> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "52.35"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.6772"^^xsd:float;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/helfricha>;
-    dcterms:modified "2025-10-09T11:49:09.500Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/VosJ>;
+    dcterms:modified "2026-12-02T09:35:32.347Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/klijne>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/7048>;
     dcterms:created "2021-06-04T12:18:28.981Z"^^xsd:dateTime;
@@ -225257,8 +225257,8 @@ Bron: Wikipedia"""@nl .
   <https://data.niod.nl/WO2_Thesaurus/locations/15958> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.6072"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.0961"^^xsd:float;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/klijne>;
-    dcterms:modified "2021-06-18T10:31:25.800Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/VosJ>;
+    dcterms:modified "2026-12-02T09:35:52.128Z"^^xsd:dateTime, "2026-12-02T09:36:00.093Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/klijne>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/7049>;
     dcterms:created "2021-06-18T10:31:03.089Z"^^xsd:dateTime;
