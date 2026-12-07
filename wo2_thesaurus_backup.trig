@@ -151695,7 +151695,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.1268464085464"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2025-03-26T15:44:41.488Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T08:14:59.450Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> true;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogVoordeRechterConcept> true;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
@@ -151704,10 +151704,10 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     dcterms:created "2017-12-20T19:38:33.000Z"^^xsd:dateTime;
     skos:prefLabel "Fort Haerlem"@nl, "'Fort Haerlem'"@de, "'Fort Haerlem'"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Fort Haerlem in Hellevoetsluis, ook Kamp Voorne en Putten genoemd, was van 1946 tot 1950 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
+    skos:scopeNote "Fort Haerlem in Hellevoetsluis was een kazerne gesitueerd in de verdedigingswerken van de stad. Van 1946 tot 1950 was het in gebruik als interneringskamp (bijzondere rechtspleging) en werd het Kamp Voorne en Putten genoemd. Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
     skos:altLabel "Kamp Voorne en Putten"@nl, "Bewaring- en Verblijfskamp Voorne en Putten"@nl,
       "Kazerne Haerlem"@nl, "Bewaringskamp Fort Haerlem"@nl, "Kazerne Fort Haerlem"@nl,
-      "Kamp Voorne & Putten"@nl;
+      "Kamp Voorne & Putten"@nl, "Gevangenkamp Fort Haerlem"@nl, "Bewaringskamp Voorne & Putten"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5791> a <http://schema.org/Thing>, skos:Concept,
