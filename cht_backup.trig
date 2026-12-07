@@ -27830,7 +27830,8 @@
       <https://data.cultureelerfgoed.nl/term/id/cht/1ca2f005-848f-4fa3-882f-331a51868cf6>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f54167f8-92e2-4789-bc9f-bfb1e07fb5f7>,
       <https://data.cultureelerfgoed.nl/term/id/cht/6784a2d4-7288-4494-ab8c-7bae2fd2c577>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/84c87ebb-b2b3-4c80-b3d1-56fe7e32e56f>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/84c87ebb-b2b3-4c80-b3d1-56fe7e32e56f>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/7aaec32c-eeca-4931-a779-ec57b2c378fe>;
     skos:prefLabel "zakken"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>;
@@ -38534,9 +38535,11 @@ L. Ploos van Amstel jr., Bouwstoffen, 's-Gravenhage-Leiden-Naarden 1960."""@nl .
       "Vrijstaande driedimensionale voorstelling in natuursteen, hout, ivoor, terracotta, beton, keramiek, gips, metaal of kunststof. (Haslinghuis)"@nl;
     dcterms:created "2016-11-07T09:16:24.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
+    dcterms:modified "2026-12-07T08:46:48.462Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-F4691D3C2E6C1436798CE8DCC5F7809C;
     skos:exactMatch <https://id.erfgoed.net/thesauri/erfgoedtypes/888>, <https://hdl.handle.net/20.500.11840/termmaster10067494>;
+    skos:altLabel "beeldje"@nl, "beeld"@nl, "beeldjes"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/623e7274-a6cb-4133-b9b4-83f0db8d4f01>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/9b9b9e35-2453-4caf-a0c6-5a6aa72986fd>,
       <https://data.cultureelerfgoed.nl/term/id/cht/fbae77f6-7a1a-4449-865f-8b4ae8ddefdd>,
@@ -38568,6 +38571,7 @@ L. Ploos van Amstel jr., Bouwstoffen, 's-Gravenhage-Leiden-Naarden 1960."""@nl .
       <https://data.cultureelerfgoed.nl/term/id/cht/e460b2f0-7f3e-4b85-9b4e-65afddf2b5e7>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ed9bbfc9-acb8-4b2b-b440-fdbe442f9c27>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f358f13b-16e0-49a4-b8e8-cffafc132f1c>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "beelden"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>,
       <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
@@ -69982,11 +69986,12 @@ https://hdl.handle.net/20.500.11840/termmaster10068601U"""@nl;
     skos:scopeNote "In volmolens, kommen waarin het laken voor de tweede maal werd gevold, onder toevoeging van water, waardoor het bij de eerste bewerking toegevoegde vuil wegspoelde."@nl;
     dcterms:created "2016-10-17T07:38:25.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:20:05.153Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T15:44:12.570Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10070750>;
+    skos:altLabel "waskom"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/04770e4f-1c11-40e7-a256-9de8c6d569c6>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "waskommen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/cd5057d1-a06f-4759-a484-6fc14b33fcd3>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -78861,6 +78866,16 @@ hout aan een oud stuk hout."""@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/1e636076-2022-4355-b19f-c664e3e4d37c>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:48:48.669Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T15:48:48.912Z"^^xsd:dateTime;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "vaatwerk"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/1e653d71-eafa-4a51-9e2a-4408bdca1c5d>
     a skos:Concept;
@@ -108869,6 +108884,7 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10069596>;
     skos:altLabel "uniform"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/5dec9aa2-5ced-4f77-b929-c043b90b2a8f>;
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/47061e73-e488-472f-87e4-87477aee91b0>;
     skos:related <https://data.cultureelerfgoed.nl/term/id/cht/6cdac64c-399c-40a4-9851-32cca44c3049>;
     skos:prefLabel "uniformen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/335e0ad9-4675-4fb4-b512-53201c577fd0>,
@@ -114570,6 +114586,18 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/3226ade0-e976-45fe-9121-6803730893a1>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:42:41.589Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T16:10:40.529Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Pluim>;
+    skos:altLabel "pluim"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a85ab94f-c6ee-48a7-bed1-c02e9c37d133>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "pluimen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/3227a9fb-0ef6-49c2-bd1e-4a40a1840f15>
     a skos:Concept;
     skos:scopeNote "Landhuizen van (adellijke) landheren, vroeger vaak versterkt, met omringende landerijen. (AAT-Ned)"@nl;
@@ -115757,6 +115785,19 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/32cd970e-371f-4103-9861-23aa01b73f5b>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:40:26.477Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T15:41:16.970Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Prentenboek>;
+    skos:altLabel "Prentenboek"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b2619bd2-0cdc-4fb1-9998-a69d9ab08421>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "prentenboeken"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+    skos:definition "Een prentenboek is een boek waar tekst en illustraties elkaar aanvullen en samen een kort verhaal vertellen. "@nl .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/32ce64a9-ba84-46bd-8691-2d1a6e5afb96>
     a skos:Concept;
@@ -153289,6 +153330,17 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/4673a02c-7645-4b0e-9e5e-7917fe9127f2>
+    a skos:Concept;
+    dcterms:created "2026-12-07T09:00:11.530Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T09:05:07.007Z"^^xsd:dateTime;
+    skos:altLabel "klisteerspuiten"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/51ecf3d1-e469-4f70-b5cb-19d2dfee99aa>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "klisteerspuit"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/467653cd-5894-46da-a8f4-d3ac9f1ed5c7>
     a skos:Concept;
     skos:scopeNote "Een aromatische organische verbinding heeft ten minste een benzeenring in de molecuulstructuur."@nl,
@@ -154209,6 +154261,16 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#specification> "In koren- en pelmolens."@nl .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/47061e73-e488-472f-87e4-87477aee91b0>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:45:18.181Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T15:45:18.431Z"^^xsd:dateTime;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/2efc6873-a0c8-45f5-b575-10254d667765>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "uniformjas"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/4706ed0e-4eff-4fa6-ac26-94fa06ed8a9a>
     a skos:Concept;
@@ -173433,7 +173495,8 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
       <https://data.cultureelerfgoed.nl/term/id/cht/11279b42-092e-4483-abac-0d80c5d03dbd>,
       <https://data.cultureelerfgoed.nl/term/id/cht/65d64691-a27d-4e8b-90b9-4ca4354c3161>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7f34ddfb-147a-469c-a621-e5baf9a38bf8>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/f1d347dc-c689-4132-8b97-eba15e077342>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/f1d347dc-c689-4132-8b97-eba15e077342>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/4673a02c-7645-4b0e-9e5e-7917fe9127f2>;
     skos:prefLabel "medische uitrusting"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f3f0a047-bb1b-4278-a9bd-7dd467286e77>;
@@ -195261,7 +195324,8 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
       <https://data.cultureelerfgoed.nl/term/id/cht/c7d1439d-28fb-4e40-a2d4-a22e85481273>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f9cdf2cc-866e-4298-9140-ddade6b47f0a>,
       <https://data.cultureelerfgoed.nl/term/id/cht/3d3b5c9a-f510-4ad5-bc52-2d5c998bc229>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/744f5413-4bb1-4d62-8c78-b7cae00f6d29>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/744f5413-4bb1-4d62-8c78-b7cae00f6d29>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/cc3d2e08-5a70-4d72-94a2-61ab0d6f47d6>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "kleding"@nl, "Kleidung"@de, "clothing"@en, "vêtements"@fr;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
@@ -251181,6 +251245,17 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
       <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/7aaec32c-eeca-4931-a779-ec57b2c378fe>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:38:39.549Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T15:38:53.744Z"^^xsd:dateTime;
+    skos:altLabel "tabakszak"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/0258243c-a2e0-4ae1-91b1-3aa8e4d37fd2>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "tabakszakken"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/7aaf7025-da39-42ab-b111-e3ebd17e4125>
     a skos:Concept;
@@ -315926,7 +316001,8 @@ hout op de plaats waar aangetast hout is verwijderd."""@nl;
       <https://data.cultureelerfgoed.nl/term/id/cht/f21f95d0-1852-4a6d-ac28-5f3ec49753be>,
       <https://data.cultureelerfgoed.nl/term/id/cht/c8abfdd7-66e8-4c9a-8443-9cce27d69e7b>,
       <https://data.cultureelerfgoed.nl/term/id/cht/be60d28b-caa5-46e9-bc5f-f0b11dc1d306>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/b307f806-940b-4630-b558-290e2a4dd439>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/b307f806-940b-4630-b558-290e2a4dd439>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/1e636076-2022-4355-b19f-c664e3e4d37c>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "gereedschap en uitrusting voor materialen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>;
@@ -339961,12 +340037,16 @@ In Nederland zijn deze afzettingen veelal gevormd tijdens en vlak na de ijsbedek
       "Kostuumaccessoires zijn onderdelen van de kleding die worden toegevoegd aan de belangrijkste kledingstukken die het lichaam bedekken. Ze kunnen praktisch en decoratief of alleen decoratief zijn. De meest gebruikelijke accessoires zijn schoenen, tassen, riemen, shawls, handschoenen en hoeden."@nl;
     dcterms:created "2016-11-07T07:55:35.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
+    dcterms:modified "2026-12-07T16:10:25.353Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10069210>;
     skos:closeMatch <http://vocab.getty.edu/aat/300209273>;
     skos:altLabel "kostuumaccessoires"@nl, "kostuumaccessoire"@nl, "kledingaccessoire"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/5dec9aa2-5ced-4f77-b929-c043b90b2a8f>;
-    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/3eb2f4a6-e1c6-4f9d-a760-d23530089323>;
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/3eb2f4a6-e1c6-4f9d-a760-d23530089323>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/3226ade0-e976-45fe-9121-6803730893a1>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/f79527a6-93c7-4015-9e87-519f0d5110ab>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "kledingaccessoires"@nl, "costume accessories"@en;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -357616,7 +357696,8 @@ E.J. Haslinghuis-H. Janse, Bouwkundige termen, Leiden 1997."""@nl .
       <https://data.cultureelerfgoed.nl/term/id/cht/5a36c0b7-4ed3-40c4-b4e6-6b05c571c4e2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/5ac79d8c-4a6e-451a-b0e9-d7fa9d117cde>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ba7d6dfc-69b2-42bb-b57f-9a57eda27096>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/feba8d6c-bc8d-49d8-909d-efff81106a04>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/feba8d6c-bc8d-49d8-909d-efff81106a04>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/32cd970e-371f-4103-9861-23aa01b73f5b>;
     skos:related <https://data.cultureelerfgoed.nl/term/id/cht/04c77b9f-2362-4e09-b6d7-22f747f41f35>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "books"@en, "boeken"@nl;
@@ -362765,7 +362846,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-03T16:42:17.683Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T16:11:02.270Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -380207,7 +380288,8 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
       <https://data.cultureelerfgoed.nl/term/id/cht/da66c90e-8e91-44f1-ad74-36037d4ef70d>,
       <https://data.cultureelerfgoed.nl/term/id/cht/09a02d9d-f7c1-42d8-9cbc-fe97efa5ac83>,
       <https://data.cultureelerfgoed.nl/term/id/cht/8510b85f-6fd8-44f8-893d-1e833c8de11a>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/98b1b11a-d6c6-4f15-90e9-7e64ca8ec0d9>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/98b1b11a-d6c6-4f15-90e9-7e64ca8ec0d9>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/bf0f89ee-6181-4942-b56c-5471fd6f54ea>;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "schrijfbenodigdheden"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/364cccf3-f779-431f-b82b-9d61f329677d>;
@@ -380440,6 +380522,19 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
       <https://data.cultureelerfgoed.nl/term/id/cht/d66e69b6-88f5-42b7-8d37-d69797bea5af>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/bf0f89ee-6181-4942-b56c-5471fd6f54ea>
+    a skos:Concept;
+    dcterms:created "2026-12-07T15:59:46.866Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T16:03:47.777Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Puntenslijper>;
+    skos:altLabel "potloodslijper"@nl, "puntenslijper"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/bee588b0-97ca-41b5-b10f-51191ac57db5>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "puntenslijpers"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+    skos:definition "Een puntenslijper of potloodslijper is een apparaat dat wordt gebruikt om de punt van een potlood te slijpen. Een voorbeeld is een metalen blokje met daarin een conisch gat met aan de bovenkant een mesje geschroefd. Door het potlood met een draaiende beweging in dit gat te duwen, slijpt het mesje een beetje hout van het potlood en komt de (grafiet)stift weer tevoorschijn en vormt een punt."@nl .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/bf0f91e5-4965-4124-8f23-e4cf68c85467>
     a skos:Concept;
@@ -399160,8 +399255,11 @@ Specifiek verwijst de \"kruistaart\" naar een kruisvormige verbinding of verster
     skos:scopeNote "Schilderen dat wordt gedaan op de voorzijde of de achterzijde van glas, waarbij al dan niet de verf wordt gebrandschilderd op het glas. (AAT-Ned)"@nl;
     dcterms:created "2016-10-05T06:48:20.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-07T16:08:34.092Z"^^xsd:dateTime;
     skos:exactMatch <http://vocab.getty.edu/aat/300263757>, <https://hdl.handle.net/20.500.11840/termmaster10064855>;
+    skos:altLabel "glasschildering"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/638b0d5f-5331-461c-89c9-8e607deaf32c>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "glasschilderen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
@@ -409759,6 +409857,17 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/cd5057d1-a06f-4759-a484-6fc14b33fcd3>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/cc3d2e08-5a70-4d72-94a2-61ab0d6f47d6>
+    a skos:Concept;
+    dcterms:created "2026-12-07T16:05:29.841Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T16:05:56.267Z"^^xsd:dateTime;
+    skos:altLabel "hes"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/5dec9aa2-5ced-4f77-b929-c043b90b2a8f>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "hessen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/cc3e271d-05a8-4e8c-b005-cc59f6b33dcd>
     a skos:Concept;
@@ -491343,6 +491452,19 @@ Wordt aangegeven voor de objectklassen Wegdeel, Spoorbaandeel, Waterdeel en Terr
       <https://data.cultureelerfgoed.nl/term/id/cht/2eb5c960-2a5b-43eb-9ba2-35890eb19d5e>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/f79527a6-93c7-4015-9e87-519f0d5110ab>
+    a skos:Concept;
+    dcterms:created "2026-12-07T16:11:02.024Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T16:11:46.346Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Corsage>;
+    skos:altLabel "corsage"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a85ab94f-c6ee-48a7-bed1-c02e9c37d133>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "corsages"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+    skos:definition "Een corsage is een bloemstukje dat ter hoogte van de borst op de kleding wordt gedragen, het stukje bestaat meestal uit een of twee bloemen en wat groen. Een corsage wordt gedragen ter gelegenheid van een plechtige gebeurtenis."@nl .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/f79702bd-d491-47e4-928e-301457e35f6e>
     a skos:Concept;
