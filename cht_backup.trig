@@ -90265,6 +90265,19 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/2472ddd4-ebbd-41a6-9cf9-91195d1da272>
+    a skos:Concept;
+    dcterms:created "2026-12-07T17:11:53.292Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T17:13:11.137Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Kokarde>;
+    skos:altLabel "kokarde"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/c202c252-00b0-449e-96f9-dab5b49d85f9>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "kokardes"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+    skos:definition "Een kokarde is een meestal rond insigne, vaak gedragen op een hoed of muts, dat een bepaald land, gebied of organisatie (zoals een leger, koninklijk huis of politieke partij) of een bepaalde rang of functie symboliseert."@nl .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/24780212-f5c5-4bcd-9576-3ec8ce50bd58>
     a skos:Concept;
     dcterms:created "2016-10-17T07:32:04.000Z"^^xsd:dateTime;
@@ -159497,9 +159510,11 @@ Ooivaaggronden zijn daarnaast ook leemgronden, met roest en grijze vlekken begin
     skos:scopeNote "Reliëf met tekst en/of voorstelling in was of lak, gemaakt met behulp van een zegelstempel. Ook de afdruk van een inktstempel. De zegel dient als naamteken, als erkenning of bekrachtiging van een belangrijke akte of oorkonde."@nl;
     dcterms:created "2016-10-07T12:26:10.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-07T16:58:20.232Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
-    skos:altLabel "zegel"@nl;
+    skos:altLabel "zegel"@nl, "lakzegel"@nl, "lakzegels"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/91712616-6dec-4871-8fdc-c317850c20d1>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "zegels"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -190441,6 +190456,18 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/5b428cb8-fb52-4fda-add4-cfd12e676d45>
+    a skos:Concept;
+    dcterms:created "2026-12-07T17:02:19.296Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T17:03:06.768Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Hoepel>;
+    skos:altLabel "hoepel"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d604b9dd-f176-4223-96a0-746f3cee3415>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "hoepels"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/5b439c64-bfe5-429a-80f3-6f5873fd5bf2>
     a skos:Concept;
     skos:scopeNote "Gemaakt in een stijl, die reeds achterhaald is. (Haslinghuis)"@nl;
@@ -194085,6 +194112,17 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/5d4b7a70-ad06-464b-920f-5dbd79bec359>
+    a skos:Concept;
+    dcterms:created "2026-12-07T17:05:58.297Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T17:06:22.010Z"^^xsd:dateTime;
+    skos:altLabel "poppenwagen"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d604b9dd-f176-4223-96a0-746f3cee3415>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "poppenwagens"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/5d4ba32f-d92a-4ffe-b9a3-7196353359c5>
     a skos:Concept;
@@ -316002,7 +316040,8 @@ hout op de plaats waar aangetast hout is verwijderd."""@nl;
       <https://data.cultureelerfgoed.nl/term/id/cht/c8abfdd7-66e8-4c9a-8443-9cce27d69e7b>,
       <https://data.cultureelerfgoed.nl/term/id/cht/be60d28b-caa5-46e9-bc5f-f0b11dc1d306>,
       <https://data.cultureelerfgoed.nl/term/id/cht/b307f806-940b-4630-b558-290e2a4dd439>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/1e636076-2022-4355-b19f-c664e3e4d37c>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/1e636076-2022-4355-b19f-c664e3e4d37c>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/e8ccda0a-776b-4cb8-bdd3-705e724333a7>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "gereedschap en uitrusting voor materialen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>;
@@ -362846,7 +362885,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-07T16:11:02.270Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T17:11:53.532Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -364168,8 +364207,11 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:Concept;
     dcterms:created "2018-05-31T07:23:45.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/>;
+    dcterms:modified "2026-12-07T17:09:02.464Z"^^xsd:dateTime;
+    skos:altLabel "bovenstukjes"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/5dec9aa2-5ced-4f77-b929-c043b90b2a8f>;
-    skos:prefLabel "bovenstukjes"@nl;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "bovenkleding"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/80bce233-9106-4139-96c6-92a99060f778>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -385617,7 +385659,8 @@ Een hutkom was een half ingegraven, rechthoekig gebouwtje. Het had geen bovengro
       <https://data.cultureelerfgoed.nl/term/id/cht/7230b354-9566-49e1-a42e-6a688fa3dd8e>,
       <https://data.cultureelerfgoed.nl/term/id/cht/6c1a79bd-2290-4f08-af3c-6133e4238c0f>,
       <https://data.cultureelerfgoed.nl/term/id/cht/001d7f24-7e0e-4daa-b7f8-50f5211f5dd0>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/4810b8d7-5b68-4fc4-9897-3e123cbd5363>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/4810b8d7-5b68-4fc4-9897-3e123cbd5363>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/2472ddd4-ebbd-41a6-9cf9-91195d1da272>;
     skos:prefLabel "insignes"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/80bce233-9106-4139-96c6-92a99060f778>,
       <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
@@ -428728,7 +428771,9 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
       <https://data.cultureelerfgoed.nl/term/id/cht/c3bc5d80-beab-4e0a-b7a6-603169f5462c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/59d2d918-5c7b-4a33-9bd7-b227819b4751>,
       <https://data.cultureelerfgoed.nl/term/id/cht/84fa70e2-1466-46c4-8945-0dd0332e3a3a>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/7d235549-8a1f-4ab8-9d39-249cd5179b88>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/7d235549-8a1f-4ab8-9d39-249cd5179b88>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/5b428cb8-fb52-4fda-add4-cfd12e676d45>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/5d4b7a70-ad06-464b-920f-5dbd79bec359>;
     skos:related <https://data.cultureelerfgoed.nl/term/id/cht/a5cea4f2-ae71-4072-98f1-6e173245cb69>,
       <https://data.cultureelerfgoed.nl/term/id/cht/2a118b3f-2c01-4bd9-a5c3-cfaab9c71916>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
@@ -460701,6 +460746,17 @@ door J Van Beylen"""@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
     <https://data.cultureelerfgoed.nl/id/rnce#image> <https://images.memorix.nl/rce/thumb/440x440/53c7f6ae-6a5c-b3b0-0d37-c2555eff44a1.jpg> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/e8ccda0a-776b-4cb8-bdd3-705e724333a7>
+    a skos:Concept;
+    dcterms:created "2026-12-07T16:47:59.298Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-07T16:48:42.930Z"^^xsd:dateTime;
+    skos:altLabel "werktuig"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "werktuigen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/e8d88ef7-62fe-4d74-b529-627cf8556954>
     a skos:Concept;
