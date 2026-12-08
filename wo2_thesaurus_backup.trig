@@ -18996,10 +18996,11 @@ Bron: Wikipedia"""@nl;
     skos:scopeNote "Het Fernandes Nuneshuis was een bejaardentehuis voor Portugees-Joodse vrouwen vanaf 60 jaar, opgericht in 1786. In januari 1943 werden de bewoners van het tehuis tijdens een razzia weggevoerd en gedeporteerd."@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/1870> a <http://schema.org/Thing>, skos:Concept;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/jornaj>;
-    dcterms:modified "2024-05-15T07:21:19.998Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-08T13:58:36.698Z"^^xsd:dateTime, "2026-12-08T13:58:36.946Z"^^xsd:dateTime;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://images.memorix.nl/niod/thumb/1000x1000/045f56e5-7bfe-bc07-df91-cfdc8faaca1d.jpg"@nl;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://beeldbankwo2.nl/nl/beelden/detail/471a3362-025a-11e7-904b-d89d6717b464/media/045f56e5-7bfe-bc07-df91-cfdc8faaca1d"@nl;
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Koopvaardij&oldid=44979919"@nl;
-    <https://data.niod.nl/organizationsWO2/videoURL> "https://youtu.be/fzh8yPE-TRI";
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/demoadmin>;
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/2268>, <https://data.niod.nl/WO2_Thesaurus/3486>,
@@ -58860,8 +58861,7 @@ https://wo2.collectienederland.nl/"""@nl;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.84744661290325"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.868602851745759"^^xsd:float;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-10-21T14:26:35.481Z"^^xsd:dateTime, "2026-10-21T14:26:43.705Z"^^xsd:dateTime,
-      "2026-10-21T14:26:43.948Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T14:40:25.076Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://studiezaal.nijmegen.nl/HttpHandler//icoon.ico?file=2285880704";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://studiezaal.nijmegen.nl/detail.php?id=2276014151";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/hasHighlightedObjects> <https://studiezaal.nijmegen.nl/detail.php?id=177046>;
@@ -58875,7 +58875,7 @@ https://wo2.collectienederland.nl/"""@nl;
     dcterms:created "2026-10-21T14:15:04.388Z"^^xsd:dateTime;
     skos:prefLabel "Politiebureau aan de Lindenberg (Nijmegen)"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Politiebureau aan de Lindenberg (Nijmegen) was het hoofdbureau van de Nijmeegse politie op de Valkhof 10-12. Tijdens de Duitse bezetting was ook de Ortskommandantuur van de Wehrmacht in dit gebouw en in de naastgelegen Sociëteit Burgerlust gevestigd. Hier werd Joodse roofkunst opgeslagen en werd een bunker gebouwd. Van september 1944 tot december 1945 waren de gebouwen een interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden van collaboratie opgesloten. Dit kamp werd Interneeringskamp der Grensbewaking Nijmegen of simpelweg Kamp Valkhof genoemd."@nl;
+    skos:scopeNote "Politiebureau aan de Lindenberg (Nijmegen) was het hoofdbureau van de Nijmeegse politie op de Valkhof 10-12. Tijdens de Duitse bezetting was ook de Ortskommandantuur van de Wehrmacht in dit gebouw en in de naastgelegen Sociëteit Burgerlust gevestigd. Hier werd Joodse roofkunst opgeslagen en werd een bunker gebouwd. Van september 1944 tot december 1945 waren de gebouwen een interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden van collaboratie opgesloten. Dit kamp werd Interneeringskamp der Grensbewaking Nijmegen of simpelweg Kamp De Valkhof genoemd."@nl;
     skos:altLabel "Politiebureau Valkenhof"@nl, "Interneeringskamp Valkhof"@nl, "Interneeringskamp der Grensbewaking te Nijmegen"@nl,
       "Kamp van Bewaking Valkhof"@nl, "Kamp van Bewaring Nijmegen"@nl, "Kamp Valkhof 12"@nl,
       "Kamp De Valkhof"@nl, "Hoofdbureau van politie aan de Lindenberg"@nl;
@@ -59659,13 +59659,13 @@ https://wo2.collectienederland.nl/"""@nl;
       "Liempt A. van, Kopgeld: Nederlandse premiejagers op zoek naar joden, 1943 (Amsterdam 2002)"@nl,
       "http://www.dedokwerker.nl/kopgeld.html (1 september 2016)"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-11-02T08:26:19.616Z"^^xsd:dateTime, "2026-11-02T08:26:19.754Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-08T09:55:22.301Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogVoordeRechterConcept> true;
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/demoadmin>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/2245>;
     dcterms:created "2016-08-01T19:20:03.000Z"^^xsd:dateTime;
-    skos:prefLabel "Kopgeld"@nl;
+    skos:prefLabel "Kopgeld"@nl, "Bounty"@en, "Kopfgeld"@de;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
     skos:scopeNote "Kopgeld refereert aan de premie die de Duitse bezetter betaalde vanaf het voorjaar van 1943 voor elke aangegeven Jood. Aanvankelijk bedroeg dit 2,50 gulden maar dat werd stapsgewijs verhoogd tot veertig gulden."@nl .
   
@@ -96042,8 +96042,8 @@ Bron: Wikipedia"""@nl;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "52.078317292740984"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.13112354709395"^^xsd:float;
     dcterms:references "NIOD"@nl;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2025-08-29T07:34:35.115Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-07T14:47:30.817Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://proxy.archieven.nl/large/39/875EFBA8E2BA51ABBA4FE6D152AAB2C9?dummy=dummy.png";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://hetutrechtsarchief.nl/collectie/875EFBA8E2BA51ABBA4FE6D152AAB2C9";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/hasHighlightedObjects> <https://beeldbankwo2.nl/nl/beelden/detail/d2d4a3c4-025a-11e7-904b-d89d6717b464/media/2e9c0be6-7b09-c680-cd85-e65c5cd7eae7>,
@@ -96059,7 +96059,7 @@ Bron: Wikipedia"""@nl;
     skos:prefLabel "Kriegswehrmachtsgefängnis Utrecht"@nl, "Kriegswehrmachtsgefängnis"@de,
       "Kriegswehrmachtsgefängnis"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Het Huis van Bewaring Utrecht, gedurende de Duitse bezetting de Kriegswehrmachtsgefängnis genoemd, was een gevangenis aan de Gansstraat in Utrecht. Tijdens de Duitse bezetting was het Huis van Bewaring in gebruik als de Kriegswehrmachtsgefängnis. Het was de enige gevangenis in bezet Nederland die als krijgsraad van de Wehrmacht dienden. Er werden daarom zowel Duitse militairen als verzetsdeelnemers berecht. Het Huis van Bewaring Utrecht was van mei 1945 tot 1950 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
+    skos:scopeNote "Het Huis van Bewaring Utrecht, gedurende de Duitse bezetting de Kriegswehrmachtsgefängnis genoemd, was een gevangenis aan de Gansstraat in Utrecht. Tijdens de Duitse bezetting was het Huis van Bewaring in gebruik als de Kriegswehrmachtsgefängnis. Het was de enige gevangenis in bezet Nederland die als krijgsraad van de Wehrmacht diende. Er werden daarom zowel Duitse militairen als verzetsdeelnemers berecht. Het Huis van Bewaring Utrecht was van mei 1945 tot 1950 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
     skos:altLabel "Kriegswehrmachtsgefängnis te Utrecht"@nl, "Gevangenis Gansstraat"@nl,
       "Strafgevangenis Gansstraat"@nl, "Gevangenis aan de Gansstraat"@nl, "Huis van Bewaring Utrecht"@nl,
       "Huis van Bewaring Gansstraat"@nl;
@@ -143123,7 +143123,7 @@ De eerste gevangenen waren Polen, die op 12 september 1939 binnengebracht werden
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "106.809382"^^xsd:float;
     dcterms:references "J. van Dulm et al., Geïllustreerde Atlas van de Japanse Kampen in Nederlands-Indië 1942-1945 (Purmerend: Asia Maior, 2000) "@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2022-11-17T11:54:36.386Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T15:54:40.467Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://images.memorix.nl/niod/thumb/640x480/907ce5e9-7398-7365-3ef3-331918956e56.jpg"@nl;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "http://beeldbankwo2.nl/nl/beelden/detail/09e38412-025a-11e7-904b-d89d6717b464/media/907ce5e9-7398-7365-3ef3-331918956e56"@nl;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/hasHighlightedObjects> <https://www.nationaalarchief.nl/onderzoeken/fotocollectie/ad9cd6ae-d0b4-102d-bcf8-003048976d84>,
@@ -143142,7 +143142,8 @@ De eerste gevangenen waren Polen, die op 12 september 1939 binnengebracht werden
     skos:prefLabel "Tjideng"@de, "Tjideng"@en, "Tjideng"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
     skos:scopeNote "Tjideng was een vrouwenkamp en opvangkamp op West-Java in Batavia. Het kamp bevond zich in een omheinde woonwijk in het westen van de stad. Van augustus 1942 tot 23 augustus 1945 fungeerde Tjideng als vrouwenkamp. Van 23 augustus 1945 tot eind februari 1946 was het een opvangkamp."@nl;
-    skos:altLabel "Bunsho I Kamp 1"@nl, "Kamp Tjideng"@nl, "Tjideng-kamp"@nl .
+    skos:altLabel "Bunsho I Kamp 1"@nl, "Kamp Tjideng"@nl, "Tjideng-kamp"@nl;
+    skos:hiddenLabel "Batavia, Kamp Tjideng"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/3797> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
@@ -150274,21 +150275,27 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5699> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.8360647"^^xsd:float;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.281479"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.837262712337484"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.283380910309057"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2025-04-02T14:51:08.338Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T15:38:07.893Z"^^xsd:dateTime, "2026-12-07T15:38:17.030Z"^^xsd:dateTime,
+      "2026-12-07T15:38:16.950Z"^^xsd:dateTime;
+    dcterms:source "https://www.oorlogsslachtofferswestbetuwe.nl/bewaar--en-verblijfkamp-neerijnen.html"@nl,
+      "https://www.bommelerwaardgids.nl/nieuws/algemeen/15205/zoals-de-waard-was-kamp-neerijnen-werd-verkocht-1971-"@nl,
+      "https://rozet.nl/catalogus/1901761/"@nl, "https://www.bd.nl/neerijnen/de-2e-tieflaarsestraat-2-in-neerijnen-kent-een-nogal-bewogen-geschiedenis~a8c557fa/?referrer=https%3A%2F%2Fwww.google.com%2F"@nl;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> true;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogVoordeRechterConcept> true;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/4999>, <https://data.niod.nl/WO2_Thesaurus/8176>;
     dcterms:created "2017-12-11T08:35:50.000Z"^^xsd:dateTime;
-    skos:prefLabel "Kamp Neeryen"@nl, "'Kamp Neeryen'"@de, "Camp 'Neeryen'"@en;
+    skos:prefLabel "Kamp Neerijnen"@nl, "'Kamp Neerijnen'"@de, "Camp 'Neerijnen'"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Kamp Neeryen in Waardenburg was van 1946 tot 1951 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
-    skos:altLabel "Kamp Neerijen"@nl, "Bewaringskamp Neeryen"@nl, "Interneeringskamp Neeryen"@nl,
-      "Kamp te Neerijen"@nl, "Interneringskamp Neeryen"@nl .
+    skos:scopeNote "Kamp Neerijnen in Waardenburg was van 5 mei 1945 tot 15 januari 1946 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten. Het kamp bevond zich in een barakkenkamp naast Kasteel Neerijnen wat al in 1943 door de Duitsers gebouwd was maar slechts tijdelijk als noodziekenhuis had gediend."@nl;
+    skos:altLabel "Kamp Neeryen"@nl, "Bewaringskamp Neeryen"@nl, "Interneeringskamp Neeryen"@nl,
+      "Kamp te Neerijen"@nl, "Interneringskamp Neeryen"@nl, "Barakkenkamp Neerijnen"@nl,
+      "Vrouwenkamp Neerijnen"@nl, "Vrouwenkamp te Neerijnen"@nl, "Bewaar- en Verblijfkamp Neerijnen"@nl,
+      "Kamp Waardenburg"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5700> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
@@ -151584,7 +151591,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.662548"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-08-18T15:20:38.872Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T14:50:32.628Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://upload.wikimedia.org/wikipedia/commons/a/a5/Benthienkazerne_%28Dordrecht%29.jpg?20240417131307";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://commons.wikimedia.org/wiki/File:Benthienkazerne_(Dordrecht).jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> true;
@@ -151597,7 +151604,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
     skos:scopeNote "Kamp Benthienkazerne in Dordrecht was van 1945 tot 1950 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
     skos:altLabel "Benthem Kazerne"@nl, "Interneeringskamp Benthienkazerne"@nl, "Interneringskamp Benthienkazerne"@nl,
-      "Benthemkazerne"@nl, "Benthienkazerne"@nl .
+      "Benthemkazerne"@nl, "Benthienkazerne"@nl, "Kamp Dordrecht"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5786> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
@@ -151739,7 +151746,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.7092241"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2025-04-16T11:40:36.801Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-07T14:48:52.133Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://images.memorix.nl/niod/thumb/1000x1000/c3b44adc-56f4-8e89-5486-cb475b7ad21a.jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://beeldbankwo2.nl/nl/beelden/detail/88d46d5e-025a-11e7-904b-d89d6717b464/media/c3b44adc-56f4-8e89-5486-cb475b7ad21a";
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Stearine_Kaarsenfabriek_(Gouda)&oldid=68626295"@nl,
@@ -151751,8 +151758,9 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     dcterms:created "2017-12-20T19:38:50.000Z"^^xsd:dateTime;
     skos:prefLabel "Kamp Gouda"@nl, "'Kamp Gouda'"@de, "Camp 'Gouda'"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Kamp Gouda in Gouda was van 1945 tot 1951 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten. Het kamp was gevestigd op het terrein van de kaarsenfabriek Apollo. De gevangenen werden tewerkgesteld in twee fabrieksloodsen die Kamp Westerbork en Kamp Vught werden genoemd."@nl;
-    skos:altLabel "Interneeringskamp Apollo"@nl, "Interneringskamp Apollo"@nl, "Bewaringskamp Apollo"@nl .
+    skos:scopeNote "Kamp Gouda in Gouda was van 1945 tot 1951 in gebruik als interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten. Het kamp was gevestigd op het terrein van de kaarsenfabriek Apollo en werd daarom ook Kamp Apollo genoemd. De gevangenen werden tewerkgesteld in twee fabrieksloodsen die Kamp Westerbork en Kamp Vught werden genoemd."@nl;
+    skos:altLabel "Interneeringskamp Apollo"@nl, "Interneringskamp Apollo"@nl, "Bewaringskamp Apollo"@nl,
+      "Kamp Apollo"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5793> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
