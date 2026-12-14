@@ -23149,8 +23149,8 @@ Bron: Wikipedia"""@nl;
   
   <https://data.niod.nl/WO2_Thesaurus/19117> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2025-08-29T07:20:09.641Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-14T16:11:59.236Z"^^xsd:dateTime;
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Jappenkampen_in_Nederlands-Indi%C3%AB&oldid=61194883"@nl;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/kampen/3726>, <https://data.niod.nl/WO2_Thesaurus/kampen/3743>,
@@ -23159,7 +23159,7 @@ Bron: Wikipedia"""@nl;
       <https://data.niod.nl/WO2_Thesaurus/kampen/6151>, <https://data.niod.nl/WO2_Thesaurus/kampen/3748>,
       <https://data.niod.nl/WO2_Thesaurus/19118>, <https://data.niod.nl/WO2_Thesaurus/19122>,
       <https://data.niod.nl/WO2_Thesaurus/19125>, <https://data.niod.nl/WO2_Thesaurus/19129>,
-      <https://data.niod.nl/WO2_Thesaurus/19151>;
+      <https://data.niod.nl/WO2_Thesaurus/19130>, <https://data.niod.nl/WO2_Thesaurus/19151>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/19098>;
     dcterms:created "2022-10-31T15:07:07.182Z"^^xsd:dateTime;
     skos:prefLabel "Bunsho III (burgerkampen)"@nl;
@@ -23382,14 +23382,14 @@ Bron: Wikipedia"""@nl;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "-7.297884262790295"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "110.40524868564918"^^xsd:float;
     dcterms:references "J. van Dulm et al., Geïllustreerde Atlas van de Japanse Kampen in Nederlands-Indië 1942-1945 (Purmerend: Asia Maior, 2000) "@nl;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2025-08-29T07:20:12.330Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-14T16:11:59.232Z"^^xsd:dateTime;
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Ambarawa_(Semarang)&oldid=61654773"@nl,
       "http://www.japanseburgerkampen.nl/Banjoebiroe%2012.htm"@nl, "https://bersiapkampen.nl/Banjoebiroe%209B.htm"@nl,
       "https://www.indischekamparchieven.nl/nl/zoeken?mivast=963&mizig=247&miadt=963&miaet=14&micode=kampen&minr=1395680&milang=nl&misort=unittitle%7Casc&miview=ika2"@nl;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/kampen/7166>, <https://data.niod.nl/WO2_Thesaurus/kampen/7165>;
-    skos:broader <https://data.niod.nl/WO2_Thesaurus/19098>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/19098>, <https://data.niod.nl/WO2_Thesaurus/19117>;
     dcterms:created "2022-11-03T12:52:03.051Z"^^xsd:dateTime;
     skos:prefLabel "Banjoebiroe 12"@nl, "Banjoebiroe 12"@de, "Banjoebiroe 12"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
