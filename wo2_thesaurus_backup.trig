@@ -75230,7 +75230,7 @@ Wikipedia, https://nl.wikipedia.org/w/index.php?title=Kamikaze&oldid=50264377 [g
     dcterms:modified "2020-01-22T09:14:31.000Z"^^xsd:dateTime .
   
   <https://data.niod.nl/WO2_Thesaurus/6564> a skos:ConceptScheme;
-    dcterms:modified "2026-11-23T12:23:46.892Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-15T13:07:04.387Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     dcterms:created "2018-08-27T11:46:50.000Z"^^xsd:dateTime;
@@ -151119,7 +151119,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.840833"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2025-05-20T08:11:38.373Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-15T08:29:48.166Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://proxy.archieven.nl/large/131/1D1EC9889C7F441C8F2B6B720DFF6D24";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://proxy.archieven.nl/131/8BA807B8893941E4A8E518045BA0C650";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/hasHighlightedObjects> <https://proxy.archieven.nl/131/564B1858FE0D42CE90AA9A12015A20BC>,
@@ -151135,7 +151135,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     dcterms:created "2017-12-11T10:56:02.000Z"^^xsd:dateTime;
     skos:prefLabel "Fort bij Spijkerboor"@nl, "'Fort bij Spijkerboor'"@de, "'Fort bij Spijkerboor'"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Fort bij Spijkerboor in Middenbeemster was een fort, (hulp)gevangenis en interneringskamp (bijzondere rechtspleging). Van september 1939 tot mei 1940 zaten Duitse krijgsgevangenen en staatsgevaarlijk geachte Nederlanders in het fort gevangen. Van 1943 tot 1944 was het fort een hulpgevangenis van de Duitse bezetter. Van 1 mei 1946 tot 1 juli 1947 was het fort in gebruik als interneringskamp. Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
+    skos:scopeNote "Fort bij Spijkerboor in Middenbeemster was een fort, (hulp)gevangenis en interneringskamp (bijzondere rechtspleging). Van september 1939 tot mei 1940 zaten Duitse krijgsgevangenen en staatsgevaarlijk geachte Nederlanders in het fort gevangen. Van 1943 tot 1944 was het fort een hulpgevangenis van de Duitse bezetter. Van 5 mei 1945 tot 1 juli 1947 was het fort in gebruik als interneringskamp. Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
     skos:altLabel "Fort Spijkerboor"@nl, "Kamp Spijkerboor"@nl, "Bewaringskamp Spijkerboor"@nl,
       "Gevangenis Spijkerboor"@nl, "Strafgevangenis Spijkerboor"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
@@ -260997,6 +260997,28 @@ Bron: http://www.virtueelindie.nl/"""@nl .
     skos:prefLabel "Moleneind (voormalige straat)"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564> .
   
+  <https://data.niod.nl/WO2_Thesaurus/locations/22100> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "47.466667"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "7.783333"^^xsd:float;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-15T11:14:12.587Z"^^xsd:dateTime, "2026-12-15T11:14:12.358Z"^^xsd:dateTime,
+      "2026-12-15T11:14:23.803Z"^^xsd:dateTime, "2026-12-15T11:14:23.994Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/8148>;
+    dcterms:created "2026-12-15T11:13:49.700Z"^^xsd:dateTime;
+    skos:prefLabel "Itingen"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564> .
+  
+  <https://data.niod.nl/WO2_Thesaurus/locations/22101> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-15T13:07:21.073Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/8020>;
+    dcterms:created "2026-12-15T13:07:04.119Z"^^xsd:dateTime;
+    skos:prefLabel "Sprottau"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564>;
+    skos:altLabel "Szprotawa"@nl .
+  
   <https://data.niod.nl/WO2_Thesaurus/locations/4358> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "49.42704"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "2.90715"^^xsd:float;
@@ -265677,7 +265699,7 @@ Hitler en zijn naasten verbleven in de bunker van 3 februari 1945 tot 2 mei 1945
       <https://data.niod.nl/WO2_Thesaurus/locations/22059>, <https://data.niod.nl/WO2_Thesaurus/locations/22060>,
       <https://data.niod.nl/WO2_Thesaurus/locations/22068>, <https://data.niod.nl/WO2_Thesaurus/locations/22069>,
       <https://data.niod.nl/WO2_Thesaurus/locations/22075>, <https://data.niod.nl/WO2_Thesaurus/locations/22076>,
-      <https://data.niod.nl/WO2_Thesaurus/locations/22080>;
+      <https://data.niod.nl/WO2_Thesaurus/locations/22080>, <https://data.niod.nl/WO2_Thesaurus/locations/22101>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/8018>;
     dcterms:created "2019-03-10T17:59:09.000Z"^^xsd:dateTime;
     skos:prefLabel "Duitsland"@nl;
@@ -267380,7 +267402,7 @@ Hitler en zijn naasten verbleven in de bunker van 3 februari 1945 tot 2 mei 1945
       <https://data.niod.nl/WO2_Thesaurus/locations/17542>, <https://data.niod.nl/WO2_Thesaurus/locations/17555>,
       <https://data.niod.nl/WO2_Thesaurus/locations/18441>, <https://data.niod.nl/WO2_Thesaurus/locations/21911>,
       <https://data.niod.nl/WO2_Thesaurus/locations/22018>, <https://data.niod.nl/WO2_Thesaurus/locations/22019>,
-      <https://data.niod.nl/WO2_Thesaurus/locations/22079>;
+      <https://data.niod.nl/WO2_Thesaurus/locations/22079>, <https://data.niod.nl/WO2_Thesaurus/locations/22100>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/8018>;
     dcterms:created "2019-03-18T14:34:05.000Z"^^xsd:dateTime;
     skos:prefLabel "Zwitserland"@nl;
