@@ -32180,7 +32180,7 @@ De norm voor bliksembeveiliging van monumenten is LPL-III."""@nl;
 
 <https://data.cultureelerfgoed.nl/term/id/cht/287e3c3a-5b28-4b02-86d1-59c35d30b40a>
   a skos:Concept;
-  skos:prefLabel "zeefdrukken"@nl;
+  skos:prefLabel "zeefdrukken (prent)"@nl;
   skos:scopeNote "Prenten die alleen met behulp van het zeefdrukprocedé zijn gemaakt, handmatig of fotografisch. Het drukken vindt plaats door inkt of verf door een zeef te duwen waarin een ontwerp is aangebracht door bepaalde gedeelten af te sluiten. (AAT-Ned)"@nl;
   skos:altLabel "zeefdruk (prent)"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/26b0d61a-e37a-4912-b516-48884f251bc6>;
@@ -36619,9 +36619,9 @@ Eenvoudige gegoten ronde kachels waarop men koken kan."""@nl;
 
 <https://data.cultureelerfgoed.nl/term/id/cht/47afc68f-6f78-4212-b6e9-d7405dc12091>
   a skos:Concept;
-  skos:prefLabel "fotopapieren"@nl;
+  skos:prefLabel "fotopapier"@nl;
   skos:scopeNote "Papier voor het maken van fotografische afdrukken dat bestaat uit een basismateriaal met een (gebroken) wit oppervlak dat is gecoat met een of meer emulsielagen. (AAT-Ned)"@nl;
-  skos:altLabel "fotopapier"@nl;
+  skos:altLabel "fotopapieren"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/2d28d9aa-77e8-40ab-b0fe-f04d99f57955>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/1fefdd54-5f8d-4184-a2de-ebb998ebbeed>,
     <https://data.cultureelerfgoed.nl/term/id/cht/6a4abd9c-dfe7-414a-90e9-4247f8ce1ab3>,
