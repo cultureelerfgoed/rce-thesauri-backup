@@ -54547,8 +54547,8 @@ https://nl.wikipedia.org/w/index.php?title=Edith_Stein_College&oldid=67460586
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.80000573630434"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.86874573246848"^^xsd:float;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    dcterms:modified "2025-08-29T07:23:18.873Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-16T09:04:45.788Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://upload.wikimedia.org/wikipedia/commons/d/d4/Vestingwerk_Werkendam_-_Werkendam_-_20381490_-_RCE.jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://commons.wikimedia.org/w/index.php?title=File:Vestingwerk_Werkendam_-_Werkendam_-_20381490_-_RCE.jpg&oldid=953370513";
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Fort_bij_het_Steurgat&oldid=64099739"@nl,
@@ -54565,7 +54565,8 @@ https://nl.wikipedia.org/w/index.php?title=Edith_Stein_College&oldid=67460586
     skos:scopeNote "Fort Steurgat, ook Kamp Steurgat genoemd, bij Werkendam was een fort en van mei 1945 tot 1948 een interneringskamp (bijzondere rechtspleging). Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
     skos:altLabel "Fort bij het Steurgat"@nl, "Kamp Steurgat"@nl, "Bewarings- en Verblijfskamp Steurgat"@nl,
       "Bewarings- en Verblijfskamp Fort Steurgat"@nl, "Bewaringskamp Steurgat"@nl, "Verblijfskamp Steurgat"@nl,
-      "Interneringskamp Steurgat"@nl, "Interneeringskamp Steurgat"@nl, "Kamp Werkendam"@nl .
+      "Interneringskamp Steurgat"@nl, "Interneeringskamp Steurgat"@nl, "Kamp Werkendam"@nl,
+      "Kamp Fort Steurgat"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/21683> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
@@ -151119,9 +151120,9 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "4.840833"^^xsd:float;
     dcterms:references "Nationaal Archief"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-12-15T08:29:48.166Z"^^xsd:dateTime;
-    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://proxy.archieven.nl/large/131/1D1EC9889C7F441C8F2B6B720DFF6D24";
-    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://proxy.archieven.nl/131/8BA807B8893941E4A8E518045BA0C650";
+    dcterms:modified "2026-12-16T13:50:36.076Z"^^xsd:dateTime;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://proxy.archieven.nl/large/131/082D0E62B28B424B869ACE3D90AC7115"@nl;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://proxy.archieven.nl/131/B6FC8753F66F4F25B7BDA332765D6511"@nl;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/hasHighlightedObjects> <https://proxy.archieven.nl/131/564B1858FE0D42CE90AA9A12015A20BC>,
       <https://beeldbankwo2.nl/nl/beelden/detail/12788d66-025a-11e7-904b-d89d6717b464/media/06a0c562-9541-c521-a798-327a42ab1376>,
       <https://proxy.archieven.nl/131/B6FC8753F66F4F25B7BDA332765D6511>;
@@ -151135,7 +151136,7 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
     dcterms:created "2017-12-11T10:56:02.000Z"^^xsd:dateTime;
     skos:prefLabel "Fort bij Spijkerboor"@nl, "'Fort bij Spijkerboor'"@de, "'Fort bij Spijkerboor'"@en;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Fort bij Spijkerboor in Middenbeemster was een fort, (hulp)gevangenis en interneringskamp (bijzondere rechtspleging). Van september 1939 tot mei 1940 zaten Duitse krijgsgevangenen en staatsgevaarlijk geachte Nederlanders in het fort gevangen. Van 1943 tot 1944 was het fort een hulpgevangenis van de Duitse bezetter. Van 5 mei 1945 tot 1 juli 1947 was het fort in gebruik als interneringskamp. Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten."@nl;
+    skos:scopeNote "Fort bij Spijkerboor in Middenbeemster was een fort, (nood)gevangenis en interneringskamp (bijzondere rechtspleging). Van september 1939 tot mei 1940 zaten Duitse krijgsgevangenen en staatsgevaarlijk geachte Nederlanders in het fort gevangen. In maart en april 1940 werden er drie Engelse krijgsgevangenen door de Duitse bezetter geïnterneerd en van 1942 tot 1944 diende het fort als een noodgevangenis. Van 30 augustus 1945 tot 1 juli 1947 was het fort in gebruik als interneringskamp, eerst van de grensbewaking en daarna voor de bijzondere rechtspleging. Hier zaten verdachten van en veroordeelden voor collaboratie opgesloten. Van 1947 tot 1951 was het een militaire strafgevangenis waar Indiëweigeraars werden opgesloten."@nl;
     skos:altLabel "Fort Spijkerboor"@nl, "Kamp Spijkerboor"@nl, "Bewaringskamp Spijkerboor"@nl,
       "Gevangenis Spijkerboor"@nl, "Strafgevangenis Spijkerboor"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> .
