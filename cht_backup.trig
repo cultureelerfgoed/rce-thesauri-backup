@@ -97592,12 +97592,14 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:scopeNote "Prenten die alleen met behulp van het zeefdrukprocedé zijn gemaakt, handmatig of fotografisch. Het drukken vindt plaats door inkt of verf door een zeef te duwen waarin een ontwerp is aangebracht door bepaalde gedeelten af te sluiten. (AAT-Ned)"@nl;
     dcterms:created "2016-10-07T11:27:13.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-15T09:02:30.799Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-C45C8058FDF0DAE9B96FFCA284FC64D8;
     skos:exactMatch <http://vocab.getty.edu/aat/300178688>, <https://hdl.handle.net/20.500.11840/termmaster10067355>;
     skos:altLabel "zeefdruk (prent)"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/26b0d61a-e37a-4912-b516-48884f251bc6>;
-    skos:prefLabel "zeefdrukken"@nl;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    skos:prefLabel "zeefdrukken (prent)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -155420,9 +155422,10 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
     skos:scopeNote "Papier voor het maken van fotografische afdrukken dat bestaat uit een basismateriaal met een (gebroken) wit oppervlak dat is gecoat met een of meer emulsielagen. (AAT-Ned)"@nl;
     dcterms:created "2016-10-03T07:10:00.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-15T09:56:44.600Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch <http://vocab.getty.edu/aat/300014190>;
-    skos:altLabel "fotopapier"@nl;
+    skos:altLabel "fotopapieren"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/2d28d9aa-77e8-40ab-b0fe-f04d99f57955>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/1fefdd54-5f8d-4184-a2de-ebb998ebbeed>,
       <https://data.cultureelerfgoed.nl/term/id/cht/6a4abd9c-dfe7-414a-90e9-4247f8ce1ab3>,
@@ -155431,7 +155434,8 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
       <https://data.cultureelerfgoed.nl/term/id/cht/545bfcdf-c6f8-4b17-a32c-cd5aac324b0a>,
       <https://data.cultureelerfgoed.nl/term/id/cht/1cf545ca-21cd-4e0e-98f0-fa229100b05c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/c4a4b31e-60a0-4778-98e5-146bfcba975b>;
-    skos:prefLabel "fotopapieren"@nl, "photographic paper"@en;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    skos:prefLabel "fotopapier"@nl, "photographic paper"@en;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
