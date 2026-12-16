@@ -114863,9 +114863,12 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:scopeNote "Het hout van een tot planken of delen ( blokdeel) gezaagde boomstam, waarvan de delen bij elkaar op volgorde als z.g. zaagblok op latten worden gedroogd en verkocht. (Haslinghuis)"@nl;
     dcterms:created "2016-09-30T13:50:58.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-16T15:17:22.691Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
+    skos:altLabel "blokhout"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/6a52c326-d332-461d-8861-92db384c2f1d>;
-    skos:prefLabel "blokhout"@nl;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "houtblok"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -127065,9 +127068,11 @@ Volkstuinen zijn aaneengesloten tuinen aan de rand van een stad of dorp of langs
     skos:scopeNote "Een stempel met ingesneden reliëf met voorstelling en/of tekst waarmee een zegel in was of lak wordt afgedrukt."@nl;
     dcterms:created "2016-10-24T11:06:59.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-16T13:45:35.157Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
-    skos:altLabel "zegelstempel"@nl;
+    skos:altLabel "zegelstempel"@nl, "cachet"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/3ea65b48-3acd-4f56-8bb4-fd0393577899>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "zegelstempels"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -242375,8 +242380,11 @@ Binnen het domein Religieus Erfgoed verstaat men onder opaline een witte glassoo
     skos:scopeNote "Eet- en drinkgerei is de algemene benaming voor alle voorwerpen die worden gebruikt bij het eten en drinken. Voor het eten worden daar dus zowel het serviesgoed als het couvert ofwel bestek onder verstaan. (Bron: Wikipedia)"@nl;
     dcterms:created "2016-10-24T11:06:58.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-16T15:23:56.054Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
+    skos:altLabel "drinkgerei"@nl, "eetgerei"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "eet- en drinkgerei"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/335e0ad9-4675-4fb4-b512-53201c577fd0>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
@@ -255309,6 +255317,18 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/7cf94f8e-ee2c-4d08-b286-3abf95f188ef>
+    a skos:Concept;
+    skos:scopeNote "Klokken met een bel of een zoemer die kan worden ingesteld om op een bepaalde tijd af te gaan, bijvoorbeeld om iemand te wekken. (AAT)"@nl;
+    dcterms:created "2026-12-16T13:55:40.962Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-16T13:57:04.414Z"^^xsd:dateTime;
+    skos:exactMatch <http://vocab.getty.edu/aat/300195766>;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/c86f3489-a69b-45f1-b4a6-379c7c7ea551>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "wekkers"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/7cf9d208-0b46-4fc5-8a1d-935bf97f743a>
     a skos:Concept;
     dcterms:created "2016-10-17T07:32:04.000Z"^^xsd:dateTime;
@@ -261553,6 +261573,20 @@ In grote delen van het kustgebied liggen deze afzettingen aan het oppervlak in z
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/8050c104-07ba-461b-a343-37c664f773d1>
+    a skos:Concept;
+    skos:scopeNote """Een proclamatie (Latijn: proclamare, openbaar maken door aankondiging) is een officiële verklaring, uitgegeven door een gezaghebbende persoon, om bepaalde mededelingen bekend te maken, bijvoorbeeld een onafhankelijkheidsverklaring. Proclamaties worden meestal uitgegeven uit naam van het staatshoofd en is (meestal) een niet-bindende mededeling. 
+(wikipedia)"""@nl;
+    dcterms:created "2026-12-16T13:50:17.573Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-16T13:53:26.326Z"^^xsd:dateTime;
+    skos:exactMatch <http://vocab.getty.edu/aat/300027237>;
+    skos:altLabel "proclamatie"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/91712616-6dec-4871-8fdc-c317850c20d1>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "proclamaties"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/8053042d-ab2d-427e-b9e5-2ea4210718d4>
     a skos:Concept;
@@ -294450,7 +294484,8 @@ Vanwege de aanwezige permafrost kon dit water niet wegzakken, moest het afstrome
       <https://data.cultureelerfgoed.nl/term/id/cht/21042b78-08d2-4ff4-9b7d-70a58818f641>,
       <https://data.cultureelerfgoed.nl/term/id/cht/665010e4-2aed-493b-90b2-ff14432d5043>,
       <https://data.cultureelerfgoed.nl/term/id/cht/87c30ecd-fe4a-4ef9-99b3-04df883350e5>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/dc8c3ef2-390d-4277-ae0b-7da474839f54>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/dc8c3ef2-390d-4277-ae0b-7da474839f54>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/8050c104-07ba-461b-a343-37c664f773d1>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "informatiedragende objecten"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -316591,10 +316626,12 @@ hout op de plaats waar aangetast hout is verwijderd."""@nl;
     skos:scopeNote "Een schoolboek is een leerboek dat gebruikt wordt op scholen en andere niet-universitaire opleidingsinstituten. (Wikipedia)"@nl;
     dcterms:created "2016-10-07T11:36:46.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-16T15:00:22.671Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10069904>;
-    skos:altLabel "schoolboek"@nl;
+    skos:altLabel "schoolboek"@nl, "leerboek"@nl, "leerboeken"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b2619bd2-0cdc-4fb1-9998-a69d9ab08421>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "schoolboeken"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -362889,7 +362926,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-07T17:11:53.532Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-16T13:55:41.426Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -399451,7 +399488,8 @@ Specifiek verwijst de \"kruistaart\" naar een kruisvormige verbinding of verster
       <https://data.cultureelerfgoed.nl/term/id/cht/42c98513-bd0c-4132-98df-cf458040201f>,
       <https://data.cultureelerfgoed.nl/term/id/cht/601f3822-2fb1-47a6-bfdc-1ff86e3a6ea5>,
       <https://data.cultureelerfgoed.nl/term/id/cht/4472315a-1943-40f9-acdf-ef4ff177191b>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/142192cb-c341-45f7-ab0b-3e4d379c8b0a>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/142192cb-c341-45f7-ab0b-3e4d379c8b0a>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/7cf94f8e-ee2c-4d08-b286-3abf95f188ef>;
     skos:prefLabel "klokken (uurwerk)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -434415,14 +434453,14 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
     skos:scopeNote "Versiering; methode of techniek toegepast om bouwwerken, meubels of andere objecten te verfraaien."@nl;
     dcterms:created "2016-09-30T10:05:36.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:25:18.162Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-16T15:19:29.377Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>;
     <http://schema.semantic-web.at/ppt/NLP/corpusStatistic> _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-FE943802C02AB5E97E8387D4A86B1E4B,
       _:genid-f24de2b2959e4e298c481f74ed5e63ff3008-ACD9AA2ED1E41CFF68546DCF39D3425E;
     skos:exactMatch dbpedia:Decorations;
-    skos:altLabel "decoratie"@nl;
+    skos:altLabel "decoratie"@nl, "versiering"@nl, "versieringen"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "decoraties"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -459857,9 +459895,10 @@ De luitafel is een specifiek wiel of schijf die op de koningsspil (de verticale 
     skos:scopeNote "Een kelk is een een- of meerledige open vorm, met of zonder standwerk. Kelken komen ook voor in metaal en glas. Kelken komen voor vanaf ROMV. (ABR)"@nl;
     dcterms:created "2016-10-24T11:06:58.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-16T14:56:44.477Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10070469>;
-    skos:altLabel "kelk"@nl;
+    skos:altLabel "kelk"@nl, "kelkglas"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/0d9f9433-b7d7-4ace-b064-a359412d53a3>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/fd5b9fc1-3c62-425e-ab87-71efadfa6e61>,
       <https://data.cultureelerfgoed.nl/term/id/cht/924b6911-9263-4874-a2ca-91bc81056040>,
@@ -459871,6 +459910,7 @@ De luitafel is een specifiek wiel of schijf die op de koningsspil (de verticale 
       <https://data.cultureelerfgoed.nl/term/id/cht/0f70f07c-5f39-4a48-8358-5525c5bb08bb>,
       <https://data.cultureelerfgoed.nl/term/id/cht/4cda2bb6-5225-4a2a-bdb2-f03361d923c2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/538d32cb-2407-40d1-94d9-c98e915b6c89>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "kelken"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>,
       <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
