@@ -132891,7 +132891,8 @@ Lambda (printer), Lightjet (printer) (Project Fotografie)"""@nl,
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/36963dcd-7f11-4902-8e8e-91eb92ad8ffd>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/2a98c9c9-3c10-4e6e-a6fe-c01571398e44>,
       <https://data.cultureelerfgoed.nl/term/id/cht/060f9060-b0e2-4c71-9e3a-c8232b00f5e9>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/7bc77065-548e-457f-965b-5cab1b10da41>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/7bc77065-548e-457f-965b-5cab1b10da41>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/da62f611-097c-4fa3-9ab5-3cdba78fef95>;
     skos:related <https://data.cultureelerfgoed.nl/term/id/cht/644d8db5-c8a7-45c5-bdc7-e92bdcb85203>;
     skos:prefLabel "hoekbepaling"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/234ee810-064b-4eaf-b954-510f23bda9f2>;
@@ -363030,7 +363031,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-16T16:59:12.668Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-17T14:36:13.388Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -436572,6 +436573,19 @@ Bron	Internet: De taal van het water (maart 2005)
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/da62f611-097c-4fa3-9ab5-3cdba78fef95>
+    a skos:Concept;
+    skos:scopeNote "Instrumenten die worden gebruikt voor het uitzetten of meten van hoeken, vaak ontworpen als bogen met schaalverdelingen. (AAT)"@nl;
+    dcterms:created "2026-12-17T14:36:12.897Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-17T14:39:21.934Z"^^xsd:dateTime;
+    skos:exactMatch <http://vocab.getty.edu/aat/300022525>;
+    skos:altLabel "gradenboog"@nl, "gradeboog"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/3b0d2c28-4c63-42be-945b-6f6b00ce3f48>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "gradenbogen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/da632574-db52-4d6d-897b-3096b1c660dd>
     a skos:Concept;
