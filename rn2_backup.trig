@@ -1,7 +1,23 @@
+
+
+
+
+<!DOCTYPE html>
 <html>
-<head><title>504 Gateway Time-out</title></head>
-<body>
-<center><h1>504 Gateway Time-out</h1></center>
-<hr><center>nginx/1.29.8</center>
-</body>
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Graph Modeling - Internal Error</title>
+        <link rel="stylesheet" href="cached-10.3.3/styles/error-pages.css;jsessionid=8F0A589469BE942FD3DD7D55F6D79D1C16E7F9856F9BC8C2D72415D56AEC6E85B7D5163664C1DF333CBB65DE1E0ABC92D6083B83804490BE18D6AB4FB99BCF57" type="text/css"/>
+        <link rel="SHORTCUT ICON" href="/favicon.svg">
+    </head>
+    <body>
+        <div class="error-container">
+            <div class="error-content">
+                <img src="cached-10.3.3/images/graph_modeling_logo.svg;jsessionid=8F0A589469BE942FD3DD7D55F6D79D1C16E7F9856F9BC8C2D72415D56AEC6E85B7D5163664C1DF333CBB65DE1E0ABC92D6083B83804490BE18D6AB4FB99BCF57" width="50%" border="0" alt="GraphModeling"><br>
+                <h2>Internal Error</h2>
+                <p></p>
+            </div>
+        </div>
+    </body>
 </html>
