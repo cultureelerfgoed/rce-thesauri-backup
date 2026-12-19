@@ -186147,7 +186147,8 @@ hout aan een oud stuk hout."""@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/36963dcd-7f11-4902-8e8e-91eb92ad8ffd>;
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/2a98c9c9-3c10-4e6e-a6fe-c01571398e44>,
     <https://data.cultureelerfgoed.nl/term/id/cht/060f9060-b0e2-4c71-9e3a-c8232b00f5e9>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/7bc77065-548e-457f-965b-5cab1b10da41>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/7bc77065-548e-457f-965b-5cab1b10da41>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/da62f611-097c-4fa3-9ab5-3cdba78fef95>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/06106942-1b08-4fc7-b913-4e7c5867222e>
@@ -187081,10 +187082,10 @@ hout aan een oud stuk hout."""@nl;
     <https://data.cultureelerfgoed.nl/term/id/cht/83951f2d-68d4-44d7-9823-edde97c40cdc>,
     <https://data.cultureelerfgoed.nl/term/id/cht/8ab215b3-03cd-4636-af16-b607020f1599>,
     <https://data.cultureelerfgoed.nl/term/id/cht/9c5ae86f-50d8-48c8-a7ef-d6931f0d294f>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/a2aa51f7-d443-4320-8578-6a27d875f096>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/ac109f88-3fa8-4e98-abfe-fc30ef1e31a4>;
+    <https://data.cultureelerfgoed.nl/term/id/cht/a2aa51f7-d443-4320-8578-6a27d875f096>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/bfc65c4c-7426-44a8-b671-85c36354b641>,
+  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/ac109f88-3fa8-4e98-abfe-fc30ef1e31a4>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/bfc65c4c-7426-44a8-b671-85c36354b641>,
     <https://data.cultureelerfgoed.nl/term/id/cht/c2b264ed-7623-491a-8613-3f69eed0f85a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d5051298-ec91-418a-b9d4-75326000b0eb>,
     <https://data.cultureelerfgoed.nl/term/id/cht/d8071c07-b75e-4c7a-af5b-63d86ec02cf1>,
@@ -213082,10 +213083,9 @@ hout aan een oud stuk hout."""@nl;
   a skos:Concept;
   skos:prefLabel "zwemvesten"@nl;
   skos:scopeNote "Buizen of brede gordels van kurk of met lucht gevuld waarmee men zich drijvende kan houden. (MARDOC)"@nl;
-  skos:altLabel "zwemvest"@nl;
+  skos:altLabel "zwemvest"@nl, "reddingsgordel"@nl, "reddingsgordels"@nl;
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/8a25faa3-f8af-4e7a-80db-604753d43c6e>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:altLabel "reddingsgordel"@nl, "reddingsgordels"@nl .
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/cc24a570-b68c-4519-a47a-58268aa563bb>
   a skos:Concept;
@@ -218553,6 +218553,14 @@ Their function is to prevent outward displacement of supporting elements (e.g. r
   skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/45befda9-6eb8-4dc1-b9b2-3ee105611dee>;
   skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
 
+<https://data.cultureelerfgoed.nl/term/id/cht/da62f611-097c-4fa3-9ab5-3cdba78fef95>
+  a skos:Concept;
+  skos:prefLabel "gradenbogen"@nl;
+  skos:scopeNote "Instrumenten die worden gebruikt voor het uitzetten of meten van hoeken, vaak ontworpen als bogen met schaalverdelingen. (AAT)"@nl;
+  skos:altLabel "gradenboog"@nl, "gradeboog"@nl;
+  skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/3b0d2c28-4c63-42be-945b-6f6b00ce3f48>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
 <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>
   a skos:Concept;
   skos:prefLabel "objecten"@nl;
@@ -218574,8 +218582,7 @@ Their function is to prevent outward displacement of supporting elements (e.g. r
     <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
     <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>,
     <https://data.cultureelerfgoed.nl/term/id/cht/63cca950-f545-467a-9d70-db3a2b21bba3>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/e64acd7a-b323-414a-a9bc-8def7616fe8b>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/26248efb-16f3-4fc2-bd0b-244626594eb9> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/e64acd7a-b323-414a-a9bc-8def7616fe8b> .
 
 <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>
   a skos:Concept;
@@ -219195,11 +219202,14 @@ Their function is to prevent outward displacement of supporting elements (e.g. r
   skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/81d0e638-eb30-4fca-a964-9fd4a5a424fc>,
     <https://data.cultureelerfgoed.nl/term/id/cht/df4db7b4-3b69-49a2-9068-13034f1a068f>,
     <https://data.cultureelerfgoed.nl/term/id/cht/68bf8dab-f269-460b-b1a7-64a3de3abcf3>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/4b88257a-99a9-48f3-8bf3-a25765587b3e>;
-  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:topConceptOf <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
-  skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/15d2a044-9ebe-4f8e-8a34-bd7e5780b2aa>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/4b88257a-99a9-48f3-8bf3-a25765587b3e>,
+    <https://data.cultureelerfgoed.nl/term/id/cht/15d2a044-9ebe-4f8e-8a34-bd7e5780b2aa>,
     <https://data.cultureelerfgoed.nl/term/id/cht/da33072d-ec78-44e6-aa5a-9ca956f9d2da>,
     <https://data.cultureelerfgoed.nl/term/id/cht/4242ae9e-ffa8-43be-9a08-e6fe9ca87da2>,
     <https://data.cultureelerfgoed.nl/term/id/cht/190b9fce-fb0d-4b41-b46d-e1795ae38304>,
-    <https://data.cultureelerfgoed.nl/term/id/cht/a8a85323-deee-4dba-8f23-8fa6a63a1753> .
+    <https://data.cultureelerfgoed.nl/term/id/cht/a8a85323-deee-4dba-8f23-8fa6a63a1753>;
+  skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+  skos:topConceptOf <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+
+<https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>
+  skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/26248efb-16f3-4fc2-bd0b-244626594eb9> .
