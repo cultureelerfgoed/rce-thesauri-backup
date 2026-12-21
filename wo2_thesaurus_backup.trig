@@ -6309,7 +6309,7 @@ Het Gewestelijk Arbeidsbureau was de voortzetting en uitbreiding van de gemeente
   
   <https://data.niod.nl/WO2_Thesaurus/1560> a skos:ConceptScheme;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
-    dcterms:modified "2026-10-26T13:25:41.959Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T08:55:44.809Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
     dcterms:created "2016-08-01T19:18:59.000Z"^^xsd:dateTime;
@@ -7693,7 +7693,7 @@ De term oorlogsvrijwilligers (meestal in de afkorting OVW'ers) werd ook gebruikt
       <https://data.niod.nl/WO2_Thesaurus/17587>, <https://data.niod.nl/WO2_Thesaurus/18875>,
       <https://data.niod.nl/WO2_Thesaurus/19850>, <https://data.niod.nl/WO2_Thesaurus/19851>,
       <https://data.niod.nl/WO2_Thesaurus/19852>, <https://data.niod.nl/WO2_Thesaurus/22005>,
-      <https://data.niod.nl/WO2_Thesaurus/22070>;
+      <https://data.niod.nl/WO2_Thesaurus/22070>, <https://data.niod.nl/WO2_Thesaurus/22102>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/8217>;
     dcterms:created "2016-08-01T19:19:06.000Z"^^xsd:dateTime;
     skos:prefLabel "Labor camps (subcamps)"@en, "Werkkampen (Buitenkampen)"@nl, "Aussenlager"@de;
@@ -36353,7 +36353,7 @@ Stafkwartier van den “Nationale Jeugdstorm”, Dienstvoorschrift I. Statuut, o
   <https://data.niod.nl/WO2_Thesaurus/2020> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "NIOD"@nl;
     dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2025-12-03T16:31:14.740Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T09:00:05.755Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/demoadmin>;
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/kampen/3742>, <https://data.niod.nl/WO2_Thesaurus/kampen/6379>,
@@ -36397,7 +36397,8 @@ Stafkwartier van den “Nationale Jeugdstorm”, Dienstvoorschrift I. Statuut, o
       <https://data.niod.nl/WO2_Thesaurus/21481>, <https://data.niod.nl/WO2_Thesaurus/21483>,
       <https://data.niod.nl/WO2_Thesaurus/21484>, <https://data.niod.nl/WO2_Thesaurus/21495>,
       <https://data.niod.nl/WO2_Thesaurus/21497>, <https://data.niod.nl/WO2_Thesaurus/21498>,
-      <https://data.niod.nl/WO2_Thesaurus/21874>, <https://data.niod.nl/WO2_Thesaurus/21888>;
+      <https://data.niod.nl/WO2_Thesaurus/21874>, <https://data.niod.nl/WO2_Thesaurus/21888>,
+      <https://data.niod.nl/WO2_Thesaurus/22102>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/8217>;
     dcterms:created "2016-08-01T19:19:40.000Z"^^xsd:dateTime;
     skos:prefLabel "Frauenlager"@de, "Women's camps"@en, "Vrouwenkampen"@nl;
@@ -58970,6 +58971,25 @@ https://wo2.collectienederland.nl/"""@nl;
     skos:topConceptOf <https://data.niod.nl/WO2_Thesaurus/corporaties/4434>;
     skos:scopeNote "Bedrijven hebben tot doel producten en/of diensten te verkopen aan klanten, waardoor omzet kan worden gedraaid."@nl;
     skos:altLabel "Firma's"@nl, "Ondernemingen"@nl .
+  
+  <https://data.niod.nl/WO2_Thesaurus/22102> a <http://schema.org/Thing>, skos:Concept,
+      <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.19570871560376"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "9.724233364219964"^^xsd:float;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T09:11:20.854Z"^^xsd:dateTime, "2026-12-21T09:11:20.970Z"^^xsd:dateTime;
+    dcterms:source "https://aussenlager.buchenwald.de/hessisch-lichtenau-frauen"@nl, "https://lagis.hessen.de/de/orte/topografie-des-nationalsozialismus-in-hessen/alle-eintraege/564_%5Bohne%20Titel%5D"@nl;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/2020>, <https://data.niod.nl/WO2_Thesaurus/1670>;
+    dcterms:created "2026-12-21T08:55:44.533Z"^^xsd:dateTime;
+    skos:prefLabel "Hessisch Lichtenau"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
+    skos:scopeNote "Kamp Hessisch Lichtenau, ook SS Kommando Lager Vereinshaus of Lager Süd genoemd, in Hessisch Lichtenau was een Joods werkkamp en buitenkamp van Buchenwald en Auschwitz. Het barakkenkamp was in 1936 opgericht voor de arbeiders van de nabijgelegen explosieven- en munitiefabriek van Dynamit Nobel AG. Tijdens de Tweede Wereldoorlog werd het een werkkamp waar Duitse vrouwen, buitenlandse dwangarbeiders en krijgsgevangenen werden tewerkgesteld. Van 1 augustus 1944 tot 29 maart 1945 was het een Joods werkkamp voor ruim 1000 Joodse vrouwen uit Auschwitz en Buchenwald."@nl;
+    skos:altLabel "SS Kommando Lager Vereinshaus Hessisch Lichtenau"@nl, "Hess Lichtenau"@nl,
+      "Hess-Lichtenau"@nl, "Fabrik Hess-Lichtenau"@nl, "Subkamp Hessiche Lichtenau"@nl,
+      "Kamp Hessisch Lichtenau"@nl, "Aussenkommando Hessisch Lichtenau"@nl, "Hess.Lichtenau"@nl,
+      "Hess.-Lichtenau"@nl;
+    skos:hiddenLabel "Hessisch Lichtenau, Landkreis Witzenhausen"@nl, "Hessisch Lichtenau (Duitsland)"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/2211> a <http://schema.org/Thing>, skos:Concept;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
@@ -148220,22 +148240,22 @@ https://commons.wikimedia.org/wiki/File:Ghetto_Glubokoe_1f.jpg
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5360> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "51.225"^^xsd:float;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "9.699722"^^xsd:float;
-    dcterms:references "https://de.wikipedia.org/w/index.php?title=KZ-Au%C3%9Fenlager_Walldorf&oldid=173697013"@de,
-      "NIOD."@nl;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
-    dcterms:modified "2021-07-26T17:28:31.769Z"^^xsd:dateTime;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "50.018702584466055"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "8.586682242927342"^^xsd:float;
+    dcterms:references "NIOD."@nl;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T09:35:10.838Z"^^xsd:dateTime, "2026-12-21T09:35:11.036Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://commons.wikimedia.org/wiki/File:Memorial_place_-_Nazi_labour_camp_Walldorf_-_Airport_Frankfurt_-_Z%C3%BCblin_-_KZ-Au%C3%9Fenlager_Walldorf_-_Flughafen_Frankfurt_-_02.jpg#/media/File:Memorial_place_-_Nazi_labour_camp_Walldorf_-_Airport_Frankfurt_-_Z%C3%BCblin_-_KZ-Au%C3%9Fenlager_Walldorf_-_Flughafen_Frankfurt_-_02.jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://de.wikipedia.org/wiki/KZ-Au%C3%9Fenlager_Walldorf#/media/File:Memorial_place_-_Nazi_labour_camp_Walldorf_-_Airport_Frankfurt_-_Z%C3%BCblin_-_KZ-Au%C3%9Fenlager_Walldorf_-_Flughafen_Frankfurt_-_02.jpg";
     dcterms:source "https://de.wikipedia.org/w/index.php?title=KZ-Au%C3%9Fenlager_Walldorf&oldid=173697013"@nl;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/kampen/3686>, <https://data.niod.nl/WO2_Thesaurus/1670>;
     dcterms:created "2017-06-26T14:06:47.000Z"^^xsd:dateTime;
-    skos:prefLabel "Waldhof"@nl, "Waldhof"@de, "Waldhof"@en;
+    skos:prefLabel "Walldorf"@en, "Walldorf"@de, "Walldorf"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/kampen/3650>;
-    skos:scopeNote "Waldhof was een buitenkamp van KZ Natzweiler, waar dwangarbeiders van de Sprengstofffabrik Hessisch Lichtenau werden ondergebracht."@nl;
-    skos:altLabel "Lichtenau"@nl, "Walldorf"@en .
+    skos:scopeNote "Kamp Walldorf was een buitenkamp van Kamp Natzweiler in de buurt van Frankfurt. Het kamp was eerst een werkkamp van de Reichsarbeitsdienst (RAD) voor arbeiders die de Duits Reichsautobahn in de regio aanlegden. Van 23 augustus 1944 tot 24 november 1944 was het een Joods werkkamp. De 1700 Hongaarse Joodse vrouwen die hier gevangen zaten werden tewerkgesteld in het nabijgelegen vliegveld van Frankfurt."@nl;
+    skos:altLabel "Walldorf"@en, "KZ Walldorf"@nl, "Außenlager Walldorf"@de, "Aussenlager Walldorf"@de,
+      "KZ-Außenlager Walldorf"@de, "KZ-Außenlager Mörfelden-Walldorf"@de, "Mörfelden-Walldorf"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/kampen/5362> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
@@ -250276,10 +250296,12 @@ Bron: Wikipedia"""@nl .
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564> .
   
   <https://data.niod.nl/WO2_Thesaurus/locations/18549> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "52.0907973"^^xsd:float;
-    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.1228575"^^xsd:float;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
-    dcterms:modified "2025-12-04T10:53:18.158Z"^^xsd:dateTime;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "52.0855241"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "5.1183707"^^xsd:float;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T08:15:35.288Z"^^xsd:dateTime, "2026-12-21T08:15:27.105Z"^^xsd:dateTime,
+      "2026-12-21T08:15:35.050Z"^^xsd:dateTime, "2026-12-21T08:15:47.155Z"^^xsd:dateTime,
+      "2026-12-21T08:15:46.949Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/isPointofInterest> true;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/jornaj>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/9587>;
