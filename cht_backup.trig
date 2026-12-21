@@ -148806,6 +148806,19 @@ Op de 244 Joodse begraafplaatsen die Nederland nu nog kent, zijn in totaal 85 me
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/442b0c69-3b79-4263-8c29-96161697c36f>
+    a skos:Concept;
+    skos:scopeNote "Onderkaak die bestaat uit een enkel bot of volledig vergroeide beenderen. (AAT)"@nl;
+    dcterms:created "2026-12-21T10:54:11.369Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-21T11:14:10.717Z"^^xsd:dateTime;
+    skos:exactMatch <http://vocab.getty.edu/aat/300191855>;
+    skos:altLabel "onderkaak"@nl, "mandibula"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/d8c77699-b4aa-4382-9ec9-67e9e7a7389d>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "onderkaken"@nl, "mandibles"@en;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/442d6bd4-9172-4ee0-80d9-593c323b9456>
     a skos:Concept;
     skos:scopeNote "Speelborden die zijn verdeeld in 64 vierkanten van afwisselend donkere en lichte kleuren die zijn geordend in acht horizontaal en acht verticaal. (AAT-Ned)"@nl;
@@ -174574,11 +174587,13 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     skos:scopeNote "Holle, cilindervormige voorwerpen die worden gebruikt om een sigaar te houden terwijl deze wordt gerookt. (AAT-Ned)"@nl;
     dcterms:created "2016-10-24T11:06:59.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-21T11:16:40.895Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <https://hdl.handle.net/20.500.11840/termmaster10071013>;
-    skos:altLabel "sigarenpijpje"@nl;
+    skos:altLabel "sigarenpijpje"@nl, "sigarenpijpjes"@nl, "sigarenpijp"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
-    skos:prefLabel "sigarenpijpjes"@nl;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "sigarenpijpen"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -363031,7 +363046,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-17T14:36:13.388Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T10:54:11.646Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -395608,14 +395623,14 @@ Specifiek verwijst de \"kruistaart\" naar een kruisvormige verbinding of verster
     skos:scopeNote "Een kopje (of tas, maar dat wordt beschouwd als een gallicisme) is een stenen of porseleinen kom met een oor. Waarschijnlijk ontleend aan Laatlatijn cuppa ‘drinkbeker.(Wikipedia)"@nl;
     dcterms:created "2016-10-24T11:06:59.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2025-03-31T15:03:50.023Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T11:17:39.187Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
-    skos:altLabel "kop (drinkgerei)"@nl;
+    skos:altLabel "kop (drinkgerei)"@nl, "kopje"@nl, "kopjes"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b30d1b2-6088-4438-9589-ee7abea89c60>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/2a1af4b4-8126-4ed8-87c7-4653295967b6>,
       <https://data.cultureelerfgoed.nl/term/id/cht/309f9501-1281-474d-8dde-cfb71f695d43>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f0ae1dfb-e92a-467f-99f1-f4938926854c>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "koppen (drinkgerei)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/335e0ad9-4675-4fb4-b512-53201c577fd0>,
       <https://data.cultureelerfgoed.nl/term/id/cht/ef60d8b9-3be5-449a-ab0a-bb4d76d279d8>;
@@ -433931,11 +433946,12 @@ Haaknaalden worden gemaakt in allerlei maten, vaak aangeduid in millimeters, die
     skos:scopeNote "Kaken zijn botstructuren in het gezicht die de basis vormen voor de mond en tanden. Binnen de bredere categorie van lichaamsdelen zijn kaken essentieel voor het kauwen van voedsel, spreken, en het ondersteunen van de gezichtsstructuur."@nl;
     dcterms:created "2016-10-06T08:57:42.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2024-08-19T15:34:59.148Z"^^xsd:dateTime;
-    skos:altLabel "kaken (anatomie)"@nl;
+    dcterms:modified "2026-12-21T10:53:40.610Z"^^xsd:dateTime;
+    skos:altLabel "kaak (anatomie)"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/965b0618-3403-46d6-9030-3bbb63facfc6>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    skos:prefLabel "kaak (anatomie)"@nl;
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/442b0c69-3b79-4263-8c29-96161697c36f>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "kaken (anatomie)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/335e0ad9-4675-4fb4-b512-53201c577fd0>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
