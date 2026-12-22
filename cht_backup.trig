@@ -34719,7 +34719,8 @@
       <https://data.cultureelerfgoed.nl/term/id/cht/2bd75831-8838-4e2a-a4e3-3f62c8256e89>,
       <https://data.cultureelerfgoed.nl/term/id/cht/62356c5e-27b2-4930-9129-1e56f04adaef>,
       <https://data.cultureelerfgoed.nl/term/id/cht/dd2e6562-172a-41eb-a796-9112ef67ef45>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/ad0695c0-4660-4f90-ab40-d1255b787bef>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/ad0695c0-4660-4f90-ab40-d1255b787bef>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/12271dd6-fcb3-4280-acbd-5d644af68522>;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
     skos:prefLabel "hoofddeksels"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
@@ -36196,7 +36197,8 @@
       <https://data.cultureelerfgoed.nl/term/id/cht/8c5eac87-16de-4041-a656-7361b871f1f9>,
       <https://data.cultureelerfgoed.nl/term/id/cht/fa7e3b67-1f7c-40e2-acb0-a9f7f45fc18c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/3b2c274c-e422-4863-b520-98d6d80e2f89>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/9454c8a6-b6c1-4d4a-811a-b606fce453f6>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/ba490c15-7aa8-4949-88f6-7ef91eaf7342>;
     skos:prefLabel "foto's"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -56498,6 +56500,19 @@ https://hdl.handle.net/20.500.11840/termmaster10068601U"""@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/41febb28-264d-4b64-a6ef-5716e43c0154>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/12271dd6-fcb3-4280-acbd-5d644af68522>
+    a skos:Concept;
+    dcterms:created "2026-12-21T17:17:23.386Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-21T17:19:57.340Z"^^xsd:dateTime;
+    skos:exactMatch <http://nl.dbpedia.org/resource/Kepie>;
+    skos:altLabel "kepi"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/0524fb4d-c527-47c9-8778-112980038439>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "kepie"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
+    skos:definition "Een kepie is een pet die wordt gedragen door (vaak) militaire instanties."@nl .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/1227bed0-7aea-4ebc-b03c-e080ece75eac>
     a skos:Concept;
@@ -135248,6 +135263,17 @@ Lambda (printer), Lightjet (printer) (Project Fotografie)"""@nl,
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/3c690eca-62bf-4ef1-984d-bcc323353452>
+    a skos:Concept;
+    dcterms:created "2026-12-22T11:29:20.973Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-22T11:30:53.762Z"^^xsd:dateTime;
+    skos:altLabel "kies"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/f7b33cbf-1b28-4932-aa33-866bed7f7a0d>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "kiezen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/3c6938e3-978d-4695-b971-4cacffc4a618>
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
   
@@ -181399,7 +181425,8 @@ Bijvoorbeeld een (deel van een) glasstuk dat een lacune invult. (Werkgroep Vlakg
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/623e7274-a6cb-4133-b9b4-83f0db8d4f01>;
-    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/8ef05c94-9f02-4a2a-89a3-dbc12febb053>;
+    skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/8ef05c94-9f02-4a2a-89a3-dbc12febb053>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/5b98e85b-750e-41b2-8a68-02acbd9b20b6>;
     skos:prefLabel "borduursels"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -191052,6 +191079,16 @@ Fotografische afdrukken van verschillende fasen van een beweging worden samenges
       <https://data.cultureelerfgoed.nl/term/id/cht/f3f0a047-bb1b-4278-a9bd-7dd467286e77>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/5b98e85b-750e-41b2-8a68-02acbd9b20b6>
+    a skos:Concept;
+    dcterms:created "2026-12-21T16:51:31.465Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-21T16:51:31.715Z"^^xsd:dateTime;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/561b8024-707f-4242-b0af-e4048995ad33>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "borduurlappen"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/5b9a3362-7b3c-4aef-a3c4-b967dc01867d>
     a skos:Concept;
@@ -255091,6 +255128,17 @@ Gebruikelijke lengte 9 tot 12 meter, lengte-breedte verhouding circa 3:1. Alhoew
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSourceHolder> <https://data.cultureelerfgoed.nl/term/id/cht/1576adc6-1af1-44d0-9d46-593eb6bcad09> .
   
+  <https://data.cultureelerfgoed.nl/term/id/cht/7cbb20b2-308a-4838-ade9-67dfe6f634fc>
+    a skos:Concept;
+    dcterms:created "2026-12-22T11:02:29.172Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-22T11:03:27.360Z"^^xsd:dateTime;
+    skos:altLabel "gasmeter"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/a16ace25-790a-4a50-884f-0255dab14c2b>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "gasmeters"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
+  
   <https://data.cultureelerfgoed.nl/term/id/cht/7cbdfca4-41db-4b20-9b42-38e5f9199d1e>
     a skos:Concept;
     skos:scopeNote "Capillaire opstijging is de mate waarin een vloeistof omhoog komt in poreus materiaal zoals metselwerk. De stijghoogte wordt bepaald door evenwicht tussen de opwaartse kracht ten gevolge van de oppervlaktespanning en de (neerwaartse) zwaartekracht."@nl,
@@ -267456,7 +267504,8 @@ In grote delen van het kustgebied liggen deze afzettingen aan het oppervlak in z
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/5dec9aa2-5ced-4f77-b929-c043b90b2a8f>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/f3772e98-f8fb-4f56-ba88-c42c8ca0285d>,
       <https://data.cultureelerfgoed.nl/term/id/cht/c67088bf-a54c-4a4c-a6ab-7c6aeaf67fa3>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/ffcbcc2b-1549-48a3-a1cd-71055007e039>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/ffcbcc2b-1549-48a3-a1cd-71055007e039>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/9cbbe88d-cdd2-49db-a82e-950e5aeb1190>;
     skos:prefLabel "ondergoed"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -311410,10 +311459,12 @@ Meestal bestaat de deurklopper uit een beweegbare gietijzeren of koperen ring of
     skos:scopeNote "Gevormde kledingonderdelen die afzonderlijk of aan de kleding vast rond de halslijn van een kledingstuk worden gedragen. (AAT)"@nl;
     dcterms:created "2016-11-07T07:55:35.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>;
+    dcterms:modified "2026-12-21T16:55:48.153Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch <http://vocab.getty.edu/aat/300210058>, <https://hdl.handle.net/20.500.11840/termmaster10069461>;
-    skos:altLabel "halsboord"@nl;
+    skos:altLabel "boorden"@nl, "halsboord"@nl, "boord"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/574d5af7-94cb-46b4-8d5b-7d60b6303e88>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "halsboorden"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
@@ -319152,6 +319203,17 @@ Het zand heeft een vrij constante korrelgrootte, gemiddeld 150-210 µm (0,15-0,2
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/9cbbe88d-cdd2-49db-a82e-950e5aeb1190>
+    a skos:Concept;
+    dcterms:created "2026-12-21T17:24:16.247Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-21T17:24:34.788Z"^^xsd:dateTime;
+    skos:altLabel "BH"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/823049f4-b360-4d00-935a-a3a60075a584>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "bustehouder"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/9cbc9630-67de-41c0-af3a-17609cddb432>
     a skos:Concept;
@@ -327604,7 +327666,8 @@ Het zand heeft een vrij constante korrelgrootte, gemiddeld 150-210 µm (0,15-0,2
       <https://data.cultureelerfgoed.nl/term/id/cht/b9d88efb-8fbb-4e6d-9e09-2a33abf68716>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f17e2c3e-c8f0-43d1-8332-227b5da36cf0>,
       <https://data.cultureelerfgoed.nl/term/id/cht/f79d80ce-177a-4036-b54a-9b95e68a4ce0>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/b82b1af7-2b81-4047-8762-1db681e94b03>;
+      <https://data.cultureelerfgoed.nl/term/id/cht/b82b1af7-2b81-4047-8762-1db681e94b03>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/7cbb20b2-308a-4838-ade9-67dfe6f634fc>;
     skos:prefLabel "meters"@nl;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/c58475d5-0795-4623-b4be-ea1524f4b4fb> .
@@ -363046,7 +363109,7 @@ De singels leverden bovendien brand- en geriefhout, waaraan in het gemengde bedr
     a skos:ConceptScheme;
     dcterms:created "2017-04-26T06:46:32.000Z"^^xsd:dateTime;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/moutp>;
-    dcterms:modified "2026-12-21T10:54:11.646Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-22T11:29:21.425Z"^^xsd:dateTime;
     skos:hasTopConcept <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/7433e248-ff09-429d-9d57-a39737e413a2>,
       <https://data.cultureelerfgoed.nl/term/id/cht/24656072-e4a3-424b-bcde-b9ab4dbb7593>,
@@ -372043,6 +372106,17 @@ The term is generally applied to undecked vessels, and has connotations of unsea
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/b583a6fd-1acd-449a-ac30-061b31661654>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
     <https://data.cultureelerfgoed.nl/id/rnce#hasConceptStatus> <https://data.cultureelerfgoed.nl/term/id/cht/aad68581-3960-4faf-9758-8ff6d65810d3> .
+  
+  <https://data.cultureelerfgoed.nl/term/id/cht/ba490c15-7aa8-4949-88f6-7ef91eaf7342>
+    a skos:Concept;
+    dcterms:created "2026-12-22T10:52:50.756Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    dcterms:modified "2026-12-22T11:00:52.538Z"^^xsd:dateTime;
+    skos:altLabel "portretfoto"@nl;
+    skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/05ff3aa4-a6e8-4d93-b261-94f2bcb6167d>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "portretfoto's"@nl;
+    skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3> .
   
   <https://data.cultureelerfgoed.nl/term/id/cht/ba4b10ae-c486-42a4-82f8-3417c6a8a4cc>
     a skos:Concept;
@@ -471707,9 +471781,10 @@ ander cultureel erfgoed als bedoeld in artikel 1.1 van de Erfgoedwet***\""""@nl,
       "Meubelstuk om alle mogelijke zaken in op te bergen. Staat veelal op poten of een voetlijst, heeft een of meer deuren en aan de binnenzijde legplanken, laden of een kledingrek. Kasten in kerken en kloosters kunnen deel uitmaken van de kerk- of klooster-geschiedenis, vanwege functie en gebruik. (Religieus Erfgoedthesaurus)"@nl;
     dcterms:created "2016-10-06T07:32:14.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
+    dcterms:modified "2026-12-21T16:53:09.262Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/bece25a6-eb64-46e8-85a8-2a7991f02a2c>;
     skos:exactMatch dbpedia:Wardrobe;
-    skos:altLabel "kast (meubilair)"@nl;
+    skos:altLabel "kast (meubilair)"@nl, "kastmeubilair"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/9b962382-0596-49cb-bbcf-db1ea3f471cf>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/dd019bf5-e3bd-4cc9-b4e4-83f54af9e58f>,
       <https://data.cultureelerfgoed.nl/term/id/cht/1b327d27-c678-4417-8684-d0e2b7093d4b>,
@@ -471759,6 +471834,7 @@ ander cultureel erfgoed als bedoeld in artikel 1.1 van de Erfgoedwet***\""""@nl,
       <https://data.cultureelerfgoed.nl/term/id/cht/7d000034-a160-4a76-be7d-cd2c3dc64c4c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/85643734-af2f-4e42-b9e2-c8d2e549ccc3>,
       <https://data.cultureelerfgoed.nl/term/id/cht/49ab7de9-205f-4e4b-b31d-a22ee39274ef>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
     skos:prefLabel "kasten (meubilair)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/95d57860-0030-418b-9d0f-4ec45fec76c5>,
       <https://data.cultureelerfgoed.nl/term/id/cht/77f6ff1b-b603-4a76-a264-10b3f25eb7df>;
@@ -491982,17 +492058,18 @@ Wordt aangegeven voor de objectklassen Wegdeel, Spoorbaandeel, Waterdeel en Terr
     skos:scopeNote "Hard uitsteeksel van gemineraliseerd of deels gemineraliseerd weefsel dat wordt gevormd in de kaken van dieren; door de opbouw te onderscheiden van ander been. (AAT-Ned)"@nl;
     dcterms:created "2016-10-03T08:37:35.000Z"^^xsd:dateTime;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/moutp>, <https://cultureelerfgoed.poolparty.biz/user/superadmin>;
-    dcterms:modified "2024-08-20T09:18:33.053Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-22T11:29:05.599Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inSubtree> <https://data.cultureelerfgoed.nl/term/id/cht/aa872ce6-a74c-4f81-96ec-6ee0e717f92a>;
     skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/rn/2/4e3bfca3-f406-4f38-8722-3a3eae1b0219>;
-    skos:altLabel "tanden (materiaal)"@nl;
+    skos:altLabel "tand (materiaal)"@nl;
     skos:broader <https://data.cultureelerfgoed.nl/term/id/cht/b4a07f8c-07ee-4f80-aa5b-2ef1e240ee79>;
     skos:narrower <https://data.cultureelerfgoed.nl/term/id/cht/5538b4ee-563a-4e10-aea5-aaebef62a1d3>,
       <https://data.cultureelerfgoed.nl/term/id/cht/82b96cc6-8f9b-4c73-acb7-e29ac8a3271a>,
       <https://data.cultureelerfgoed.nl/term/id/cht/bec4d1c7-bfae-4705-b8c3-95f0d0958029>,
-      <https://data.cultureelerfgoed.nl/term/id/cht/e0c7baaa-fde4-4561-b354-0031e90ebbec>;
-    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/vanderheidenj>;
-    skos:prefLabel "tand (materiaal)"@nl;
+      <https://data.cultureelerfgoed.nl/term/id/cht/e0c7baaa-fde4-4561-b354-0031e90ebbec>,
+      <https://data.cultureelerfgoed.nl/term/id/cht/3c690eca-62bf-4ef1-984d-bcc323353452>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/d569e951-c620-4e2a-9113-651f34aa1364>;
+    skos:prefLabel "tanden (materiaal)"@nl;
     <https://data.cultureelerfgoed.nl/id/rnce#hasSource> <https://data.cultureelerfgoed.nl/term/id/cht/748c6339-e114-40f8-9978-7cd800886c6c>,
       <https://data.cultureelerfgoed.nl/term/id/cht/81eae1e9-3453-4bad-b24a-ec54fcd19d11>;
     skos:inScheme <https://data.cultureelerfgoed.nl/term/id/cht/b532325c-dc08-49db-b4f1-15e53b037ec3>;
