@@ -6309,7 +6309,7 @@ Het Gewestelijk Arbeidsbureau was de voortzetting en uitbreiding van de gemeente
   
   <https://data.niod.nl/WO2_Thesaurus/1560> a skos:ConceptScheme;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
-    dcterms:modified "2026-12-21T08:55:44.809Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T13:22:39.726Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
     dcterms:created "2016-08-01T19:18:59.000Z"^^xsd:dateTime;
@@ -40974,8 +40974,8 @@ Stafkwartier van den “Nationale Jeugdstorm”, Dienstvoorschrift I. Statuut, o
   <https://data.niod.nl/WO2_Thesaurus/20691> a <http://schema.org/Thing>, skos:Concept,
       <http://schema.org/Organization>;
     dcterms:references "De Jong, Koninkrijk der Nederlanden in de Tweede Wereldoorlog, deel 6, eerste helft, 461."@nl;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/klijne>;
-    dcterms:modified "2024-06-03T13:55:57.413Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T13:30:24.614Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://images.memorix.nl/niod/thumb/1000x1000/3f953d5f-c966-d29c-aaf0-6b85750402a1.jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://beeldbankwo2.nl/nl/beelden/detail/2d5be09c-025a-11e7-904b-d89d6717b464/media/3f953d5f-c966-d29c-aaf0-6b85750402a1";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogVoordeRechterConcept> true;
@@ -40984,8 +40984,9 @@ Stafkwartier van den “Nationale Jeugdstorm”, Dienstvoorschrift I. Statuut, o
     dcterms:created "2024-04-08T05:38:22.316Z"^^xsd:dateTime;
     skos:prefLabel "Nederlandsche Oostbouw"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/corporaties/4434>;
-    skos:scopeNote "De Nederlandsche Oostbouw was een naamloze vennootschap, gericht op de inzet van Nederlandse aannemers in het Oosten. Het werd 11 januari 1943 als dochteronderneming van de Nederlandsche Oost Compagnie opgericht en stond onder leiding van ir. P.S. Heerema."@nl;
-    skos:altLabel "N.O.B."@nl, "Nederlandse Oostbouw"@nl;
+    skos:scopeNote "De Nederlandsche Oostbouw (NOB) was een naamloze vennootschap, gericht op de inzet van Nederlandse aannemers in het Oosten. Het werd 11 januari 1943 als dochteronderneming van de Nederlandsche Oost Compagnie (NOC) opgericht en stond onder leiding van ir. P.S. Heerema."@nl;
+    skos:altLabel "N.O.B."@nl, "Nederlandse Oostbouw"@nl, "Nederlandsche Oost Bouw"@nl,
+      "Nederlandse Oost Bouw"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Organization> .
   
   <https://data.niod.nl/WO2_Thesaurus/20692> a <http://schema.org/Thing>, skos:Concept,
@@ -41040,15 +41041,15 @@ Stafkwartier van den “Nationale Jeugdstorm”, Dienstvoorschrift I. Statuut, o
   
   <https://data.niod.nl/WO2_Thesaurus/20695> a <http://schema.org/Thing>, skos:Concept,
       <http://schema.org/Organization>;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/klijne>;
-    dcterms:modified "2024-06-03T13:56:30.862Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T13:29:58.781Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogVoordeRechterConcept> true;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/klijne>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/corporaties/4604>;
     dcterms:created "2024-04-08T05:51:42.639Z"^^xsd:dateTime;
     skos:prefLabel "Nederlandsche Oost-Reederij"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/corporaties/4434>;
-    skos:scopeNote "De Nederlandsche Oost-Reederij was een dochteronderneming van de Nederlandsche Oost Compagnie. Deze organisatie, opgericht op 3 september 1942, hield zich bezig met het opzetten van een handelsvloot ten behoeve van de kolonisatie van de bezette oostelijke gebieden, in het bijzonder Oekraïne."@nl;
+    skos:scopeNote "De Nederlandsche Oost-Reederij (NOR) was een dochteronderneming van de Nederlandsche Oost Compagnie (NOC). Deze organisatie, opgericht op 3 september 1942, hield zich bezig met het opzetten van een handelsvloot ten behoeve van de kolonisatie van de door Duitsland bezette gebieden in Oost-Europa, in het bijzonder Oekraïne. De Nederlandsche Oost Binnenvaart (NOBI) organiseerde vervoer via rivieren en kanalen."@nl;
     skos:altLabel "Nederlandsche Oost Rederij"@nl, "Oostrederij"@nl, "Oostreederij"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Organization> .
   
@@ -58991,6 +58992,35 @@ https://wo2.collectienederland.nl/"""@nl;
       "Hess.-Lichtenau"@nl;
     skos:hiddenLabel "Hessisch Lichtenau, Landkreis Witzenhausen"@nl, "Hessisch Lichtenau (Duitsland)"@nl .
   
+  <https://data.niod.nl/WO2_Thesaurus/22104> a <http://schema.org/Thing>, skos:Concept,
+      <http://schema.org/Organization>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T13:29:47.612Z"^^xsd:dateTime;
+    dcterms:source "https://www.archieven.nl/nl/zoeken?mivast=0&mizig=210&miadt=298&micode=176&miview=inv2#inv3t3"@nl;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/corporaties/4604>;
+    dcterms:created "2026-12-21T13:11:22.755Z"^^xsd:dateTime;
+    skos:prefLabel "Nederlandsche Oost Binnenvaart"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/corporaties/4434>;
+    skos:scopeNote "De Nederlandsche Oost Binnenvaart NV (NOBI) was een dochteronderneming van de Nederlandsche Oost Compagnie (NOC). Deze organisatie was opgericht om vervoer via rivieren en kanalen te regelen in het kader van de kolonisatie van de door Duitsland bezette gebieden in Oost-Europa. De Nederlandsche Oost Reederij (NOR) organiseerde vervoer via zee."@nl;
+    skos:altLabel "Nederlandsche Oost Binnenvaart NV"@nl, "N.V. Nederlandsche Oost Binnenvaart"@nl;
+    <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Organization> .
+  
+  <https://data.niod.nl/WO2_Thesaurus/22105> a <http://schema.org/Thing>, skos:Concept,
+      <http://schema.org/Organization>;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T13:25:02.265Z"^^xsd:dateTime, "2026-12-21T13:25:04.063Z"^^xsd:dateTime,
+      "2026-12-21T13:25:04.172Z"^^xsd:dateTime;
+    dcterms:source "https://www.archieven.nl/nl/zoeken?mivast=0&mizig=210&miadt=298&miview=inv2&milang=nl&micode=176&minr=1242802#inv3t3"@nl;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/corporaties/4604>;
+    dcterms:created "2026-12-21T13:22:39.433Z"^^xsd:dateTime;
+    skos:prefLabel "Nederlandsche Oost Turf"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>, <https://data.niod.nl/WO2_Thesaurus/corporaties/4434>;
+    skos:scopeNote "De Nederlandsche Oost Turf NV was een dochteronderneming van de Nederlandsche Oost Compagnie (NOC). Deze organisatie was opgericht om het winnen van turf te organiseren in het kader van de kolonisatie van de door Duitsland bezette gebieden in Oost-Europa."@nl;
+    skos:altLabel "Nederlandsche Oost Turf NV"@nl, "Nederlandse Oost Turf"@nl;
+    <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Organization> .
+  
   <https://data.niod.nl/WO2_Thesaurus/2211> a <http://schema.org/Thing>, skos:Concept;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     dcterms:modified "2020-08-12T08:07:56.000Z"^^xsd:dateTime;
@@ -75251,7 +75281,7 @@ Wikipedia, https://nl.wikipedia.org/w/index.php?title=Kamikaze&oldid=50264377 [g
     dcterms:modified "2020-01-22T09:14:31.000Z"^^xsd:dateTime .
   
   <https://data.niod.nl/WO2_Thesaurus/6564> a skos:ConceptScheme;
-    dcterms:modified "2026-12-15T13:07:04.387Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T12:36:15.613Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     dcterms:created "2018-08-27T11:46:50.000Z"^^xsd:dateTime;
@@ -81997,7 +82027,7 @@ Wikipedia, https://nl.wikipedia.org/w/index.php?title=Kamikaze&oldid=50264377 [g
   
   <https://data.niod.nl/WO2_Thesaurus/corporaties/4434> a skos:ConceptScheme;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
-    dcterms:modified "2026-09-21T10:30:36.390Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-21T13:22:40.271Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
     dcterms:created "2016-10-04T12:22:19.000Z"^^xsd:dateTime;
@@ -84960,7 +84990,8 @@ https://de.wikipedia.org/w/index.php?title=Spezial:Zitierhilfe&page=NS-Frauensch
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/corporaties/4718>, <https://data.niod.nl/WO2_Thesaurus/20691>,
       <https://data.niod.nl/WO2_Thesaurus/20692>, <https://data.niod.nl/WO2_Thesaurus/20693>,
       <https://data.niod.nl/WO2_Thesaurus/20694>, <https://data.niod.nl/WO2_Thesaurus/20695>,
-      <https://data.niod.nl/WO2_Thesaurus/20696>, <https://data.niod.nl/WO2_Thesaurus/21685>;
+      <https://data.niod.nl/WO2_Thesaurus/20696>, <https://data.niod.nl/WO2_Thesaurus/21685>,
+      <https://data.niod.nl/WO2_Thesaurus/22104>, <https://data.niod.nl/WO2_Thesaurus/22105>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/20640>;
     dcterms:created "2016-10-04T13:07:40.000Z"^^xsd:dateTime;
     skos:prefLabel "'Nederlandsche Oost Compagnie'"@de, "Dutch East Company"@en, "Nederlandsche Oost Compagnie"@nl;
@@ -261042,6 +261073,18 @@ Bron: http://www.virtueelindie.nl/"""@nl .
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564>;
     skos:altLabel "Szprotawa"@nl .
   
+  <https://data.niod.nl/WO2_Thesaurus/locations/22103> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "50.009921154363425"^^xsd:float;
+    <http://www.w3.org/2003/01/geo/wgs84_pos#long> "1.394581653779732"^^xsd:float;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-21T12:38:08.827Z"^^xsd:dateTime, "2026-12-21T12:38:08.949Z"^^xsd:dateTime;
+    dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/9327>;
+    dcterms:created "2026-12-21T12:36:15.386Z"^^xsd:dateTime;
+    skos:prefLabel "Saint-Rémy-Boscrocourt"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/6564>;
+    skos:altLabel "St.-Rémy-Boscrocourt"@nl, "St.-Rémy-Boscro-court"@nl .
+  
   <https://data.niod.nl/WO2_Thesaurus/locations/4358> a skos:Concept, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
     <http://www.w3.org/2003/01/geo/wgs84_pos#lat> "49.42704"^^xsd:float;
     <http://www.w3.org/2003/01/geo/wgs84_pos#long> "2.90715"^^xsd:float;
@@ -270086,7 +270129,7 @@ Hitler en zijn naasten verbleven in de bunker van 3 februari 1945 tot 2 mei 1945
       <https://data.niod.nl/WO2_Thesaurus/locations/20559>, <https://data.niod.nl/WO2_Thesaurus/locations/20612>,
       <https://data.niod.nl/WO2_Thesaurus/locations/20682>, <https://data.niod.nl/WO2_Thesaurus/locations/21738>,
       <https://data.niod.nl/WO2_Thesaurus/locations/21777>, <https://data.niod.nl/WO2_Thesaurus/locations/21993>,
-      <https://data.niod.nl/WO2_Thesaurus/locations/22057>;
+      <https://data.niod.nl/WO2_Thesaurus/locations/22057>, <https://data.niod.nl/WO2_Thesaurus/locations/22103>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/locations/8018>;
     dcterms:created "2020-08-27T09:41:52.000Z"^^xsd:dateTime;
     skos:prefLabel "Frankrijk"@nl;
