@@ -265067,8 +265067,12 @@ Hitler en zijn naasten verbleven in de bunker van 3 februari 1945 tot 2 mei 1945
   
   <https://data.niod.nl/WO2_Thesaurus/locations/7987> a <http://schema.org/Thing>, skos:Concept,
       <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/klijne>;
-    dcterms:modified "2023-08-25T12:14:23.944Z"^^xsd:dateTime;
+    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
+    dcterms:modified "2026-12-22T14:58:11.433Z"^^xsd:dateTime, "2026-12-22T14:58:19.430Z"^^xsd:dateTime,
+      "2026-12-22T14:58:11.585Z"^^xsd:dateTime, "2026-12-22T14:58:19.892Z"^^xsd:dateTime,
+      "2026-12-22T14:58:19.748Z"^^xsd:dateTime;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://proxy.archieven.nl/large/37/B362111D2C8A4BBFA95BE41CBFAD6D1C?dummy=dummy.png"@nl;
+    <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://permalink.geldersarchief.nl/B362111D2C8A4BBFA95BE41CBFAD6D1C"@nl;
     dcterms:creator <https://digitaalerfgoed.poolparty.biz/user/gentrobrechtvan>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/1873>, <https://data.niod.nl/WO2_Thesaurus/corporaties/4717>,
       <https://data.niod.nl/WO2_Thesaurus/3585>;
