@@ -6309,7 +6309,7 @@ Het Gewestelijk Arbeidsbureau was de voortzetting en uitbreiding van de gemeente
   
   <https://data.niod.nl/WO2_Thesaurus/1560> a skos:ConceptScheme;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
-    dcterms:modified "2026-12-21T13:22:39.726Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-23T12:32:00.525Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/NIOD>;
     dcterms:created "2016-08-01T19:18:59.000Z"^^xsd:dateTime;
@@ -19333,8 +19333,8 @@ Bron: Wikipedia"""@nl;
   
   <https://data.niod.nl/WO2_Thesaurus/1873> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "Van Dale Groot Woordenboek van de Nederlandse Taal (14e druk, 2005)"@nl;
-    dcterms:contributor <https://digitaalerfgoed.poolparty.biz/user/dijkeivan>;
-    dcterms:modified "2026-10-22T09:30:02.807Z"^^xsd:dateTime;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
+    dcterms:modified "2026-12-23T12:27:24.610Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://service.archief.nl/gaf/api/file/v1/img/c190346c-c64d-407f-a15c-abb03b3fcd0d?h=1000";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/aee9b98c-d0b4-102d-bcf8-003048976d84";
     dcterms:source "https://nl.wikipedia.org/w/index.php?title=Militaire_basis&oldid=45721745"@nl;
@@ -19357,7 +19357,7 @@ Bron: Wikipedia"""@nl;
     dcterms:created "2016-08-01T19:19:26.000Z"^^xsd:dateTime;
     skos:prefLabel "Militärbasis"@de, "Military bases"@en, "Legerbases"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
-    skos:scopeNote "Legerbases zijn terreinen die gebruikt worden door het leger. In ruime zin vormt een basis een gebied van waaruit het leger opereert en in nauwe zin een specifiek terrein, dat vaak is omgeven door hekken en bewaakte toegangspoorten. De grote aantallen militairen en burgermedewerkers, maar ook het veelvuldig gebruik van - specialistisch - materieel, maken een basis belangrijk voor de plaatselijke economie. "@nl;
+    skos:scopeNote "Legerbases of kazernes zijn terreinen die gebruikt worden door het leger, politie of brandweer. In ruime zin vormt een legerbasis een gebied van waaruit het leger opereert en in nauwe zin een specifiek terrein, dat vaak is omgeven door hekken en bewaakte toegangspoorten. De grote aantallen militairen en burgermedewerkers, maar ook het veelvuldig gebruik van - specialistisch - materieel, maken een basis belangrijk voor de plaatselijke economie. "@nl;
     skos:altLabel "Kampementen"@nl, "Kazernes"@nl, "Militaire basis"@nl .
   
   <https://data.niod.nl/WO2_Thesaurus/18730> a <http://schema.org/Thing>, skos:Concept,
@@ -59021,6 +59021,17 @@ https://wo2.collectienederland.nl/"""@nl;
     skos:altLabel "Nederlandsche Oost Turf NV"@nl, "Nederlandse Oost Turf"@nl;
     <http://schema.semantic-web.at/ppt/appliedType> <http://schema.org/Organization> .
   
+  <https://data.niod.nl/WO2_Thesaurus/22106> a <http://schema.org/Thing>, skos:Concept;
+    dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
+    dcterms:modified "2026-12-23T12:34:20.252Z"^^xsd:dateTime;
+    dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
+    skos:broader <https://data.niod.nl/WO2_Thesaurus/3466>;
+    dcterms:created "2026-12-23T12:32:00.242Z"^^xsd:dateTime;
+    skos:prefLabel "Oorlogsbruiden"@nl;
+    skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
+    skos:scopeNote "Oorlogsbruiden zijn vrouwen die tijdens of vlak na een oorlog met een militair uit een buitenlands leger trouwen en veelal na de oorlog naar diens thuisland emigreren."@nl;
+    skos:altLabel "War brides"@en, "Kriegsbräuter."@de .
+  
   <https://data.niod.nl/WO2_Thesaurus/2211> a <http://schema.org/Thing>, skos:Concept;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
     dcterms:modified "2020-08-12T08:07:56.000Z"^^xsd:dateTime;
@@ -64101,7 +64112,7 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
   <https://data.niod.nl/WO2_Thesaurus/2637> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "Van Dale Groot Woordenboek van de Nederlandse Taal (14e druk, 2005)"@nl;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
-    dcterms:modified "2021-07-09T12:42:55.193Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-23T12:29:59.876Z"^^xsd:dateTime;
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/demoadmin>;
     skos:narrower <https://data.niod.nl/WO2_Thesaurus/events/4342>, <https://data.niod.nl/WO2_Thesaurus/events/4381>,
@@ -64112,7 +64123,7 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
     skos:scopeNote "Gebiedsuitbreiding is de vergroting van het gebied van een staat."@nl;
     skos:altLabel "Annexatie"@nl;
-    skos:related <https://data.niod.nl/WO2_Thesaurus/2645> .
+    skos:related <https://data.niod.nl/WO2_Thesaurus/2645>, <https://data.niod.nl/WO2_Thesaurus/3497> .
   
   <https://data.niod.nl/WO2_Thesaurus/2638> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "NIOD"@nl;
@@ -64131,7 +64142,7 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
   <https://data.niod.nl/WO2_Thesaurus/2639> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "NIOD"@nl;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
-    dcterms:modified "2017-12-18T15:13:45.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-23T12:30:26.031Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> <https://imageviewer.kb.nl/ImagingService/imagingService?id=ddd:010325249:mpeg21:p053:image&w=500>;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "http://resolver.kb.nl/resolve?urn=ddd:010325249:mpeg21:a0055";
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
@@ -64141,7 +64152,8 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
     dcterms:created "2016-08-01T19:20:51.000Z"^^xsd:dateTime;
     skos:prefLabel "Geopolitik"@de, "Geopolitics"@en, "Geopolitiek"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
-    skos:scopeNote "Geopolitiek is het buitenlands beleid gebaseerd op geografische argumenten / aardrijkskundige gesteldheid, veelal met een expansionistisch oogmerk."@nl .
+    skos:scopeNote "Geopolitiek is het buitenlands beleid gebaseerd op geografische argumenten / aardrijkskundige gesteldheid, veelal met een expansionistisch oogmerk."@nl;
+    skos:related <https://data.niod.nl/WO2_Thesaurus/3497> .
   
   <https://data.niod.nl/WO2_Thesaurus/2640> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "Van Dale Groot Woordenboek van de Nederlandse Taal (14e druk, 2005)"@nl;
@@ -68249,7 +68261,8 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/oorlogDichtbijConcept> false;
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
     dcterms:creator <https://cultureelerfgoed.poolparty.biz/user/demoadmin>;
-    skos:narrower <https://data.niod.nl/WO2_Thesaurus/3464>, <https://data.niod.nl/WO2_Thesaurus/2032>;
+    skos:narrower <https://data.niod.nl/WO2_Thesaurus/3464>, <https://data.niod.nl/WO2_Thesaurus/2032>,
+      <https://data.niod.nl/WO2_Thesaurus/22106>;
     skos:broader <https://data.niod.nl/WO2_Thesaurus/2717>;
     dcterms:created "2016-08-04T11:51:34.000Z"^^xsd:dateTime;
     skos:prefLabel "Heirat"@de, "Marriage"@en, "Huwelijk"@nl;
@@ -68716,7 +68729,7 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
   <https://data.niod.nl/WO2_Thesaurus/3497> a <http://schema.org/Thing>, skos:Concept;
     dcterms:references "Van Dale Groot Woordenboek van de Nederlandse Taal (14e druk, 2005)"@nl;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
-    dcterms:modified "2019-09-09T12:36:04.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-23T12:30:26.028Z"^^xsd:dateTime;
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/imageURL> "https://images.memorix.nl/nda/thumb/250x250/0ea65d8f-0f76-3b42-1b80-1a7ddf27e531.jpg";
     <https://data.niod.nl/thesaurus_wo2/ImagesWW2/sourceImage> "http://nimh-beeldbank.defensie.nl/memorix/ae3700fa-2feb-a218-83f3-0dcf566d6d62";
     <http://schema.semantic-web.at/ppt/inScheme> <https://data.niod.nl/WO2_Thesaurus/1560>;
@@ -68726,7 +68739,8 @@ Bron: Verzetsmuseum Amsterdam. https://www.verzetsmuseum.org/jongeren/april-meis
     dcterms:created "2016-08-26T07:35:35.000Z"^^xsd:dateTime;
     skos:prefLabel "Expansion"@de, "Expansion"@en, "Expansie"@nl;
     skos:inScheme <https://data.niod.nl/WO2_Thesaurus/1560>;
-    skos:scopeNote "Expansie is het streven naar vergroting van grondgebied door staten."@nl .
+    skos:scopeNote "Expansie is het streven naar vergroting van grondgebied door staten."@nl;
+    skos:related <https://data.niod.nl/WO2_Thesaurus/2637>, <https://data.niod.nl/WO2_Thesaurus/2639> .
   
   <https://data.niod.nl/WO2_Thesaurus/3498> a <http://schema.org/Thing>, skos:Concept;
     dcterms:contributor <https://cultureelerfgoed.poolparty.biz/user/jongmal>;
